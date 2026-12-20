@@ -16,3 +16,4 @@ playwright-report/
 sites/sieve-tech/policy.local.yaml
 .trellis/tasks/
 .trellis/workspace/
+.claude/settings.local.json
