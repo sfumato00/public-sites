@@ -1098,3 +1098,97 @@ describe("deploy.sh hardening", () => {
     }
   });
 });
+
+describe("setup-resend-dns.sh CLI automation", () => {
+  it("preserves legacy positional mode and --dry-run with exact JSON DNS bodies", async () => {
+    const tmp = await makeTempDir("public-sites-resend-legacy-");
+    const logFile = path.join(tmp, "cf-calls.log");
+    const fakeCf = path.join(tmp, "fake-cf");
+    await writeFile(
+      fakeCf,
+      `#!/usr/bin/env bash\nprintf '%s\\n' "$*" >> "${logFile}"\n`,
+      { encoding: "utf8", mode: 0o755 },
+    );
+
+    const res = spawnSync(
+      RESEND_DNS_SH,
+      ["zone-123", "example.com", "p=MIGfMA0TestKey", "eu-west-1", "--dry-run"],
+      {
+        encoding: "utf8",
+        env: { ...process.env, CF_BIN: fakeCf },
+      },
+    );
+    expect(res.status).toBe(0);
+    expect(res.stdout).toContain("done for example.com (region=eu-west-1)");
+
+    const calls = (await readFile(logFile, "utf8")).trim().split("\n");
+    expect(calls).toHaveLength(3);
+    expect(calls[0]).toContain("dns records create -z zone-123 --dry-run --body");
+    expect(calls[0]).toContain('"type":"MX"');
+    expect(calls[0]).toContain("feedback-smtp.eu-west-1.amazonses.com");
+    expect(calls[1]).toContain('"type":"TXT"');
+    expect(calls[1]).toContain("v=spf1 include:amazonses.com ~all");
+    expect(calls[2]).toContain('"name":"resend._domainkey.example.com"');
+    expect(calls[2]).toContain('"content":"p=MIGfMA0TestKey"');
+  });
+
+  it("supports --from-resend automated discovery, DNS provisioning, and --verify", async () => {
+    const tmp = await makeTempDir("public-sites-resend-auto-");
+    const cfLog = path.join(tmp, "cf-calls.log");
+    const resendLog = path.join(tmp, "resend-calls.log");
+    const fakeCf = path.join(tmp, "fake-cf");
+    const fakeResend = path.join(tmp, "fake-resend");
+
+    await writeFile(
+      fakeCf,
+      `#!/usr/bin/env bash\nprintf '%s\\n' "$*" >> "${cfLog}"\n`,
+      { encoding: "utf8", mode: 0o755 },
+    );
+    await writeFile(
+      fakeResend,
+      `#!/usr/bin/env bash
+printf '%s\\n' "$*" >> "${resendLog}"
+if [[ "$1" == "domains" && "$2" == "list" ]]; then
+  printf '%s' '{"object":"list","data":[{"id":"dom-99","name":"example.com","status":"not_started"}]}'
+elif [[ "$1" == "domains" && "$2" == "get" ]]; then
+  printf '%s' '{"id":"dom-99","name":"example.com","region":"us-east-1","records":[{"record":"SPF","name":"send","type":"MX","value":"feedback-smtp.us-east-1.amazonses.com","priority":10},{"record":"SPF","name":"send","type":"TXT","value":"v=spf1 include:amazonses.com ~all"},{"record":"DKIM","name":"resend._domainkey","type":"TXT","value":"p=AutoFetchedDkimKey"}]}'
+elif [[ "$1" == "domains" && "$2" == "verify" ]]; then
+  printf '%s' '{"object":"domain","id":"dom-99"}'
+else
+  exit 1
+fi
+`,
+      { encoding: "utf8", mode: 0o755 },
+    );
+
+    const res = spawnSync(
+      RESEND_DNS_SH,
+      ["--from-resend", "zone-456", "example.com", "us-east-1", "--verify"],
+      {
+        encoding: "utf8",
+        env: { ...process.env, CF_BIN: fakeCf, RESEND_BIN: fakeResend },
+      },
+    );
+    expect(res.status).toBe(0);
+    expect(res.stdout).toContain("triggered resend domains verify for example.com (id=dom-99)");
+
+    const cfCalls = (await readFile(cfLog, "utf8")).trim().split("\n");
+    expect(cfCalls).toHaveLength(3);
+    expect(cfCalls[2]).toContain('"name":"resend._domainkey.example.com"');
+    expect(cfCalls[2]).toContain('"content":"p=AutoFetchedDkimKey"');
+
+    const resendCalls = (await readFile(resendLog, "utf8")).trim().split("\n");
+    expect(resendCalls[0]).toContain("domains list --limit 100 --json");
+    expect(resendCalls[1]).toContain("domains get dom-99 --json");
+    expect(resendCalls[2]).toContain("domains verify dom-99 --json");
+  });
+
+  it("rejects unknown flags and missing required args with exit code 2", () => {
+    const unknown = spawnSync(RESEND_DNS_SH, ["--bogus"], { encoding: "utf8" });
+    expect(unknown.status).toBe(2);
+    expect(unknown.stderr).toContain("unknown option");
+
+    const missing = spawnSync(RESEND_DNS_SH, ["--from-resend", "zone-1"], { encoding: "utf8" });
+    expect(missing.status).toBe(2);
+  });
+});
