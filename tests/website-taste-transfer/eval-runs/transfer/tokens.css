@@ -1,0 +1,87 @@
+/*
+ * Reusable Design Tokens — Warm Architectural Editorial Taste Transfer
+ * Target: Helios Telemetry (Edge Trace Sampling)
+ * Provenance: Measured from local://reference-site/index.html; adapted via Target Decisions in DESIGN.md
+ */
+
+:root {
+  /* Color Palette — Measured core values */
+  --htt-canvas: #F4F1EA;
+  --htt-surface: #EAE4D7;
+  --htt-surface-subtle: #EFEAE0;
+  --htt-ink: #1A1917;
+  --htt-ink-muted: #5C574F;
+  --htt-ink-inverse: #F4F1EA;
+  --htt-accent: #8C3F2B;
+  --htt-accent-hover: #1A1917;
+  --htt-rule: #D5CFC2;
+  --htt-rule-control: #857E72; /* Target Decision: 3.56:1 WCAG 1.4.11 UI border contrast on canvas */
+  --htt-rule-strong: #1A1917;
+
+  /* Typography Stacks — Measured */
+  --htt-font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --htt-font-body: "Avenir Next", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --htt-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Typography Scale — Target Decisions adapted for dense technical copy */
+  --htt-text-h1-ref: clamp(2.5rem, 4.7vw, 4.25rem); /* Reference measured: 40px -> 67.68px */
+  --htt-text-h1: clamp(2rem, 3.2vw, 3.125rem);      /* Target Decision: 32px -> 50px for 112-char H1 */
+  --htt-text-h2: clamp(1.625rem, 1rem + 1.5vw, 2.35rem); /* Reference measured: 28px -> 37.6px */
+  --htt-text-h3: 1.375rem;                          /* 22px serif tier/sub-heading */
+  --htt-text-quote: 1.375rem;                       /* 22px measured blockquote */
+  --htt-text-lede: 1.0625rem;                       /* 17px measured hero lede */
+  --htt-text-body: 1rem;                            /* 16px measured body */
+  --htt-text-table: 0.9375rem;                      /* 15px measured table body/code */
+  --htt-text-table-lead: 1.25rem;                   /* 20px measured serif ledger entity */
+  --htt-text-meta: 0.75rem;                         /* 12px measured eyebrow/nav/button/caption */
+  --htt-text-th: 0.6875rem;                         /* 11px measured table header */
+
+  /* Line Heights & Tracking — Measured */
+  --htt-leading-display: 1.06;
+  --htt-leading-display-dense: 1.12; /* Target Decision: multi-line technical H1 */
+  --htt-leading-heading: 1.15;
+  --htt-leading-quote: 1.38;
+  --htt-leading-body: 1.62;
+  --htt-tracking-display: -0.02em;
+  --htt-tracking-heading: -0.01em;
+  --htt-tracking-eyebrow: 0.14em;
+  --htt-tracking-cta: 0.12em;
+  --htt-tracking-th: 0.12em;
+  --htt-tracking-chrome: 0.10em;
+  --htt-tracking-caption: 0.08em;
+
+  /* Layout & Spacing Rhythm — Measured (validated via Stage 3 Calibration v2) */
+  --htt-container-shell: 1240px;
+  --htt-container-max: 1160px;
+  --htt-gutter-desktop: 40px;
+  --htt-gutter-tablet: 24px;
+  --htt-gutter-mobile: 18px;
+  --htt-gutter-narrow: 16px;
+  --htt-header-height: 69px;
+  --htt-section-py-desktop: 84px;
+  --htt-section-py-mobile: 52px;
+  --htt-footer-pt: 56px;
+  --htt-footer-pb: 72px;
+  --htt-grid-gap-lg: 56px;
+  --htt-grid-gap-md: 40px;
+  --htt-grid-gap-sm: 24px;
+
+  /* Geometry & Deliberate Omissions — Hard Invariants */
+  --htt-radius: 0px;
+  --htt-shadow: none;
+  --htt-rule-width: 1px;
+  --htt-quote-rule-width: 2px;
+
+  /* Focus & Motion — Measured */
+  --htt-focus-width: 2px;
+  --htt-focus-offset: 3px;
+  --htt-focus-color: #8C3F2B;
+  --htt-duration: 160ms;
+  --htt-ease: ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --htt-duration: 0.01ms;
+  }
+}

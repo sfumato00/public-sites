@@ -1,0 +1,209 @@
+name: CI
+
+on:
+  push: {}
+  pull_request: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  foundation:
+    name: Foundation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      matrix: ${{ steps.discover.outputs.matrix }}
+      has_sites: ${{ steps.discover.outputs.has_sites }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: "11.22.0"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Cache Playwright Chromium
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('pnpm-lock.yaml') }}
+
+      - name: Install Playwright OS dependencies
+        run: pnpm exec playwright install-deps chromium
+
+      - name: Install Playwright Chromium browser
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: pnpm exec playwright install chromium
+
+      - name: Run OSS leak audit
+        run: pnpm audit:oss
+
+      - name: Typecheck workspace
+        run: pnpm typecheck
+
+      - name: Run unit tests
+        run: pnpm test
+
+      - name: Run @public-sites/check browser E2E
+        env:
+          PW_CHANNEL: chromium
+        run: pnpm --filter @public-sites/check test:e2e
+
+      - name: Verify deploy scripts syntax
+        run: bash -n packages/deploy/deploy.sh packages/deploy/setup-resend-dns.sh
+
+      - name: Resolve site matrix
+        id: discover
+        run: |
+          set -euo pipefail
+          PAYLOAD="$(node packages/deploy/src/resolve-affected-sites.ts --json)"
+          MATRIX="$(printf '%s' "$PAYLOAD" | node -e 'const fs = require("node:fs"); const d = JSON.parse(fs.readFileSync(0, "utf8")); process.stdout.write(JSON.stringify(d.matrixAll));')"
+          HAS_SITES="$(printf '%s' "$PAYLOAD" | node -e 'const fs = require("node:fs"); const d = JSON.parse(fs.readFileSync(0, "utf8")); process.stdout.write(d.matrixAll.length > 0 ? "true" : "false");')"
+          printf 'matrix=%s\nhas_sites=%s\n' "$MATRIX" "$HAS_SITES" >> "$GITHUB_OUTPUT"
+          echo "Resolved site matrix: ${MATRIX}"
+
+  verify-site:
+    name: Verify ${{ matrix.site.id }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    needs: foundation
+    if: ${{ needs.foundation.outputs.has_sites == 'true' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        site: ${{ fromJson(needs.foundation.outputs.matrix) }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: "11.22.0"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Cache Playwright Chromium
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('pnpm-lock.yaml') }}
+
+      - name: Install Playwright OS dependencies
+        run: pnpm exec playwright install-deps chromium
+
+      - name: Install Playwright Chromium browser
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: pnpm exec playwright install chromium
+
+      - name: Verify build determinism
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+        run: pnpm --filter "@public-sites/${SITE_ID}" verify:determinism
+
+      - name: Build preview site
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+        run: pnpm --filter "@public-sites/${SITE_ID}" build
+
+      - name: Check preview site
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+        run: pnpm --filter "@public-sites/${SITE_ID}" check
+
+      - name: Build and check release site
+        if: ${{ matrix.site.releaseReady == true }}
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+        run: |
+          pnpm --filter "@public-sites/${SITE_ID}" build:release
+          pnpm --filter "@public-sites/${SITE_ID}" check:release
+
+      - name: Run browser screen and release smoke matrix
+        if: ${{ matrix.site.hasScreensSmoke == true }}
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          PW_CHANNEL: chromium
+        run: pnpm --filter "@public-sites/${SITE_ID}" screens:smoke
+
+      - name: Run browser screen matrix
+        if: ${{ matrix.site.hasScreensSmoke != true }}
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          PW_CHANNEL: chromium
+        run: pnpm --filter "@public-sites/${SITE_ID}" screens
+
+      - name: Build and verify pitch deck PDF
+        if: ${{ matrix.site.hasDeckPdf == true }}
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          PW_CHANNEL: chromium
+        run: pnpm --filter "@public-sites/${SITE_ID}" deck:pdf
+
+      - name: Upload pitch deck PDF artifact
+        if: ${{ matrix.site.hasDeckPdf == true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pitch-deck-pdf-${{ matrix.site.id }}
+          # Verified output dir in sites/sieve-tech/src/deck/build-pdf.ts:
+          # sites/sieve-tech/out/pitch-deck/sieve-agent-workforce-case-study-pitch.pdf
+          path: sites/${{ matrix.site.id }}/out/pitch-deck/*.pdf
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Upload failure screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-screens-failure-${{ matrix.site.id }}
+          path: sites/${{ matrix.site.id }}/out/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  ci-gate:
+    name: ci-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    needs:
+      - foundation
+      - verify-site
+    if: always()
+    steps:
+      - name: Enforce CI status gate
+        env:
+          FOUNDATION_RESULT: ${{ needs.foundation.result }}
+          VERIFY_SITE_RESULT: ${{ needs.verify-site.result }}
+        run: |
+          set -euo pipefail
+          echo "foundation=${FOUNDATION_RESULT}"
+          echo "verify-site=${VERIFY_SITE_RESULT}"
+          if [ "${FOUNDATION_RESULT}" != "success" ] || [ "${VERIFY_SITE_RESULT}" != "success" ]; then
+            echo "::error::CI gate failed (foundation=${FOUNDATION_RESULT}, verify-site=${VERIFY_SITE_RESULT})"
+            exit 1
+          fi

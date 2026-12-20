@@ -1,0 +1,2911 @@
+{
+  "schema": "website-taste-transfer.evidence.v1",
+  "sourceUrl": "local://tests/website-taste-transfer/eval-runs/transfer/migrated-target/index.html",
+  "capturedAt": "2026-12-19T23:50:45.225Z",
+  "viewports": {
+    "1440x900": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-1440x900-full.png",
+        "fold": "viewport-1440x900-fold.png",
+        "clip": null
+      },
+      "title": "Helios Telemetry — Edge Trace Sampling",
+      "bodyCanvasHex": "#F4F1EA",
+      "bodyInkHex": "#1A1917",
+      "bodyFontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#EAE4D7",
+            "raw": "rgb(234, 228, 215)",
+            "count": 3,
+            "sampleSelectors": [
+              "figure.hero-figure",
+              "img",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "body",
+              "header#top.site-header"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn-primary"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 35,
+            "sampleSelectors": [
+              "body",
+              "a.logo",
+              "h1",
+              "a.btn-secondary"
+            ]
+          },
+          {
+            "hex": "#5C574F",
+            "raw": "rgb(92, 87, 79)",
+            "count": 25,
+            "sampleSelectors": [
+              "a",
+              "p.hero-lede",
+              "figcaption",
+              "p.body-prose"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 14,
+            "sampleSelectors": [
+              "span.eyebrow-num",
+              "span.badge",
+              "span",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#0000EE",
+            "raw": "rgb(0, 0, 238)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.skip-link"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn-primary"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#D5CFC2",
+            "raw": "rgb(213, 207, 194)",
+            "count": 36,
+            "sampleSelectors": [
+              "header#top.site-header",
+              "section.section.hero",
+              "figure.hero-figure",
+              "figcaption"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 7,
+            "sampleSelectors": [
+              "th",
+              "th.num",
+              "div.tier-grid"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 4,
+            "sampleSelectors": [
+              "a.btn-primary",
+              "blockquote",
+              "button.tab-btn",
+              "article.tier-card.tier-card--featured"
+            ]
+          },
+          {
+            "hex": "#857E72",
+            "raw": "rgb(133, 126, 114)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn-secondary",
+              "button#ring-toggle.disclosure-btn"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "43.2px",
+          "fontWeight": "400",
+          "lineHeight": "48.384px",
+          "letterSpacing": "-0.864px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 164,
+            "width": 577,
+            "height": 194
+          },
+          "estimatedLines": 4,
+          "charCount": 111,
+          "textSnippet": "Deterministic tail-based trace sampling across multi-region edge collectors without losing"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "37.6px",
+          "fontWeight": "400",
+          "lineHeight": "43.24px",
+          "letterSpacing": "-0.376px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1121,
+            "width": 552,
+            "height": 130
+          },
+          "estimatedLines": 3,
+          "charCount": 66,
+          "textSnippet": "Zero-drop tail retention under bursty multi-tenant ingestion loads"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "37.6px",
+          "fontWeight": "400",
+          "lineHeight": "43.24px",
+          "letterSpacing": "-0.376px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1577,
+            "width": 373,
+            "height": 43
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Benchmarks"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.tiers-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "37.6px",
+          "fontWeight": "400",
+          "lineHeight": "43.24px",
+          "letterSpacing": "-0.376px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 2244,
+            "width": 1160,
+            "height": 43
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Deployment Tiers"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 2376,
+            "width": 358,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 17,
+          "textSnippet": "Starter Collector"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 555,
+            "y": 2377,
+            "width": 330,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Dedicated Edge"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 941,
+            "y": 2376,
+            "width": 359,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Enterprise Sovereign"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 129,
+            "width": 577,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 45,
+          "textSnippet": "01 / OTLP v1.3 / Multi-Region Edge Collectors"
+        },
+        {
+          "role": "p",
+          "selector": "p.hero-lede",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 761,
+            "y": 176,
+            "width": 473,
+            "height": 110
+          },
+          "estimatedLines": 4,
+          "charCount": 199,
+          "textSnippet": "Helios Telemetry routes every span of a distributed trace to the same regional ring buffer"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1086,
+            "width": 552,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "02 / Edge Pipeline"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 803,
+            "y": 20,
+            "width": 110,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 13,
+          "textSnippet": "Edge Pipeline"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 941,
+            "y": 20,
+            "width": 84,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Benchmarks"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1053,
+            "y": 20,
+            "width": 135,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Deployment Tiers"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn-primary",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.44px",
+          "textTransform": "uppercase",
+          "color": "#F4F1EA",
+          "backgroundColor": "#8C3F2B",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 761,
+            "y": 311,
+            "width": 241,
+            "height": 47
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Inspect Live Benchmarks"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn-secondary",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.44px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1016,
+            "y": 311,
+            "width": 246,
+            "height": 47
+          },
+          "estimatedLines": 1,
+          "charCount": 24,
+          "textSnippet": "Compare Deployment Tiers"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#ring-toggle.disclosure-btn",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11.5px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "1.15px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 748,
+            "y": 1216,
+            "width": 419,
+            "height": 40
+          },
+          "estimatedLines": 1,
+          "charCount": 45,
+          "textSnippet": "Inspect deterministic hash-ring specification"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1719,
+            "width": 95,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 7,
+          "textSnippet": "Profile"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 235,
+            "y": 1719,
+            "width": 301,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 8,
+          "textSnippet": "Workload"
+        },
+        {
+          "role": "table-th",
+          "selector": "th.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 536,
+            "y": 1719,
+            "width": 238,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Sustained Rate"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.code",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1761,
+            "width": 95,
+            "height": 69
+          },
+          "estimatedLines": 1,
+          "charCount": 5,
+          "textSnippet": "HT-01"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.entity",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "20px",
+          "fontWeight": "400",
+          "lineHeight": "32.4px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 235,
+            "y": 1761,
+            "width": 301,
+            "height": 69
+          },
+          "estimatedLines": 1,
+          "charCount": 9,
+          "textSnippet": "gRPC Mesh"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 536,
+            "y": 1761,
+            "width": 238,
+            "height": 69
+          },
+          "estimatedLines": 1,
+          "charCount": 15,
+          "textSnippet": "420,000 spans/s"
+        },
+        {
+          "role": "blockquote",
+          "selector": "blockquote",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "30.36px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 748,
+            "y": 1120,
+            "width": 552,
+            "height": 69
+          },
+          "estimatedLines": 2,
+          "charCount": 105,
+          "textSnippet": "Sampling should shrink storage bills without hiding the single checkout trace that timed o"
+        }
+      ],
+      "landmarks": [
+        {
+          "selector": "header#top.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 69
+          }
+        },
+        {
+          "selector": "nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "28px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 803,
+            "y": 20,
+            "width": 497,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main#main-content",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 2570
+          }
+        },
+        {
+          "selector": "section.section.hero",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "60px 0px 72px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 933
+          }
+        },
+        {
+          "selector": "section#pipeline.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "84px 0px 84px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1002,
+            "width": 1440,
+            "height": 456
+          }
+        },
+        {
+          "selector": "section#benchmarks.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "84px 0px 84px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1457,
+            "width": 1440,
+            "height": 667
+          }
+        },
+        {
+          "selector": "section#tiers.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "84px 0px 84px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 2125,
+            "width": 1440,
+            "height": 515
+          }
+        },
+        {
+          "selector": "article.tier-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "32px 28px 32px 0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 140,
+            "y": 2316,
+            "width": 387,
+            "height": 237
+          }
+        },
+        {
+          "selector": "article.tier-card.tier-card--featured",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "32px 28px 32px 28px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "2px solid #8C3F2B",
+          "borderBottom": "none",
+          "rect": {
+            "x": 527,
+            "y": 2315,
+            "width": 387,
+            "height": 238
+          }
+        },
+        {
+          "selector": "article.tier-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "32px 0px 32px 28px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 913,
+            "y": 2316,
+            "width": 387,
+            "height": 237
+          }
+        },
+        {
+          "selector": "footer#contact.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 72px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2639,
+            "width": 1440,
+            "height": 226
+          }
+        },
+        {
+          "selector": "nav.footer-nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "14px 24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 814,
+            "y": 2774,
+            "width": 486,
+            "height": 19
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "375x812": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-375x812-full.png",
+        "fold": "viewport-375x812-fold.png",
+        "clip": null
+      },
+      "title": "Helios Telemetry — Edge Trace Sampling",
+      "bodyCanvasHex": "#F4F1EA",
+      "bodyInkHex": "#1A1917",
+      "bodyFontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#EAE4D7",
+            "raw": "rgb(234, 228, 215)",
+            "count": 3,
+            "sampleSelectors": [
+              "figure.hero-figure",
+              "img",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "body",
+              "header#top.site-header"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn-primary"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 35,
+            "sampleSelectors": [
+              "body",
+              "a.logo",
+              "h1",
+              "a.btn-secondary"
+            ]
+          },
+          {
+            "hex": "#5C574F",
+            "raw": "rgb(92, 87, 79)",
+            "count": 25,
+            "sampleSelectors": [
+              "a",
+              "p.hero-lede",
+              "figcaption",
+              "p.body-prose"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 14,
+            "sampleSelectors": [
+              "span.eyebrow-num",
+              "span.badge",
+              "span",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#0000EE",
+            "raw": "rgb(0, 0, 238)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.skip-link"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn-primary"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#D5CFC2",
+            "raw": "rgb(213, 207, 194)",
+            "count": 37,
+            "sampleSelectors": [
+              "header#top.site-header",
+              "section.section.hero",
+              "figure.hero-figure",
+              "figcaption"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 7,
+            "sampleSelectors": [
+              "th",
+              "th.num",
+              "div.tier-grid"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 3,
+            "sampleSelectors": [
+              "a.btn-primary",
+              "blockquote",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#857E72",
+            "raw": "rgb(133, 126, 114)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn-secondary",
+              "button#ring-toggle.disclosure-btn"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "30px",
+          "fontWeight": "400",
+          "lineHeight": "33.6px",
+          "letterSpacing": "-0.6px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 228,
+            "width": 339,
+            "height": 168
+          },
+          "estimatedLines": 5,
+          "charCount": 111,
+          "textSnippet": "Deterministic tail-based trace sampling across multi-region edge collectors without losing"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "26px",
+          "fontWeight": "400",
+          "lineHeight": "29.9px",
+          "letterSpacing": "-0.26px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1141,
+            "width": 339,
+            "height": 90
+          },
+          "estimatedLines": 3,
+          "charCount": 66,
+          "textSnippet": "Zero-drop tail retention under bursty multi-tenant ingestion loads"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "26px",
+          "fontWeight": "400",
+          "lineHeight": "29.9px",
+          "letterSpacing": "-0.26px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1784,
+            "width": 339,
+            "height": 30
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Benchmarks"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.tiers-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "26px",
+          "fontWeight": "400",
+          "lineHeight": "29.9px",
+          "letterSpacing": "-0.26px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2633,
+            "width": 339,
+            "height": 30
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Deployment Tiers"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2744,
+            "width": 339,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 17,
+          "textSnippet": "Starter Collector"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 38,
+            "y": 2965,
+            "width": 319,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Dedicated Edge"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 3186,
+            "width": 339,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Enterprise Sovereign"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 173,
+            "width": 339,
+            "height": 39
+          },
+          "estimatedLines": 2,
+          "charCount": 45,
+          "textSnippet": "01 / OTLP v1.3 / Multi-Region Edge Collectors"
+        },
+        {
+          "role": "p",
+          "selector": "p.hero-lede",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 424,
+            "width": 339,
+            "height": 138
+          },
+          "estimatedLines": 5,
+          "charCount": 199,
+          "textSnippet": "Helios Telemetry routes every span of a distributed trace to the same regional ring buffer"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1106,
+            "width": 339,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "02 / Edge Pipeline"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 41,
+            "width": 110,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 13,
+          "textSnippet": "Edge Pipeline"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 144,
+            "y": 41,
+            "width": 84,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Benchmarks"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 80,
+            "width": 135,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Deployment Tiers"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn-primary",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.44px",
+          "textTransform": "uppercase",
+          "color": "#F4F1EA",
+          "backgroundColor": "#8C3F2B",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 586,
+            "width": 241,
+            "height": 47
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Inspect Live Benchmarks"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn-secondary",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.44px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 647,
+            "width": 246,
+            "height": 47
+          },
+          "estimatedLines": 1,
+          "charCount": 24,
+          "textSnippet": "Compare Deployment Tiers"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#ring-toggle.disclosure-btn",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11.5px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "1.15px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1590,
+            "width": 339,
+            "height": 54
+          },
+          "estimatedLines": 2,
+          "charCount": 45,
+          "textSnippet": "Inspect deterministic hash-ring specification"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2059,
+            "width": 68,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 7,
+          "textSnippet": "Profile"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 86,
+            "y": 2059,
+            "width": 76,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 8,
+          "textSnippet": "Workload"
+        },
+        {
+          "role": "table-th",
+          "selector": "th.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 161,
+            "y": 2059,
+            "width": 170,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Sustained Rate"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.code",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2101,
+            "width": 68,
+            "height": 84
+          },
+          "estimatedLines": 2,
+          "charCount": 5,
+          "textSnippet": "HT-01"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.entity",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 86,
+            "y": 2101,
+            "width": 76,
+            "height": 84
+          },
+          "estimatedLines": 2,
+          "charCount": 9,
+          "textSnippet": "gRPC Mesh"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 161,
+            "y": 2101,
+            "width": 170,
+            "height": 84
+          },
+          "estimatedLines": 2,
+          "charCount": 15,
+          "textSnippet": "420,000 spans/s"
+        },
+        {
+          "role": "blockquote",
+          "selector": "blockquote",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "30.36px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1432,
+            "width": 339,
+            "height": 129
+          },
+          "estimatedLines": 4,
+          "charCount": 105,
+          "textSnippet": "Sampling should shrink storage bills without hiding the single checkout trace that timed o"
+        }
+      ],
+      "landmarks": [
+        {
+          "selector": "header#top.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 121
+          }
+        },
+        {
+          "selector": "nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "10px 16px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 18,
+            "y": 41,
+            "width": 339,
+            "height": 67
+          }
+        },
+        {
+          "selector": "main#main-content",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 121,
+            "width": 375,
+            "height": 3287
+          }
+        },
+        {
+          "selector": "section.section.hero",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 121,
+            "width": 375,
+            "height": 932
+          }
+        },
+        {
+          "selector": "section#pipeline.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1054,
+            "width": 375,
+            "height": 643
+          }
+        },
+        {
+          "selector": "section#benchmarks.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1697,
+            "width": 375,
+            "height": 849
+          }
+        },
+        {
+          "selector": "section#tiers.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 2546,
+            "width": 375,
+            "height": 863
+          }
+        },
+        {
+          "selector": "article.tier-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "24px 0px 24px 0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 18,
+            "y": 2692,
+            "width": 339,
+            "height": 221
+          }
+        },
+        {
+          "selector": "article.tier-card.tier-card--featured",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "24px 0px 24px 18px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 18,
+            "y": 2913,
+            "width": 339,
+            "height": 221
+          }
+        },
+        {
+          "selector": "article.tier-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "24px 0px 24px 0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 18,
+            "y": 3135,
+            "width": 339,
+            "height": 220
+          }
+        },
+        {
+          "selector": "footer#contact.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 72px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3409,
+            "width": 375,
+            "height": 325
+          }
+        },
+        {
+          "selector": "nav.footer-nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "14px 24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 18,
+            "y": 3609,
+            "width": 339,
+            "height": 53
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "320x568": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-320x568-full.png",
+        "fold": "viewport-320x568-fold.png",
+        "clip": null
+      },
+      "title": "Helios Telemetry — Edge Trace Sampling",
+      "bodyCanvasHex": "#F4F1EA",
+      "bodyInkHex": "#1A1917",
+      "bodyFontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#EAE4D7",
+            "raw": "rgb(234, 228, 215)",
+            "count": 3,
+            "sampleSelectors": [
+              "figure.hero-figure",
+              "img",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "body",
+              "header#top.site-header"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn-primary"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 35,
+            "sampleSelectors": [
+              "body",
+              "a.logo",
+              "h1",
+              "a.btn-secondary"
+            ]
+          },
+          {
+            "hex": "#5C574F",
+            "raw": "rgb(92, 87, 79)",
+            "count": 25,
+            "sampleSelectors": [
+              "a",
+              "p.hero-lede",
+              "figcaption",
+              "p.body-prose"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 14,
+            "sampleSelectors": [
+              "span.eyebrow-num",
+              "span.badge",
+              "span",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#0000EE",
+            "raw": "rgb(0, 0, 238)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.skip-link"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.btn-primary"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#D5CFC2",
+            "raw": "rgb(213, 207, 194)",
+            "count": 37,
+            "sampleSelectors": [
+              "header#top.site-header",
+              "section.section.hero",
+              "figure.hero-figure",
+              "figcaption"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 7,
+            "sampleSelectors": [
+              "th",
+              "th.num",
+              "div.tier-grid"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 3,
+            "sampleSelectors": [
+              "a.btn-primary",
+              "blockquote",
+              "button.tab-btn"
+            ]
+          },
+          {
+            "hex": "#857E72",
+            "raw": "rgb(133, 126, 114)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.btn-secondary",
+              "button#ring-toggle.disclosure-btn"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "30px",
+          "fontWeight": "400",
+          "lineHeight": "33.6px",
+          "letterSpacing": "-0.6px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 204,
+            "width": 288,
+            "height": 202
+          },
+          "estimatedLines": 6,
+          "charCount": 111,
+          "textSnippet": "Deterministic tail-based trace sampling across multi-region edge collectors without losing"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "26px",
+          "fontWeight": "400",
+          "lineHeight": "29.9px",
+          "letterSpacing": "-0.26px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 1150,
+            "width": 288,
+            "height": 90
+          },
+          "estimatedLines": 3,
+          "charCount": 66,
+          "textSnippet": "Zero-drop tail retention under bursty multi-tenant ingestion loads"
+        },
+        {
+          "role": "h2",
+          "selector": "h2",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "26px",
+          "fontWeight": "400",
+          "lineHeight": "29.9px",
+          "letterSpacing": "-0.26px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 1849,
+            "width": 288,
+            "height": 30
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Benchmarks"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.tiers-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "26px",
+          "fontWeight": "400",
+          "lineHeight": "29.9px",
+          "letterSpacing": "-0.26px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 2724,
+            "width": 288,
+            "height": 30
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Deployment Tiers"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 2835,
+            "width": 288,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 17,
+          "textSnippet": "Starter Collector"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 36,
+            "y": 3056,
+            "width": 268,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Dedicated Edge"
+        },
+        {
+          "role": "h3",
+          "selector": "h3",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "27.5px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 3301,
+            "width": 288,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Enterprise Sovereign"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 149,
+            "width": 288,
+            "height": 39
+          },
+          "estimatedLines": 2,
+          "charCount": 45,
+          "textSnippet": "01 / OTLP v1.3 / Multi-Region Edge Collectors"
+        },
+        {
+          "role": "p",
+          "selector": "p.hero-lede",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 434,
+            "width": 288,
+            "height": 165
+          },
+          "estimatedLines": 6,
+          "charCount": 199,
+          "textSnippet": "Helios Telemetry routes every span of a distributed trace to the same regional ring buffer"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 1114,
+            "width": 288,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 18,
+          "textSnippet": "02 / Edge Pipeline"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 29,
+            "width": 110,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 13,
+          "textSnippet": "Edge Pipeline"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 142,
+            "y": 29,
+            "width": 84,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 10,
+          "textSnippet": "Benchmarks"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 68,
+            "width": 135,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Deployment Tiers"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn-primary",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.44px",
+          "textTransform": "uppercase",
+          "color": "#F4F1EA",
+          "backgroundColor": "#8C3F2B",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 623,
+            "width": 288,
+            "height": 47
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Inspect Live Benchmarks"
+        },
+        {
+          "role": "button-cta",
+          "selector": "a.btn-secondary",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.44px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 684,
+            "width": 288,
+            "height": 47
+          },
+          "estimatedLines": 1,
+          "charCount": 24,
+          "textSnippet": "Compare Deployment Tiers"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#ring-toggle.disclosure-btn",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11.5px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "1.15px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 1654,
+            "width": 288,
+            "height": 54
+          },
+          "estimatedLines": 2,
+          "charCount": 45,
+          "textSnippet": "Inspect deterministic hash-ring specification"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 2149,
+            "width": 68,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 7,
+          "textSnippet": "Profile"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 84,
+            "y": 2149,
+            "width": 76,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 8,
+          "textSnippet": "Workload"
+        },
+        {
+          "role": "table-th",
+          "selector": "th.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 159,
+            "y": 2149,
+            "width": 170,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Sustained Rate"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.code",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 2192,
+            "width": 68,
+            "height": 84
+          },
+          "estimatedLines": 2,
+          "charCount": 5,
+          "textSnippet": "HT-01"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.entity",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 84,
+            "y": 2192,
+            "width": 76,
+            "height": 84
+          },
+          "estimatedLines": 2,
+          "charCount": 9,
+          "textSnippet": "gRPC Mesh"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 159,
+            "y": 2192,
+            "width": 170,
+            "height": 84
+          },
+          "estimatedLines": 2,
+          "charCount": 15,
+          "textSnippet": "420,000 spans/s"
+        },
+        {
+          "role": "blockquote",
+          "selector": "blockquote",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "30.36px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 16,
+            "y": 1467,
+            "width": 288,
+            "height": 160
+          },
+          "estimatedLines": 5,
+          "charCount": 105,
+          "textSnippet": "Sampling should shrink storage bills without hiding the single checkout trace that timed o"
+        }
+      ],
+      "landmarks": [
+        {
+          "selector": "header#top.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 320,
+            "height": 97
+          }
+        },
+        {
+          "selector": "nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "10px 16px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 16,
+            "y": 29,
+            "width": 288,
+            "height": 67
+          }
+        },
+        {
+          "selector": "main#main-content",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 97,
+            "width": 320,
+            "height": 3426
+          }
+        },
+        {
+          "selector": "section.section.hero",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 97,
+            "width": 320,
+            "height": 965
+          }
+        },
+        {
+          "selector": "section#pipeline.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1062,
+            "width": 320,
+            "height": 699
+          }
+        },
+        {
+          "selector": "section#benchmarks.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1761,
+            "width": 320,
+            "height": 875
+          }
+        },
+        {
+          "selector": "section#tiers.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 2636,
+            "width": 320,
+            "height": 887
+          }
+        },
+        {
+          "selector": "article.tier-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "24px 0px 24px 0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 16,
+            "y": 2783,
+            "width": 288,
+            "height": 221
+          }
+        },
+        {
+          "selector": "article.tier-card.tier-card--featured",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "24px 0px 24px 18px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 16,
+            "y": 3004,
+            "width": 288,
+            "height": 246
+          }
+        },
+        {
+          "selector": "article.tier-card",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "24px 0px 24px 0px",
+          "gap": "24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 16,
+            "y": 3249,
+            "width": 288,
+            "height": 220
+          }
+        },
+        {
+          "selector": "footer#contact.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 72px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 3524,
+            "width": 320,
+            "height": 325
+          }
+        },
+        {
+          "selector": "nav.footer-nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "14px 24px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 16,
+            "y": 3724,
+            "width": 288,
+            "height": 53
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    }
+  },
+  "interactions": {
+    "hover": [
+      {
+        "selector": "a.btn-secondary",
+        "before": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(133, 126, 114)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0.16s, 0.16s, 0.16s"
+        },
+        "after": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgb(234, 228, 215)",
+          "borderColor": "rgb(26, 25, 23)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "backgroundColor",
+          "borderColor"
+        ]
+      },
+      {
+        "selector": "header nav a",
+        "before": {
+          "color": "rgb(92, 87, 79)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(92, 87, 79) rgb(92, 87, 79) rgba(0, 0, 0, 0)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0.16s, 0.16s"
+        },
+        "after": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(26, 25, 23) rgb(26, 25, 23) rgb(140, 63, 43)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "color",
+          "borderColor"
+        ]
+      },
+      {
+        "selector": "a[class*='cta'], a[class*='btn']",
+        "before": {
+          "color": "rgb(244, 241, 234)",
+          "backgroundColor": "rgb(140, 63, 43)",
+          "borderColor": "rgb(140, 63, 43)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0.16s, 0.16s, 0.16s"
+        },
+        "after": {
+          "color": "rgb(244, 241, 234)",
+          "backgroundColor": "rgb(26, 25, 23)",
+          "borderColor": "rgb(26, 25, 23)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "backgroundColor",
+          "borderColor"
+        ]
+      },
+      {
+        "selector": "button",
+        "before": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(133, 126, 114)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0.16s, 0.16s, 0.16s"
+        },
+        "after": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgb(234, 228, 215)",
+          "borderColor": "rgb(26, 25, 23)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "backgroundColor",
+          "borderColor"
+        ]
+      }
+    ],
+    "focusVisible": [
+      {
+        "tag": "a",
+        "text": "Skip to main content",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Helios Telemetry",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Edge Pipeline",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Benchmarks",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      }
+    ],
+    "scroll": {
+      "before": {
+        "position": "sticky",
+        "top": 0,
+        "backgroundColor": "rgb(244, 241, 234)"
+      },
+      "after": {
+        "scrollY": 600,
+        "position": "sticky",
+        "top": 0,
+        "backgroundColor": "rgb(244, 241, 234)"
+      }
+    },
+    "click": {
+      "selector": "#ring-toggle",
+      "before": {
+        "ariaSelected": null,
+        "ariaExpanded": "false",
+        "ariaPressed": null,
+        "className": "disclosure-btn"
+      },
+      "after": {
+        "ariaSelected": null,
+        "ariaExpanded": "true",
+        "ariaPressed": null,
+        "className": "disclosure-btn"
+      }
+    }
+  },
+  "reducedMotion": {
+    "viewport": "1440x900",
+    "screenshot": "reduced-motion-1440x900.png",
+    "prefersReducedMotionMatched": true,
+    "samples": [
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "button",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      }
+    ]
+  },
+  "screenshots": [
+    "viewport-1440x900-full.png",
+    "viewport-1440x900-fold.png",
+    "viewport-375x812-full.png",
+    "viewport-375x812-fold.png",
+    "viewport-320x568-full.png",
+    "viewport-320x568-fold.png",
+    "reduced-motion-1440x900.png"
+  ]
+}

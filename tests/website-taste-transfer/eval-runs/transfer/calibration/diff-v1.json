@@ -1,0 +1,60 @@
+{
+  "schema": "website-taste-transfer.diff.v1",
+  "refDimensions": {
+    "width": 1440,
+    "height": 681
+  },
+  "candDimensions": {
+    "width": 1440,
+    "height": 681
+  },
+  "comparedDimensions": {
+    "width": 1440,
+    "height": 681
+  },
+  "dimensionMismatch": false,
+  "threshold": 16,
+  "totalComparedPixels": 980640,
+  "mismatchedPixels": 148023,
+  "mismatchRatio": 0.150945,
+  "mismatchPct": 15.09,
+  "meanAbsChannelDelta": 14.12,
+  "bands": [
+    {
+      "band": 0,
+      "yRange": [
+        0,
+        170
+      ],
+      "mismatchPct": 4.37,
+      "meanAbsChannelDelta": 1.45
+    },
+    {
+      "band": 1,
+      "yRange": [
+        170,
+        340
+      ],
+      "mismatchPct": 13.22,
+      "meanAbsChannelDelta": 17.25
+    },
+    {
+      "band": 2,
+      "yRange": [
+        340,
+        510
+      ],
+      "mismatchPct": 19.16,
+      "meanAbsChannelDelta": 21.04
+    },
+    {
+      "band": 3,
+      "yRange": [
+        510,
+        681
+      ],
+      "mismatchPct": 23.69,
+      "meanAbsChannelDelta": 16.81
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="Neutral architectural elevation study placeholder">
+  <rect width="640" height="420" fill="#EFEBE1"/>
+  <rect x="0.5" y="0.5" width="639" height="419" fill="none" stroke="#D5CFC2" stroke-width="1"/>
+  <line x1="64" y1="88" x2="576" y2="88" stroke="#8C3F2B" stroke-width="1"/>
+  <line x1="64" y1="82" x2="64" y2="94" stroke="#8C3F2B" stroke-width="1"/>
+  <line x1="576" y1="82" x2="576" y2="94" stroke="#8C3F2B" stroke-width="1"/>
+  <text x="320" y="76" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4" fill="#5C574F">SPAN 24.80 M / SOUTH ELEVATION / SCALE 1:100</text>
+  <rect x="64" y="114" width="512" height="14" fill="#1A1917"/>
+  <rect x="78" y="128" width="484" height="8" fill="#8C3F2B"/>
+  <rect x="116" y="136" width="408" height="156" fill="#E3DDD0" stroke="#BDB6A7" stroke-width="1"/>
+  <rect x="248" y="136" width="144" height="156" fill="#F4F1EA" stroke="#BDB6A7" stroke-width="1"/>
+  <g stroke="#CFC8B9" stroke-width="1">
+    <line x1="116" y1="188" x2="524" y2="188"/>
+    <line x1="116" y1="240" x2="524" y2="240"/>
+    <line x1="160" y1="136" x2="160" y2="292"/>
+    <line x1="204" y1="136" x2="204" y2="292"/>
+    <line x1="296" y1="136" x2="296" y2="292"/>
+    <line x1="344" y1="136" x2="344" y2="292"/>
+    <line x1="436" y1="136" x2="436" y2="292"/>
+    <line x1="480" y1="136" x2="480" y2="292"/>
+  </g>
+  <g fill="#F4F1EA" stroke="#1A1917" stroke-width="1">
+    <rect x="106" y="136" width="12" height="156"/>
+    <rect x="238" y="136" width="12" height="156"/>
+    <rect x="390" y="136" width="12" height="156"/>
+    <rect x="522" y="136" width="12" height="156"/>
+  </g>
+  <rect x="82" y="292" width="476" height="18" fill="#D5CFC2" stroke="#1A1917" stroke-width="1"/>
+  <line x1="44" y1="310" x2="596" y2="310" stroke="#1A1917" stroke-width="1.2"/>
+  <text x="52" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2" fill="#5C574F">FIG. 01 — HARBOR TIMBER SHELTER, ELEVATION STUDY (2025)</text>
+</svg>

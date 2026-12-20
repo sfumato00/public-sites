@@ -1,0 +1,305 @@
+{
+  "schema_version": "agent-commerce-telemetry.v1",
+  "subject_label": "US Custom Fine Jewelry D2C Platform",
+  "snapshot_date": "2026-12-19",
+  "first_date": "2026-09-16",
+  "head_sha_short": "f4fef0b9",
+  "span_days": 96,
+  "git": {
+    "total_commits": 827,
+    "pr_tagged_commits": 460,
+    "max_pr_number": 605,
+    "active_days": 50,
+    "active_day_ratio": 0.521,
+    "all_time_commits_per_cal_day": 8.61,
+    "all_time_commits_per_active_day": 16.54,
+    "all_time_prs_per_cal_day": 4.79,
+    "all_time_prs_per_active_day": 10.7,
+    "commit_daily_distribution": {
+      "p25": 4,
+      "median": 10,
+      "p75": 24,
+      "max": 91
+    },
+    "pr_daily_distribution": {
+      "p25": 3,
+      "median": 7,
+      "p75": 15,
+      "max": 51
+    },
+    "rolling_30d": {
+      "commits": 72,
+      "prs": 72,
+      "active_days": 6,
+      "per_cal_day": 2.4,
+      "per_active_day": 12
+    },
+    "rolling_7d": {
+      "commits": 72,
+      "prs": 72,
+      "active_days": 6,
+      "per_cal_day": 10.29,
+      "per_active_day": 12
+    },
+    "weekly_series": [
+      {
+        "week": "2026-W38",
+        "commits": 182,
+        "prs": 0,
+        "cumulative_commits": 182
+      },
+      {
+        "week": "2026-W39",
+        "commits": 60,
+        "prs": 0,
+        "cumulative_commits": 242
+      },
+      {
+        "week": "2026-W40",
+        "commits": 260,
+        "prs": 135,
+        "cumulative_commits": 502
+      },
+      {
+        "week": "2026-W41",
+        "commits": 83,
+        "prs": 83,
+        "cumulative_commits": 585
+      },
+      {
+        "week": "2026-W42",
+        "commits": 21,
+        "prs": 21,
+        "cumulative_commits": 606
+      },
+      {
+        "week": "2026-W43",
+        "commits": 109,
+        "prs": 109,
+        "cumulative_commits": 715
+      },
+      {
+        "week": "2026-W44",
+        "commits": 21,
+        "prs": 21,
+        "cumulative_commits": 736
+      },
+      {
+        "week": "2026-W45",
+        "commits": 18,
+        "prs": 18,
+        "cumulative_commits": 754
+      },
+      {
+        "week": "2026-W46",
+        "commits": 0,
+        "prs": 0,
+        "cumulative_commits": 754
+      },
+      {
+        "week": "2026-W47",
+        "commits": 1,
+        "prs": 1,
+        "cumulative_commits": 755
+      },
+      {
+        "week": "2026-W48",
+        "commits": 0,
+        "prs": 0,
+        "cumulative_commits": 755
+      },
+      {
+        "week": "2026-W49",
+        "commits": 0,
+        "prs": 0,
+        "cumulative_commits": 755
+      },
+      {
+        "week": "2026-W50",
+        "commits": 0,
+        "prs": 0,
+        "cumulative_commits": 755
+      },
+      {
+        "week": "2026-W51",
+        "commits": 72,
+        "prs": 72,
+        "cumulative_commits": 827
+      }
+    ]
+  },
+  "inventory": {
+    "active_edge_workers": 5,
+    "paused_legacy_workers": 1,
+    "catalog_definitions": 32,
+    "active_sellable_skus": 30,
+    "test_files": 260,
+    "verified_test_cases_min": 4468,
+    "perf_budget_brotli_bytes": {
+      "entry_script": 145000,
+      "entry_style": 11500,
+      "home_html": 8500
+    },
+    "tasks_source": "local_trellis",
+    "archived_tasks": 304,
+    "active_tasks": 40
+  },
+  "milestones_achieved": [
+    {
+      "date": "2026-09-15",
+      "phase": "Phase 0 · Foundation",
+      "title": "Monorepo, schema SSOT & provisioning",
+      "summary": "Initialized typed commerce schemas, OpenAPI conformance checks, and declarative catalog tooling.",
+      "evidence": "Repo bootstrap & test harness"
+    },
+    {
+      "date": "2026-10-14",
+      "phase": "Phase 1 · Edge Storefront & Compliance",
+      "title": "Edge SSR, DDP pricing & GDPR erasure",
+      "summary": "Shipped edge-cached SSR catalog within a strict 145 KB Brotli budget, landed-cost DDP pricing, and 30-day GDPR erasure pipeline.",
+      "evidence": "145 KB cap & erasure floor"
+    },
+    {
+      "date": "2026-12-17",
+      "phase": "Phase 2 · Independent Commerce Core",
+      "title": "Shopify-free Stripe & dual D1 checkout",
+      "summary": "Launched snapshot storefront with stateless cart pricing, Stripe Live manual pre-authorization, independent Orders D1 ledger, and 4-hourly expiry protection.",
+      "evidence": "Zero legacy prod API calls"
+    },
+    {
+      "date": "2026-12-18",
+      "phase": "Phase 3 · Owned Platform & Cloud Sandbox",
+      "title": "Zero-SDK OIDC BFF, R2 bus & Sandbox CI",
+      "summary": "Integrated external CIAM via pure Web Crypto OIDC BFF (0 B storefront JS), zero-PII R2 event streams, automated daily GDPR cron, and 1:1 Cloud Sandbox CI gating.",
+      "evidence": "sandbox-verified & <60s rollback"
+    },
+    {
+      "date": "2026-12-19",
+      "phase": "Phase 4 · Three-Plane Isolation & Monitoring",
+      "title": "Isolated read-only monitor & T1-T13",
+      "summary": "Merged independent 10-minute read-only production monitor Worker on a separate account with zero write credentials and ratified the v2 deterministic fulfillment contract.",
+      "evidence": "Read-only ops & GAP-0..8 audit"
+    }
+  ],
+  "shipped_capabilities": [
+    {
+      "layer": "Storefront & Edge",
+      "capability": "Edge SSR + 30-SKU Committed Catalog Snapshot",
+      "status": "live_production",
+      "detail": "Serves 30 active made-to-order fine jewelry SKUs with zero third-party commerce API calls and strict 145 KB Brotli entryScript budget."
+    },
+    {
+      "layer": "Payments & Ledger",
+      "capability": "Stripe Live Manual Pre-Authorization + Independent Orders D1",
+      "status": "live_production",
+      "detail": "3-business-day supplier confirm window, HMAC-verified webhooks, read-back PI validation, and 4-hourly auto-release protection 24h before expiry."
+    },
+    {
+      "layer": "Identity & Privacy",
+      "capability": "Zero-Frontend-SDK OIDC BFF + Automated Daily GDPR Erasure Cron",
+      "status": "live_production",
+      "detail": "Pure Web Crypto PKCE + JWKS session sealing (HttpOnly AES-256-GCM), OTP order lookup/claim, 48h erasure cooling-off, and 21-day encrypted R2 backups."
+    },
+    {
+      "layer": "Telemetry & Events",
+      "capability": "Zero-PII First-Party R2 Event Streams + Domain Event Queue",
+      "status": "live_production",
+      "detail": "Anonymous visitor/session telemetry and versioned domain events written to R2 without storing PII in immutable archives."
+    },
+    {
+      "layer": "Release Safety",
+      "capability": "Cloud Stripe Sandbox CI Gate + Automated E2E QA Inbox Worker",
+      "status": "live_sandbox",
+      "detail": "Isolated 1:1 Cloud Sandbox environment, agent-readable QA inbox Worker, <10s checkout pause switch, and <60s multi-env rollback."
+    },
+    {
+      "layer": "Ops Plane",
+      "capability": "Physically Isolated Permanently Read-Only Monitor Worker",
+      "status": "code_merged_pending_ops",
+      "detail": "Probes production every 10 minutes from a separate Workers Free account holding zero production write credentials; awaits one-time KV/webhook binding."
+    }
+  ],
+  "open_gaps": [
+    {
+      "id": "GAP-0",
+      "severity": "P0",
+      "area": "Transactional order email dispatch",
+      "status": "resolved_on_main",
+      "summary": "Local operator CLI lacks edge email bindings and can silently record terminal dry_run states without external API credentials.",
+      "mitigation": "Resolved on main: Worker-native email bindings and payment_intent.succeeded flush eliminate local CLI dry_run deadlocks.",
+      "milestone_ref": "M1"
+    },
+    {
+      "id": "GAP-1",
+      "severity": "P0",
+      "area": "FTC repeat-delay consent, multi-refund receipts & expiry pagination",
+      "status": "resolved_on_main",
+      "summary": "Repeat delay template contained silent-consent wording; refund receipts shared a static round key; authorization scan capped at 20 rows.",
+      "mitigation": "Resolved on main: explicit FTC repeat-delay consent, per-event refund receipt keys, and expiry-ordered pagination merged.",
+      "milestone_ref": "M1"
+    },
+    {
+      "id": "GAP-8",
+      "severity": "P0",
+      "area": "Cloud monitor provisioning & off-workstation backup/reconciliation",
+      "status": "open_engineering",
+      "summary": "Read-only monitor awaits one-time isolated KV/webhook secrets; scheduled reconciliation and encrypted backups still trigger from local CLI.",
+      "mitigation": "Provision isolated monitor KV/secrets and migrate scheduled 4-way reconciliation and backup triggers into cloud cron jobs.",
+      "milestone_ref": "M1"
+    },
+    {
+      "id": "GAP-4a/b/c",
+      "severity": "P1",
+      "area": "Production shipment ledger, buyer tracking UI & E3 overdue cron",
+      "status": "open_engineering",
+      "summary": "Orders ledger tracks 6 payment states only; buyer order-status and account views do not yet render carrier tracking or FTC delay consent deadlines.",
+      "mitigation": "Add order_fulfillment tracking schema, render carrier/tracking state on lookup & account routes, and add 2-business-day overdue & FTC deadline sweeps.",
+      "milestone_ref": "M2"
+    },
+    {
+      "id": "GAP-3c",
+      "severity": "P1",
+      "area": "Structured supplier mobile intake & isolated factory API",
+      "status": "open_engineering",
+      "summary": "Supplier dispatch specs and QC photos currently pass manually through chat rather than structured per-work-order intake.",
+      "mitigation": "Deploy mobile operator intake and an isolated (supplier_id, work_order_id, dispatch_round) external factory submission API.",
+      "milestone_ref": "M2"
+    },
+    {
+      "id": "GAP-3b",
+      "severity": "P1",
+      "area": "D1 money-movement lease locks, action_intents & 4-way reconciliation",
+      "status": "open_engineering",
+      "summary": "Cross-system retries and concurrent CLI/cron money actions require single-entry D1 atomic leases and UNKNOWN_PENDING_VERIFY read-back convergence.",
+      "mitigation": "Implement T1-T13 Transactional Outbox, atomic budget reservations, 5 independent kill switches, and G1-G3 controlled-clock sandbox replay.",
+      "milestone_ref": "M3"
+    },
+    {
+      "id": "GAP-5",
+      "severity": "P1",
+      "area": "Exogenous DDP freight, jewelry transit insurance & Track A/B samples",
+      "status": "open_external_gate",
+      "summary": "Written insured DDP carrier contracts, per-shipment liability caps, and physical Track A vs Track B QC sample benchmarks remain pending.",
+      "mitigation": "Execute parallel Track A factory direct-QC sample audit and Track B independent regional 3PL underwriting before any volume scaling.",
+      "milestone_ref": "M3"
+    },
+    {
+      "id": "GAP-6",
+      "severity": "P1",
+      "area": "Catalog-accurate QC schema, OWASP buyer actions & G4-G6 replay",
+      "status": "open_engineering",
+      "summary": "Multi-stone fancy-color certification rules, fancy-shape cut='NG' handling, perceptual image-hash anti-reuse, and RMA/exchange state machine are in design.",
+      "mitigation": "Build catalog-accurate QC validator, GET-read/POST-confirm + OTP buyer action links, and full G4-G6 synthetic counterexample replay suite.",
+      "milestone_ref": "M3"
+    },
+    {
+      "id": "GAP-7",
+      "severity": "P2",
+      "area": "Post-delivery reviews, loyalty decoupling & DomainEventV1 consumers",
+      "status": "planned_phase_2",
+      "summary": "Production snapshot routes defer verified buyer review writes and loyalty ledgers until organic fulfillment volume begins; domain queue archives to R2.",
+      "mitigation": "Decouple review/loyalty models from legacy identifiers, wire idempotent DomainEventV1 consumers, and retire legacy staging after 30d + real fulfilled orders.",
+      "milestone_ref": "M4"
+    }
+  ]
+}

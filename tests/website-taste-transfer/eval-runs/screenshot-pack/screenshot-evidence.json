@@ -1,0 +1,671 @@
+{
+  "schema": "website-taste-transfer.screenshot-evidence.v1",
+  "sourceType": "screenshot_pack",
+  "analyzedAt": "2026-12-20T00:29:38.663Z",
+  "views": {
+    "desktop": {
+      "input": "tests/website-taste-transfer/fixtures/reference-screenshot/reference-desktop-1440x900.png",
+      "provenance": "Measured (screenshot pixels)",
+      "dimensions": {
+        "width": 1440,
+        "height": 2167,
+        "aspectRatio": 0.665
+      },
+      "canvasHex": "#F4F1EA",
+      "dominantColors": [
+        {
+          "hex": "#F4F1EA",
+          "pixelCount": 2733416,
+          "coveragePct": 87.6,
+          "luminance": 241
+        },
+        {
+          "hex": "#EAE4D7",
+          "pixelCount": 90280,
+          "coveragePct": 2.89,
+          "luminance": 228
+        },
+        {
+          "hex": "#EFEAE0",
+          "pixelCount": 65726,
+          "coveragePct": 2.11,
+          "luminance": 234
+        },
+        {
+          "hex": "#E3DCCD",
+          "pixelCount": 36284,
+          "coveragePct": 1.16,
+          "luminance": 220
+        },
+        {
+          "hex": "#E6DFD1",
+          "pixelCount": 31636,
+          "coveragePct": 1.01,
+          "luminance": 223
+        },
+        {
+          "hex": "#D5CFC2",
+          "pixelCount": 28859,
+          "coveragePct": 0.92,
+          "luminance": 207
+        },
+        {
+          "hex": "#1A1917",
+          "pixelCount": 25658,
+          "coveragePct": 0.82,
+          "luminance": 25
+        },
+        {
+          "hex": "#8C3F2B",
+          "pixelCount": 11250,
+          "coveragePct": 0.36,
+          "luminance": 84
+        },
+        {
+          "hex": "#DDD6C7",
+          "pixelCount": 11008,
+          "coveragePct": 0.35,
+          "luminance": 214
+        },
+        {
+          "hex": "#E9E3D6",
+          "pixelCount": 3899,
+          "coveragePct": 0.12,
+          "luminance": 227
+        }
+      ],
+      "accentCandidates": [
+        {
+          "hex": "#8C3F2B",
+          "pixelCount": 11250,
+          "coveragePct": 0.36,
+          "chroma": 97
+        },
+        {
+          "hex": "#C6A596",
+          "pixelCount": 352,
+          "coveragePct": 0.01,
+          "chroma": 48
+        },
+        {
+          "hex": "#B28171",
+          "pixelCount": 270,
+          "coveragePct": 0.01,
+          "chroma": 65
+        },
+        {
+          "hex": "#D1B4A8",
+          "pixelCount": 125,
+          "coveragePct": 0,
+          "chroma": 41
+        },
+        {
+          "hex": "#AE7867",
+          "pixelCount": 98,
+          "coveragePct": 0,
+          "chroma": 71
+        }
+      ],
+      "horizontalRules": [
+        {
+          "y": 68,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 1439,
+          "spanPx": 1440,
+          "fullBleed": true
+        },
+        {
+          "y": 680,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 1439,
+          "spanPx": 1440,
+          "fullBleed": true
+        },
+        {
+          "y": 939,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 140,
+          "xEnd": 1299,
+          "spanPx": 1160,
+          "fullBleed": false
+        },
+        {
+          "y": 1010,
+          "thicknessPx": 1,
+          "hex": "#1A1917",
+          "xStart": 140,
+          "xEnd": 1299,
+          "spanPx": 1160,
+          "fullBleed": false
+        },
+        {
+          "y": 1080,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 140,
+          "xEnd": 1299,
+          "spanPx": 1160,
+          "fullBleed": false
+        },
+        {
+          "y": 1149,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 140,
+          "xEnd": 1299,
+          "spanPx": 1160,
+          "fullBleed": false
+        },
+        {
+          "y": 1218,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 140,
+          "xEnd": 1299,
+          "spanPx": 1160,
+          "fullBleed": false
+        },
+        {
+          "y": 1288,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 140,
+          "xEnd": 1299,
+          "spanPx": 1160,
+          "fullBleed": false
+        },
+        {
+          "y": 1373,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 1439,
+          "spanPx": 1440,
+          "fullBleed": true
+        },
+        {
+          "y": 1930,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 1439,
+          "spanPx": 1440,
+          "fullBleed": true
+        }
+      ],
+      "fullBleedRuleCount": 4,
+      "contentRails": {
+        "leftRailX": 140,
+        "rightRailX": 1299,
+        "contentWidthPx": 1160,
+        "outerMarginLeftPx": 140,
+        "outerMarginRightPx": 140,
+        "symmetricMargins": true
+      },
+      "headerRails": {
+        "bandYRange": [
+          0,
+          68
+        ],
+        "leftRailX": 140,
+        "rightRailX": 1297,
+        "outerMarginLeftPx": 140,
+        "outerMarginRightPx": 142
+      },
+      "cornerChecks": [
+        {
+          "hex": "#8C3F2B",
+          "bbox": {
+            "x0": 140,
+            "y0": 548,
+            "x1": 345,
+            "y1": 595,
+            "width": 206,
+            "height": 48
+          },
+          "sharpCornerCount": 4,
+          "likelyZeroRadius": true
+        }
+      ]
+    },
+    "mobile": {
+      "input": "tests/website-taste-transfer/eval-runs/analysis-url/evidence/viewport-375x812-full.png",
+      "provenance": "Measured (screenshot pixels)",
+      "dimensions": {
+        "width": 375,
+        "height": 3233,
+        "aspectRatio": 0.116
+      },
+      "canvasHex": "#F4F1EA",
+      "dominantColors": [
+        {
+          "hex": "#F4F1EA",
+          "pixelCount": 979128,
+          "coveragePct": 80.76,
+          "luminance": 241
+        },
+        {
+          "hex": "#EAE4D7",
+          "pixelCount": 58058,
+          "coveragePct": 4.79,
+          "luminance": 228
+        },
+        {
+          "hex": "#EFEAE0",
+          "pixelCount": 34710,
+          "coveragePct": 2.86,
+          "luminance": 234
+        },
+        {
+          "hex": "#E6DFD1",
+          "pixelCount": 16960,
+          "coveragePct": 1.4,
+          "luminance": 223
+        },
+        {
+          "hex": "#E3DCCD",
+          "pixelCount": 13326,
+          "coveragePct": 1.1,
+          "luminance": 220
+        },
+        {
+          "hex": "#D5CFC2",
+          "pixelCount": 12082,
+          "coveragePct": 1,
+          "luminance": 207
+        },
+        {
+          "hex": "#8C3F2B",
+          "pixelCount": 10331,
+          "coveragePct": 0.85,
+          "luminance": 84
+        },
+        {
+          "hex": "#1A1917",
+          "pixelCount": 10208,
+          "coveragePct": 0.84,
+          "luminance": 25
+        },
+        {
+          "hex": "#DDD6C7",
+          "pixelCount": 5518,
+          "coveragePct": 0.46,
+          "luminance": 214
+        },
+        {
+          "hex": "#E9E3D6",
+          "pixelCount": 2040,
+          "coveragePct": 0.17,
+          "luminance": 227
+        }
+      ],
+      "accentCandidates": [
+        {
+          "hex": "#8C3F2B",
+          "pixelCount": 10331,
+          "coveragePct": 0.85,
+          "chroma": 97
+        },
+        {
+          "hex": "#956151",
+          "pixelCount": 233,
+          "coveragePct": 0.02,
+          "chroma": 68
+        },
+        {
+          "hex": "#9A5744",
+          "pixelCount": 200,
+          "coveragePct": 0.02,
+          "chroma": 86
+        },
+        {
+          "hex": "#C0988B",
+          "pixelCount": 85,
+          "coveragePct": 0.01,
+          "chroma": 53
+        },
+        {
+          "hex": "#8D412D",
+          "pixelCount": 70,
+          "coveragePct": 0.01,
+          "chroma": 96
+        }
+      ],
+      "horizontalRules": [
+        {
+          "y": 86,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 374,
+          "spanPx": 375,
+          "fullBleed": true
+        },
+        {
+          "y": 616,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 633,
+          "thicknessPx": 1,
+          "hex": "#E0D9CB",
+          "xStart": 36,
+          "xEnd": 338,
+          "spanPx": 303,
+          "fullBleed": false
+        },
+        {
+          "y": 634,
+          "thicknessPx": 1,
+          "hex": "#EAE4DA",
+          "xStart": 36,
+          "xEnd": 338,
+          "spanPx": 303,
+          "fullBleed": false
+        },
+        {
+          "y": 668,
+          "thicknessPx": 3,
+          "hex": "#EFEAE0",
+          "xStart": 37,
+          "xEnd": 337,
+          "spanPx": 301,
+          "fullBleed": false
+        },
+        {
+          "y": 671,
+          "thicknessPx": 1,
+          "hex": "#D8C3B6",
+          "xStart": 58,
+          "xEnd": 316,
+          "spanPx": 259,
+          "fullBleed": false
+        },
+        {
+          "y": 672,
+          "thicknessPx": 1,
+          "hex": "#E3D5CA",
+          "xStart": 58,
+          "xEnd": 316,
+          "spanPx": 259,
+          "fullBleed": false
+        },
+        {
+          "y": 685,
+          "thicknessPx": 1,
+          "hex": "#DBD6CD",
+          "xStart": 57,
+          "xEnd": 317,
+          "spanPx": 261,
+          "fullBleed": false
+        },
+        {
+          "y": 694,
+          "thicknessPx": 1,
+          "hex": "#956151",
+          "xStart": 71,
+          "xEnd": 303,
+          "spanPx": 233,
+          "fullBleed": false
+        },
+        {
+          "y": 695,
+          "thicknessPx": 2,
+          "hex": "#8C3F2B",
+          "xStart": 71,
+          "xEnd": 303,
+          "spanPx": 233,
+          "fullBleed": false
+        },
+        {
+          "y": 782,
+          "thicknessPx": 1,
+          "hex": "#A6A297",
+          "xStart": 66,
+          "xEnd": 308,
+          "spanPx": 243,
+          "fullBleed": false
+        },
+        {
+          "y": 783,
+          "thicknessPx": 1,
+          "hex": "#928F88",
+          "xStart": 65,
+          "xEnd": 309,
+          "spanPx": 245,
+          "fullBleed": false
+        },
+        {
+          "y": 824,
+          "thicknessPx": 1,
+          "hex": "#EAE4DA",
+          "xStart": 36,
+          "xEnd": 338,
+          "spanPx": 303,
+          "fullBleed": false
+        },
+        {
+          "y": 825,
+          "thicknessPx": 1,
+          "hex": "#E0D9CB",
+          "xStart": 36,
+          "xEnd": 338,
+          "spanPx": 303,
+          "fullBleed": false
+        },
+        {
+          "y": 842,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 903,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 956,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 374,
+          "spanPx": 375,
+          "fullBleed": true
+        },
+        {
+          "y": 1345,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 1415,
+          "thicknessPx": 1,
+          "hex": "#1A1917",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 1556,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 1690,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 1824,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 1958,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 2011,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 374,
+          "spanPx": 375,
+          "fullBleed": true
+        },
+        {
+          "y": 2507,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 354,
+          "spanPx": 337,
+          "fullBleed": false
+        },
+        {
+          "y": 2542,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 354,
+          "spanPx": 337,
+          "fullBleed": false
+        },
+        {
+          "y": 2571,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 18,
+          "xEnd": 356,
+          "spanPx": 339,
+          "fullBleed": false
+        },
+        {
+          "y": 2896,
+          "thicknessPx": 1,
+          "hex": "#D5CFC2",
+          "xStart": 0,
+          "xEnd": 374,
+          "spanPx": 375,
+          "fullBleed": true
+        }
+      ],
+      "fullBleedRuleCount": 4,
+      "contentRails": {
+        "leftRailX": 18,
+        "rightRailX": 356,
+        "contentWidthPx": 339,
+        "outerMarginLeftPx": 18,
+        "outerMarginRightPx": 18,
+        "symmetricMargins": true
+      },
+      "headerRails": {
+        "bandYRange": [
+          0,
+          86
+        ],
+        "leftRailX": 0,
+        "rightRailX": 223,
+        "outerMarginLeftPx": 0,
+        "outerMarginRightPx": 151
+      },
+      "cornerChecks": [
+        {
+          "hex": "#8C3F2B",
+          "bbox": {
+            "x0": 18,
+            "y0": 474,
+            "x1": 223,
+            "y1": 520,
+            "width": 206,
+            "height": 47
+          },
+          "sharpCornerCount": 4,
+          "likelyZeroRadius": true
+        }
+      ]
+    }
+  },
+  "coverageMatrix": {
+    "observed": [
+      "desktop",
+      "mobile"
+    ],
+    "unknown": [
+      "tablet",
+      "hover",
+      "focus-visible",
+      "scroll",
+      "reduced-motion",
+      "holdout"
+    ],
+    "blindTestEligible": false,
+    "note": "No holdout screenshot supplied: report blind test as Not Executed and never fabricate holdout coverage."
+  },
+  "derivedTargetDefaults": {
+    "tablet": {
+      "provenance": "Derived Target Default (unobserved in reference)",
+      "defaultRule": "Collapse multi-column grids to 1fr at <=900px with 24px horizontal padding, preserving reading order."
+    },
+    "hover": {
+      "provenance": "Derived Target Default (unobserved in reference)",
+      "defaultRule": "Shift link/button ink or border quietly toward primary ink or accent (150–160ms ease) without adding shadows or scaling."
+    },
+    "focus-visible": {
+      "provenance": "Derived Target Default (unobserved in reference)",
+      "defaultRule": "Enforce WCAG-compliant outline: 2px solid var(--accent); outline-offset: 3px on all interactive controls."
+    },
+    "scroll": {
+      "provenance": "Derived Target Default (unobserved in reference)",
+      "defaultRule": "Keep header flat (position: sticky or static) with 1px hairline bottom rule and zero scroll-triggered drop shadows."
+    },
+    "reduced-motion": {
+      "provenance": "Derived Target Default (unobserved in reference)",
+      "defaultRule": "Honor @media (prefers-reduced-motion: reduce) with scroll-behavior: auto and 0.01ms transition/animation durations."
+    },
+    "holdout": {
+      "provenance": "Blind Test Not Executed (unobserved in reference)",
+      "defaultRule": "Report holdout coverage gap honestly; do not claim a completed holdout blind test until an uninspected inner-page reference is supplied."
+    }
+  }
+}

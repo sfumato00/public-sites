@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Root-Relative Virtual Route Fixture</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <a class="brand" href="/">Virtual Route Fixture</a>
+        <span class="brand">HTTP Origin Mode</span>
+      </header>
+      <h1>Root-relative styles, ES modules, and SVG assets without loopback sockets.</h1>
+      <button
+        id="route-toggle"
+        class="cta"
+        type="button"
+        aria-expanded="false"
+        aria-controls="route-panel"
+      >
+        Toggle Route Diagnostics
+      </button>
+      <div id="route-panel" class="panel" hidden>
+        ES module /app.js hydrated and /styles.css loaded cleanly via Playwright virtual route.
+      </div>
+      <figure>
+        <img src="/assets/mark.svg" width="640" height="320" alt="Virtual route schematic diagram" />
+      </figure>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

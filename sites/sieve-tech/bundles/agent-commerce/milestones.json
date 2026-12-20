@@ -1,0 +1,73 @@
+{
+  "schema_version": "agent-commerce-milestones.v1",
+  "milestones": [
+    {
+      "id": "M1",
+      "code": "M1",
+      "title": "Monitor Activation & Off-Workstation Ops Cutover",
+      "scope": "GAP-0/GAP-1 resolved on main; remaining M1 work covers GAP-8 isolated read-only monitor KV/webhook activation and off-workstation backup/reconciliation cron.",
+      "depends_on": [],
+      "engineering_prs_p50": 4,
+      "engineering_prs_p85": 7,
+      "external_floor_days_p50": 2,
+      "external_floor_days_p85": 4,
+      "external_gate_note": "Owner legal sign-off on FTC delay copy & one-time isolated monitor secret provisioning."
+    },
+    {
+      "id": "M2",
+      "code": "M2",
+      "title": "Fulfillment Tracking Ledger, E3 Overdue Cron & Mobile Intake",
+      "scope": "GAP-4a/b/c order_fulfillment tracking schema + buyer tracking UI + FTC deadline sweep, plus GAP-3c structured supplier mobile intake.",
+      "depends_on": [
+        "M1"
+      ],
+      "engineering_prs_p50": 14,
+      "engineering_prs_p85": 22,
+      "external_floor_days_p50": 4,
+      "external_floor_days_p85": 7,
+      "external_gate_note": "Operator workflow selection and isolated supplier endpoint sandbox verification."
+    },
+    {
+      "id": "M3",
+      "code": "M3",
+      "title": "Stage 2 Synthetic Counterexample Replay (G1-G6) & Supply-Chain Contracts",
+      "scope": "GAP-3b/GAP-6 D1 atomic leases, action_intents outbox, 4-way recon, catalog-accurate QC + G1-G6 replay; GAP-5 Track A sample vs Track B 3PL contracts.",
+      "depends_on": [
+        "M2"
+      ],
+      "engineering_prs_p50": 24,
+      "engineering_prs_p85": 36,
+      "external_floor_days_p50": 18,
+      "external_floor_days_p85": 28,
+      "external_gate_note": "Exogenous floor: physical jewelry sample fabrication, DDP carrier/insurance underwriting & written SLA contracts."
+    },
+    {
+      "id": "M4",
+      "code": "M4",
+      "title": "Stage 3 Isolated Read-Only Shadow, Privacy Review & Legacy Retirement",
+      "scope": "De-identified live-order shadow comparison (zero write bindings), external model zero-retention privacy review, GAP-7 Phase 2 consumers, and legacy staging retirement.",
+      "depends_on": [
+        "M3"
+      ],
+      "engineering_prs_p50": 16,
+      "engineering_prs_p85": 24,
+      "external_floor_days_p50": 14,
+      "external_floor_days_p85": 21,
+      "external_gate_note": "Exogenous floor: live cohort observation window, GDPR/privacy sign-off, and >=30d production soak gate."
+    },
+    {
+      "id": "M5",
+      "code": "M5",
+      "title": "Stage 4 Per-Action Bounded Zero-HITL Progressive Rollout",
+      "scope": "Individually approved per-action autonomy enablement (capture, refund, insured label, settlement) under hard atomic caps and 5 independent kill switches.",
+      "depends_on": [
+        "M4"
+      ],
+      "engineering_prs_p50": 10,
+      "engineering_prs_p85": 16,
+      "external_floor_days_p50": 10,
+      "external_floor_days_p85": 18,
+      "external_gate_note": "Exogenous floor: per-action owner risk/legal approval, emergency rollback drills, and bounded cohort audit."
+    }
+  ]
+}

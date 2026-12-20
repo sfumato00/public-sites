@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kuroda &amp; Lind — Spatial Practice</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="#top">Kuroda &amp; Lind</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#works">Works</a>
+          <a href="#practice">Practice</a>
+          <a href="#contact">Commission</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="section">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">01 / Kyoto &amp; Copenhagen</p>
+            <h1 class="hero-title">Quiet timber and stone structures built for slow light.</h1>
+            <p class="hero-lede">
+              We design civic reading rooms, coastal pavilions, and private courtyards with honest
+              joinery, measurable acoustics, and zero surface ornament.
+            </p>
+            <div class="hero-actions">
+              <a class="cta-primary" href="#works">Browse Works Index</a>
+              <a class="cta-secondary" href="#practice">Read Practice Notes</a>
+            </div>
+          </div>
+
+          <figure class="hero-figure">
+            <img
+              src="./assets/pavilion.svg"
+              width="960"
+              height="640"
+              alt="Elevation drawing of Kamakura Timber Pavilion"
+            />
+            <figcaption>Fig. 01 — Kamakura Timber Pavilion, 24.8 m clear span</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="works" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">02 / Selected Works</p>
+              <h2 class="section-title">Commission Ledger</h2>
+            </div>
+            <p class="section-intro">
+              Every project is cataloged by structural system, floor area, and completion year so
+              proportions remain verifiable before site work begins.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter works by typology">
+            <button class="filter-tab" type="button" role="tab" aria-selected="true" data-filter="all">
+              All (4)
+            </button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="civic">
+              Civic
+            </button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="residential">
+              Residential
+            </button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="exhibition">
+              Exhibition
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th scope="col">Index</th>
+                  <th scope="col">Work</th>
+                  <th scope="col">Typology</th>
+                  <th scope="col">Material</th>
+                  <th scope="col" class="num">Area (sqm)</th>
+                  <th scope="col" class="num">Year</th>
+                </tr>
+              </thead>
+              <tbody id="works-tbody">
+                <tr data-typology="civic">
+                  <td class="code">KL-19</td>
+                  <td class="project-name">Kamakura Timber Pavilion</td>
+                  <td>Civic</td>
+                  <td>Hinoki cedar, basalt plinth</td>
+                  <td class="num">420</td>
+                  <td class="num">2025</td>
+                </tr>
+                <tr data-typology="residential">
+                  <td class="code">KL-17</td>
+                  <td class="project-name">Kyoto Stone Courtyard</td>
+                  <td>Residential</td>
+                  <td>Limestone, charred sugi</td>
+                  <td class="num">312</td>
+                  <td class="num">2024</td>
+                </tr>
+                <tr data-typology="exhibition">
+                  <td class="code">KL-14</td>
+                  <td class="project-name">Aarhus Acoustic Gallery</td>
+                  <td>Exhibition</td>
+                  <td>Douglas fir, lime plaster</td>
+                  <td class="num">685</td>
+                  <td class="num">2024</td>
+                </tr>
+                <tr data-typology="civic">
+                  <td class="code">KL-11</td>
+                  <td class="project-name">Naoshima Sea Shelter</td>
+                  <td>Civic</td>
+                  <td>Board-formed concrete</td>
+                  <td class="num">190</td>
+                  <td class="num">2023</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="practice" class="section">
+        <div class="container manifesto-grid">
+          <div class="manifesto-copy">
+            <p class="eyebrow">03 / Material Discipline</p>
+            <h2 class="section-title">Restraint as structural clarity</h2>
+            <p>
+              Our drawings eliminate decorative reveals, rounded moldings, and artificial shadows.
+              Light enters along deliberate axes and registers directly against raw stone and grain.
+            </p>
+            <blockquote class="pull-quote">
+              When the structure carries the entire visual weight, ornament becomes an admission of
+              uncertainty.
+            </blockquote>
+            <button
+              id="method-toggle"
+              class="disclosure-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="method-panel"
+            >
+              Inspect Acoustic &amp; Daylight Protocol
+            </button>
+            <div id="method-panel" class="disclosure-panel" hidden>
+              Each room is modeled at solstice and equinox solar angles before detailing joinery.
+              Reverberation targets stay between 0.55 s and 0.72 s using slotted cedar baffles.
+            </div>
+          </div>
+
+          <figure class="editorial-figure">
+            <img
+              src="./assets/courtyard.svg"
+              width="800"
+              height="500"
+              alt="Axial plan drawing of Kyoto Stone Courtyard"
+            />
+            <figcaption>Fig. 02 — Axial plan study, Kyoto Stone Courtyard (1:100)</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="eyebrow">04 / Commissions</p>
+          <h2 class="section-title">Studio Inquiries</h2>
+          <p class="footer-meta">KYOTO STUDIO &amp; COPENHAGEN DESK — BY APPOINTMENT</p>
+        </div>
+        <div class="footer-links">
+          <a href="mailto:studio@kurodalind.example">studio@kurodalind.example</a>
+          <a href="#top">Return to Top</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const tabs = Array.from(document.querySelectorAll(".filter-tab"));
+      const rows = Array.from(document.querySelectorAll("#works-tbody tr"));
+      for (const tab of tabs) {
+        tab.addEventListener("click", () => {
+          const filter = tab.dataset.filter;
+          for (const t of tabs) {
+            t.setAttribute("aria-selected", String(t === tab));
+          }
+          for (const row of rows) {
+            const show = filter === "all" || row.dataset.typology === filter;
+            row.hidden = !show;
+          }
+        });
+      }
+
+      const toggle = document.getElementById("method-toggle");
+      const panel = document.getElementById("method-panel");
+      if (toggle && panel) {
+        toggle.addEventListener("click", () => {
+          const next = toggle.getAttribute("aria-expanded") !== "true";
+          toggle.setAttribute("aria-expanded", String(next));
+          panel.hidden = !next;
+        });
+      }
+    </script>
+  </body>
+</html>

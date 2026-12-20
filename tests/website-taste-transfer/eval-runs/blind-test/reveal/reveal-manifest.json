@@ -1,0 +1,107 @@
+{
+  "schema": "website-taste-transfer.blind-reveal.v1",
+  "sealedAt": "2026-12-19T23:56:41Z",
+  "referenceCapturedAt": "2026-12-19T23:58:11.552Z",
+  "revealedAt": "2026-12-20T00:00:22Z",
+  "predictionHashesVerified": true,
+  "predictionManifest": {
+    "path": "tests/website-taste-transfer/eval-runs/blind-test/prediction/prediction-manifest.json",
+    "phase": "sealed-before-reveal",
+    "holdoutVisualsRead": false,
+    "verifiedFilesCount": 6,
+    "hashes": {
+      "index.html": "fc79314e7a8a92f302ecd88681e51e7075639ed8fe01e73ad8b9f70d68af81a9",
+      "styles.css": "04a52e4062cd0f5873b60c3e10909647c2d546eab6cb14f34e4cc9eadf97849c",
+      "assets/section-cut.svg": "443a5a383ded0184752067504f7c74e45f4f6f2b3ea39225e635be37b6f9725d",
+      "evidence/viewport-1440x900-full.png": "08151affb01a13bca5d6b701d97d47b6f4421e94963048bc9b565f09a94cd78c",
+      "evidence/viewport-375x812-full.png": "e61285faed89f95999cc8feeada1493bf99d7b0966f8cde26ce79fab55e73db8",
+      "evidence/evidence.json": "33f1e12cb7c8df534f07b0628a885cca6ced433299d522b033e89a9daab3a94e"
+    }
+  },
+  "referenceSource": "tests/website-taste-transfer/fixtures/reference-holdout/sealed/dossier.html",
+  "referenceEvidence": "tests/website-taste-transfer/eval-runs/blind-test/reveal/reference/evidence.json",
+  "diffMetrics": {
+    "1440x900": {
+      "diffImage": "tests/website-taste-transfer/eval-runs/blind-test/reveal/diff-1440x900.png",
+      "diffJson": "tests/website-taste-transfer/eval-runs/blind-test/reveal/diff-1440x900.json",
+      "refDimensions": {
+        "width": 1440,
+        "height": 2299
+      },
+      "candDimensions": {
+        "width": 1440,
+        "height": 1803
+      },
+      "comparedDimensions": {
+        "width": 1440,
+        "height": 1803
+      },
+      "dimensionMismatch": true,
+      "mismatchPct": 18.26,
+      "meanAbsChannelDelta": 9.56,
+      "bands": [
+        {
+          "band": 0,
+          "yRange": [0, 450],
+          "mismatchPct": 20.65
+        },
+        {
+          "band": 1,
+          "yRange": [450, 901],
+          "mismatchPct": 27.41
+        },
+        {
+          "band": 2,
+          "yRange": [901, 1352],
+          "mismatchPct": 17.43
+        },
+        {
+          "band": 3,
+          "yRange": [1352, 1803],
+          "mismatchPct": 7.54
+        }
+      ]
+    },
+    "375x812": {
+      "diffImage": "tests/website-taste-transfer/eval-runs/blind-test/reveal/diff-375x812.png",
+      "diffJson": "tests/website-taste-transfer/eval-runs/blind-test/reveal/diff-375x812.json",
+      "refDimensions": {
+        "width": 375,
+        "height": 2705
+      },
+      "candDimensions": {
+        "width": 375,
+        "height": 2612
+      },
+      "comparedDimensions": {
+        "width": 375,
+        "height": 2612
+      },
+      "dimensionMismatch": true,
+      "mismatchPct": 17.35,
+      "meanAbsChannelDelta": 16.59,
+      "bands": [
+        {
+          "band": 0,
+          "yRange": [0, 653],
+          "mismatchPct": 25.78
+        },
+        {
+          "band": 1,
+          "yRange": [653, 1306],
+          "mismatchPct": 18.77
+        },
+        {
+          "band": 2,
+          "yRange": [1306, 1959],
+          "mismatchPct": 12.2
+        },
+        {
+          "band": 3,
+          "yRange": [1959, 2612],
+          "mismatchPct": 12.66
+        }
+      ]
+    }
+  }
+}

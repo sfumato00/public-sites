@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Helios Telemetry — Edge Trace Sampling</title>
+    <link rel="stylesheet" href="./evolved.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header id="top" class="site-header">
+      <div class="container nav-row">
+        <a class="logo" href="#top">Helios Telemetry</a>
+        <nav aria-label="Primary">
+          <a href="#pipeline">Edge Pipeline</a>
+          <a href="#benchmarks">Benchmarks</a>
+          <a href="#tiers">Deployment Tiers</a>
+          <a href="#contact">Operations</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section hero">
+        <div class="container monograph-grid">
+          <div class="rail-col" aria-hidden="true">
+            <span class="rail-num">01</span>
+            <span class="rail-label">Architecture</span>
+          </div>
+          <div class="main-col">
+            <p class="eyebrow"><span class="badge">OTLP v1.3 / Multi-Region Edge Collectors</span></p>
+            <h1>
+              Deterministic tail-based trace sampling across multi-region edge collectors without
+              losing p99 latency outliers
+            </h1>
+            <div class="hero-subrow">
+              <p class="hero-lede">
+                Helios Telemetry routes every span of a distributed trace to the same regional ring
+                buffer, keeps 100% of 5xx errors and slow tails, and compresses steady-state traffic
+                before storage costs compound.
+              </p>
+              <div class="actions">
+                <a class="btn-primary" href="#benchmarks">Inspect Live Benchmarks</a>
+                <a class="btn-secondary" href="#tiers">Compare Deployment Tiers</a>
+              </div>
+            </div>
+
+            <figure class="hero-figure">
+              <img
+                src="./assets/pipeline-diagram-evolved.svg"
+                width="960"
+                height="540"
+                alt="Helios Telemetry multi-region OTLP trace sampling pipeline diagram"
+              />
+              <figcaption>
+                Topology — Edge PoP collectors feeding trace-ID hash rings and dual downstream sinks
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="pipeline" class="section">
+        <div class="container monograph-grid">
+          <div class="rail-col" aria-hidden="true">
+            <span class="rail-num">02</span>
+            <span class="rail-label">Edge Pipeline</span>
+          </div>
+          <div class="main-col">
+            <h2>Zero-drop tail retention under bursty multi-tenant ingestion loads</h2>
+            <div class="split-two">
+              <div>
+                <p class="body-prose">
+                  Head-based sampling discards 95% of spans before a downstream timeout occurs. Helios
+                  buffers active traces in lock-free regional memory rings for 30 seconds and makes one
+                  deterministic retention decision when the root span closes.
+                </p>
+                <button
+                  id="ring-toggle"
+                  class="disclosure-btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="ring-spec"
+                >
+                  Inspect deterministic hash-ring specification
+                </button>
+                <div id="ring-spec" class="disclosure-body" hidden>
+                  Spans hash on 128-bit OTLP TraceId using xxHash3-64 jump consistent routing. Collector
+                  rebalances drain in-flight 30s windows gracefully with zero duplicate span emission.
+                </div>
+              </div>
+              <blockquote>
+                Sampling should shrink storage bills without hiding the single checkout trace that
+                timed out at 3:14 UTC.
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="benchmarks" class="section">
+        <div class="container monograph-grid">
+          <div class="rail-col" aria-hidden="true">
+            <span class="rail-num">03</span>
+            <span class="rail-label">Benchmarks</span>
+          </div>
+          <div class="main-col">
+            <div class="bench-head">
+              <h2>Benchmarks</h2>
+              <p class="section-intro">
+                Measured on c7g.4xlarge regional nodes ingesting production-shaped OpenTelemetry traces
+                with 18 spans per trace average.
+              </p>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Filter benchmarks by workload">
+              <button class="tab-btn" type="button" role="tab" aria-selected="true" data-workload="all">
+                All Workloads
+              </button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-workload="grpc">
+                gRPC Mesh
+              </button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-workload="http">
+                HTTP Edge
+              </button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-workload="batch">
+                Batch Workers
+              </button>
+            </div>
+
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Profile</th>
+                    <th scope="col">Workload</th>
+                    <th scope="col" class="num">Sustained Rate</th>
+                    <th scope="col" class="num">Collector p99</th>
+                    <th scope="col" class="num">RAM / 100k spans</th>
+                    <th scope="col" class="num">Outlier Drop</th>
+                  </tr>
+                </thead>
+                <tbody id="benchmark-rows">
+                  <tr data-workload="grpc">
+                    <td class="code">HT-01</td>
+                    <td class="entity">gRPC Mesh</td>
+                    <td class="num">420,000 spans/s</td>
+                    <td class="num">1.8 ms</td>
+                    <td class="num">640 MB</td>
+                    <td class="num num-accent">0.00%</td>
+                  </tr>
+                  <tr data-workload="http">
+                    <td class="code">HT-02</td>
+                    <td class="entity">HTTP Edge</td>
+                    <td class="num">380,000 spans/s</td>
+                    <td class="num">2.1 ms</td>
+                    <td class="num">590 MB</td>
+                    <td class="num num-accent">0.00%</td>
+                  </tr>
+                  <tr data-workload="batch">
+                    <td class="code">HT-03</td>
+                    <td class="entity">Batch Workers</td>
+                    <td class="num">295,000 spans/s</td>
+                    <td class="num">2.4 ms</td>
+                    <td class="num">510 MB</td>
+                    <td class="num num-accent">0.00%</td>
+                  </tr>
+                  <tr data-workload="grpc">
+                    <td class="code">HT-04</td>
+                    <td class="entity">gRPC Mesh (Burst 3x)</td>
+                    <td class="num">1,180,000 spans/s</td>
+                    <td class="num">3.9 ms</td>
+                    <td class="num">1,420 MB</td>
+                    <td class="num num-accent">0.00%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tiers" class="section">
+        <div class="container monograph-grid">
+          <div class="rail-col" aria-hidden="true">
+            <span class="rail-num">04</span>
+            <span class="rail-label">Deployment</span>
+          </div>
+          <div class="main-col">
+            <h2>Deployment Tiers</h2>
+            <div class="tier-grid">
+              <article class="tier-card">
+                <div>
+                  <h3>Starter Collector</h3>
+                  <p>Up to 50M spans/day across 2 regions with 14-day outlier retention.</p>
+                </div>
+                <p class="tier-price"><strong>$450 / month</strong></p>
+              </article>
+              <article class="tier-card tier-card--highlight">
+                <div>
+                  <h3>Dedicated Edge</h3>
+                  <p>Up to 500M spans/day across 8 regions with custom OTLP routing rules.</p>
+                </div>
+                <p class="tier-price"><strong>$2,200 / month</strong></p>
+              </article>
+              <article class="tier-card">
+                <div>
+                  <h3>Enterprise Sovereign</h3>
+                  <p>BYOC VPC deployment with FIPS TLS, air-gapped policies, and 99.99% SLA.</p>
+                </div>
+                <p class="tier-price"><strong>Custom contract</strong></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container monograph-grid">
+        <div class="rail-col" aria-hidden="true">
+          <span class="rail-num">05</span>
+          <span class="rail-label">Operations</span>
+        </div>
+        <div class="main-col footer-row">
+          <div>
+            <strong class="footer-brand">Helios Telemetry</strong>
+            <p class="footer-note">Deterministic OpenTelemetry tail-sampling infrastructure.</p>
+          </div>
+          <nav aria-label="Footer" class="footer-nav">
+            <a href="mailto:ops@helios-telemetry.example">ops@helios-telemetry.example</a>
+            <a href="https://docs.helios-telemetry.example/spec">Protocol Spec</a>
+            <a href="#top">Back to Top</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const tabButtons = Array.from(document.querySelectorAll(".tab-btn"));
+      const benchRows = Array.from(document.querySelectorAll("#benchmark-rows tr"));
+      function activateTab(btn) {
+        const target = btn.dataset.workload;
+        for (const b of tabButtons) {
+          b.setAttribute("aria-selected", String(b === btn));
+        }
+        for (const row of benchRows) {
+          row.hidden = !(target === "all" || row.dataset.workload === target);
+        }
+      }
+      for (let idx = 0; idx < tabButtons.length; idx += 1) {
+        const btn = tabButtons[idx];
+        btn.addEventListener("click", () => activateTab(btn));
+        btn.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowRight") {
+            const next = tabButtons[(idx + 1) % tabButtons.length];
+            next.focus();
+            activateTab(next);
+          } else if (e.key === "ArrowLeft") {
+            const prev = tabButtons[(idx - 1 + tabButtons.length) % tabButtons.length];
+            prev.focus();
+            activateTab(prev);
+          }
+        });
+      }
+
+      const ringBtn = document.getElementById("ring-toggle");
+      const ringSpec = document.getElementById("ring-spec");
+      if (ringBtn && ringSpec) {
+        ringBtn.addEventListener("click", () => {
+          const next = ringBtn.getAttribute("aria-expanded") !== "true";
+          ringBtn.setAttribute("aria-expanded", String(next));
+          ringSpec.hidden = !next;
+        });
+      }
+    </script>
+  </body>
+</html>

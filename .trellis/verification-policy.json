@@ -1,0 +1,24 @@
+{
+  "schema_version": "verification-policy.v1",
+  "default_p1_ttl_days": 14,
+  "strict_legacy_tasks": false,
+  "accepted_p2_boundaries": [
+    {
+      "boundary_id": "p2-na-l3-device-cloud",
+      "surface": "L3-device-cloud",
+      "reason": "Static public websites without checkout flows or an external device-farm subscription; browser surfaces are verified via local and CI Playwright matrices.",
+      "pre_release_check": ""
+    },
+    {
+      "boundary_id": "p2-na-l4-storefront-rum",
+      "surface": "L4-storefront-rum",
+      "reason": "Static public websites with no ecommerce checkout RUM pipeline.",
+      "pre_release_check": ""
+    }
+  ],
+  "locked_acceptance_globs": [
+    "contracts/**",
+    "packages/check/src/**",
+    "packages/check/test/**"
+  ]
+}

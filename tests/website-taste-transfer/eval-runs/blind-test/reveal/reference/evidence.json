@@ -1,0 +1,1567 @@
+{
+  "schema": "website-taste-transfer.evidence.v1",
+  "sourceUrl": "local://tests/website-taste-transfer/fixtures/reference-holdout/sealed/dossier.html",
+  "capturedAt": "2026-12-19T23:58:11.552Z",
+  "viewports": {
+    "1440x900": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-1440x900-full.png",
+        "fold": "viewport-1440x900-fold.png",
+        "clip": null
+      },
+      "title": "Seto Timber Reading Hall — Kuroda & Lind Monograph",
+      "bodyCanvasHex": "#F4F1EA",
+      "bodyInkHex": "#1A1917",
+      "bodyFontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "body",
+              "header.site-header"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.skip-link"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.cta-primary"
+            ]
+          },
+          {
+            "hex": "#EAE4D7",
+            "raw": "rgb(234, 228, 215)",
+            "count": 1,
+            "sampleSelectors": [
+              "figure.editorial-figure"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 23,
+            "sampleSelectors": [
+              "body",
+              "a.brand-mark",
+              "h1.hero-title",
+              "h2.section-title"
+            ]
+          },
+          {
+            "hex": "#5C574F",
+            "raw": "rgb(92, 87, 79)",
+            "count": 11,
+            "sampleSelectors": [
+              "a",
+              "p.hero-lede",
+              "figcaption",
+              "p.section-intro"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 4,
+            "sampleSelectors": [
+              "p.eyebrow"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.skip-link",
+              "a.cta-primary"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#D5CFC2",
+            "raw": "rgb(213, 207, 194)",
+            "count": 19,
+            "sampleSelectors": [
+              "header.site-header",
+              "section#overview.section",
+              "figure.editorial-figure",
+              "figcaption"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 3,
+            "sampleSelectors": [
+              "th",
+              "th.num"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.cta-primary",
+              "blockquote.pull-quote"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1.hero-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "67.68px",
+          "fontWeight": "400",
+          "lineHeight": "71.7408px",
+          "letterSpacing": "-1.3536px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 190,
+            "width": 527,
+            "height": 143
+          },
+          "estimatedLines": 2,
+          "charCount": 24,
+          "textSnippet": "Seto Timber Reading Hall"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "37.6px",
+          "fontWeight": "400",
+          "lineHeight": "43.24px",
+          "letterSpacing": "-0.376px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1190,
+            "width": 373,
+            "height": 43
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Building Specifications"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "37.6px",
+          "fontWeight": "400",
+          "lineHeight": "43.24px",
+          "letterSpacing": "-0.376px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1764,
+            "width": 371,
+            "height": 86
+          },
+          "estimatedLines": 2,
+          "charCount": 30,
+          "textSnippet": "Thermal Mass and Acoustic Calm"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "37.6px",
+          "fontWeight": "400",
+          "lineHeight": "43.24px",
+          "letterSpacing": "-0.376px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 2156,
+            "width": 560,
+            "height": 43
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Press & Study Visits"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 153,
+            "width": 649,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 31,
+          "textSnippet": "Monograph KL-21 / Civic Library"
+        },
+        {
+          "role": "p",
+          "selector": "p.hero-lede",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 837,
+            "y": 180,
+            "width": 463,
+            "height": 83
+          },
+          "estimatedLines": 3,
+          "charCount": 140,
+          "textSnippet": "A single-story public archive on the Seto Inland Sea organized around three north-facing s"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1153,
+            "width": 373,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 24,
+          "textSnippet": "01 / Verified Dimensions"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 879,
+            "y": 20,
+            "width": 67,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 8,
+          "textSnippet": "Overview"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 974,
+            "y": 20,
+            "width": 118,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Specifications"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 1120,
+            "y": 20,
+            "width": 42,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 5,
+          "textSnippet": "Notes"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#assembly-toggle.disclosure-btn",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 559,
+            "y": 1942,
+            "width": 287,
+            "height": 36
+          },
+          "estimatedLines": 1,
+          "charCount": 30,
+          "textSnippet": "Show Structural Assembly Notes"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1269,
+            "width": 213,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 9,
+          "textSnippet": "Parameter"
+        },
+        {
+          "role": "table-th",
+          "selector": "th.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 353,
+            "y": 1269,
+            "width": 169,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 11,
+          "textSnippet": "Measurement"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 522,
+            "y": 1269,
+            "width": 778,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 5,
+          "textSnippet": "Notes"
+        },
+        {
+          "role": "table-td",
+          "selector": "td",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 140,
+            "y": 1312,
+            "width": 213,
+            "height": 61
+          },
+          "estimatedLines": 1,
+          "charCount": 16,
+          "textSnippet": "Gross Floor Area"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 353,
+            "y": 1312,
+            "width": 169,
+            "height": 61
+          },
+          "estimatedLines": 1,
+          "charCount": 7,
+          "textSnippet": "540 sqm"
+        },
+        {
+          "role": "table-td",
+          "selector": "td",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 522,
+            "y": 1312,
+            "width": 778,
+            "height": 61
+          },
+          "estimatedLines": 1,
+          "charCount": 66,
+          "textSnippet": "Single continuous reading floor plus subterranean mechanical vault"
+        },
+        {
+          "role": "blockquote",
+          "selector": "blockquote.pull-quote",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "30.36px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 559,
+            "y": 1837,
+            "width": 741,
+            "height": 69
+          },
+          "estimatedLines": 2,
+          "charCount": 124,
+          "textSnippet": "A civic reading room succeeds when visitors notice the steadiness of afternoon light befor"
+        }
+      ],
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 69
+          }
+        },
+        {
+          "selector": "nav.site-nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "28px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 879,
+            "y": 20,
+            "width": 421,
+            "height": 28
+          }
+        },
+        {
+          "selector": "main#main",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 1994
+          }
+        },
+        {
+          "selector": "section#overview.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "84px 0px 84px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 994
+          }
+        },
+        {
+          "selector": "section#specs.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "84px 0px 84px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1063,
+            "width": 1440,
+            "height": 580
+          }
+        },
+        {
+          "selector": "section#notes.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "84px 0px 84px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1642,
+            "width": 1440,
+            "height": 420
+          }
+        },
+        {
+          "selector": "footer#inquiry.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 72px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2063,
+            "width": 1440,
+            "height": 236
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    },
+    "375x812": {
+      "httpStatus": 200,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": {
+        "full": "viewport-375x812-full.png",
+        "fold": "viewport-375x812-fold.png",
+        "clip": null
+      },
+      "title": "Seto Timber Reading Hall — Kuroda & Lind Monograph",
+      "bodyCanvasHex": "#F4F1EA",
+      "bodyInkHex": "#1A1917",
+      "bodyFontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+      "bodyFontSize": "16px",
+      "telemetry": {
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "hasHorizontalOverflow": false,
+        "brokenImages": [],
+        "clippedElements": []
+      },
+      "palette": {
+        "background": [
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "body",
+              "header.site-header"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.skip-link"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 1,
+            "sampleSelectors": [
+              "a.cta-primary"
+            ]
+          },
+          {
+            "hex": "#EAE4D7",
+            "raw": "rgb(234, 228, 215)",
+            "count": 1,
+            "sampleSelectors": [
+              "figure.editorial-figure"
+            ]
+          }
+        ],
+        "ink": [
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 23,
+            "sampleSelectors": [
+              "body",
+              "a.brand-mark",
+              "h1.hero-title",
+              "h2.section-title"
+            ]
+          },
+          {
+            "hex": "#5C574F",
+            "raw": "rgb(92, 87, 79)",
+            "count": 11,
+            "sampleSelectors": [
+              "a",
+              "p.hero-lede",
+              "figcaption",
+              "p.section-intro"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 4,
+            "sampleSelectors": [
+              "p.eyebrow"
+            ]
+          },
+          {
+            "hex": "#F4F1EA",
+            "raw": "rgb(244, 241, 234)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.skip-link",
+              "a.cta-primary"
+            ]
+          }
+        ],
+        "border": [
+          {
+            "hex": "#D5CFC2",
+            "raw": "rgb(213, 207, 194)",
+            "count": 19,
+            "sampleSelectors": [
+              "header.site-header",
+              "section#overview.section",
+              "figure.editorial-figure",
+              "figcaption"
+            ]
+          },
+          {
+            "hex": "#1A1917",
+            "raw": "rgb(26, 25, 23)",
+            "count": 3,
+            "sampleSelectors": [
+              "th",
+              "th.num"
+            ]
+          },
+          {
+            "hex": "#8C3F2B",
+            "raw": "rgb(140, 63, 43)",
+            "count": 2,
+            "sampleSelectors": [
+              "a.cta-primary",
+              "blockquote.pull-quote"
+            ]
+          }
+        ]
+      },
+      "typography": [
+        {
+          "role": "h1",
+          "selector": "h1.hero-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "40px",
+          "fontWeight": "400",
+          "lineHeight": "42.4px",
+          "letterSpacing": "-0.8px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 221,
+            "width": 311,
+            "height": 85
+          },
+          "estimatedLines": 2,
+          "charCount": 24,
+          "textSnippet": "Seto Timber Reading Hall"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "28px",
+          "fontWeight": "400",
+          "lineHeight": "32.2px",
+          "letterSpacing": "-0.28px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 926,
+            "width": 339,
+            "height": 32
+          },
+          "estimatedLines": 1,
+          "charCount": 23,
+          "textSnippet": "Building Specifications"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "28px",
+          "fontWeight": "400",
+          "lineHeight": "32.2px",
+          "letterSpacing": "-0.28px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1826,
+            "width": 339,
+            "height": 64
+          },
+          "estimatedLines": 2,
+          "charCount": 30,
+          "textSnippet": "Thermal Mass and Acoustic Calm"
+        },
+        {
+          "role": "h2",
+          "selector": "h2.section-title",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "28px",
+          "fontWeight": "400",
+          "lineHeight": "32.2px",
+          "letterSpacing": "-0.28px",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2463,
+            "width": 339,
+            "height": 32
+          },
+          "estimatedLines": 1,
+          "charCount": 20,
+          "textSnippet": "Press & Study Visits"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 183,
+            "width": 339,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 31,
+          "textSnippet": "Monograph KL-21 / Civic Library"
+        },
+        {
+          "role": "p",
+          "selector": "p.hero-lede",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "27.54px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 334,
+            "width": 339,
+            "height": 110
+          },
+          "estimatedLines": 4,
+          "charCount": 140,
+          "textSnippet": "A single-story public archive on the Seto Inland Sea organized around three north-facing s"
+        },
+        {
+          "role": "p",
+          "selector": "p.eyebrow",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.68px",
+          "textTransform": "uppercase",
+          "color": "#8C3F2B",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 888,
+            "width": 339,
+            "height": 19
+          },
+          "estimatedLines": 1,
+          "charCount": 24,
+          "textSnippet": "01 / Verified Dimensions"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 0,
+            "y": 43,
+            "width": 67,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 8,
+          "textSnippet": "Overview"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 83,
+            "y": 43,
+            "width": 118,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 14,
+          "textSnippet": "Specifications"
+        },
+        {
+          "role": "nav-link",
+          "selector": "a",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "19.44px",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 217,
+            "y": 43,
+            "width": 42,
+            "height": 28
+          },
+          "estimatedLines": 1,
+          "charCount": 5,
+          "textSnippet": "Notes"
+        },
+        {
+          "role": "button-cta",
+          "selector": "button#assembly-toggle.disclosure-btn",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "1.2px",
+          "textTransform": "uppercase",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2280,
+            "width": 287,
+            "height": 36
+          },
+          "estimatedLines": 1,
+          "charCount": 30,
+          "textSnippet": "Show Structural Assembly Notes"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1104,
+            "width": 92,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 9,
+          "textSnippet": "Parameter"
+        },
+        {
+          "role": "table-th",
+          "selector": "th.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 110,
+            "y": 1104,
+            "width": 103,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 11,
+          "textSnippet": "Measurement"
+        },
+        {
+          "role": "table-th",
+          "selector": "th",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.82px",
+          "letterSpacing": "1.32px",
+          "textTransform": "uppercase",
+          "color": "#5C574F",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 213,
+            "y": 1104,
+            "width": 144,
+            "height": 42
+          },
+          "estimatedLines": 1,
+          "charCount": 5,
+          "textSnippet": "Notes"
+        },
+        {
+          "role": "table-td",
+          "selector": "td",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 1147,
+            "width": 92,
+            "height": 134
+          },
+          "estimatedLines": 4,
+          "charCount": 16,
+          "textSnippet": "Gross Floor Area"
+        },
+        {
+          "role": "table-td",
+          "selector": "td.num",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 110,
+            "y": 1147,
+            "width": 103,
+            "height": 134
+          },
+          "estimatedLines": 4,
+          "charCount": 7,
+          "textSnippet": "540 sqm"
+        },
+        {
+          "role": "table-td",
+          "selector": "td",
+          "fontFamily": "\"Avenir Next\", \"Helvetica Neue\", -apple-system, \"system-ui\", sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24.3px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 213,
+            "y": 1147,
+            "width": 144,
+            "height": 134
+          },
+          "estimatedLines": 4,
+          "charCount": 66,
+          "textSnippet": "Single continuous reading floor plus subterranean mechanical vault"
+        },
+        {
+          "role": "blockquote",
+          "selector": "blockquote.pull-quote",
+          "fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "30.36px",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "#1A1917",
+          "backgroundColor": null,
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "rect": {
+            "x": 18,
+            "y": 2084,
+            "width": 339,
+            "height": 160
+          },
+          "estimatedLines": 5,
+          "charCount": 124,
+          "textSnippet": "A civic reading room succeeds when visitors notice the steadiness of afternoon light befor"
+        }
+      ],
+      "landmarks": [
+        {
+          "selector": "header.site-header",
+          "display": "block",
+          "position": "sticky",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 131
+          }
+        },
+        {
+          "selector": "nav.site-nav",
+          "display": "flex",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "16px",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 43,
+            "width": 375,
+            "height": 73
+          }
+        },
+        {
+          "selector": "main#main",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "0px 0px 0px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 131,
+            "width": 375,
+            "height": 2238
+          }
+        },
+        {
+          "selector": "section#overview.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 131,
+            "width": 375,
+            "height": 705
+          }
+        },
+        {
+          "selector": "section#specs.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 836,
+            "width": 375,
+            "height": 901
+          }
+        },
+        {
+          "selector": "section#notes.section",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "52px 0px 52px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "1px solid #D5CFC2",
+          "rect": {
+            "x": 0,
+            "y": 1737,
+            "width": 375,
+            "height": 632
+          }
+        },
+        {
+          "selector": "footer#inquiry.site-footer",
+          "display": "block",
+          "position": "static",
+          "maxWidth": "none",
+          "padding": "56px 0px 72px 0px",
+          "gap": "normal",
+          "gridTemplateColumns": "none",
+          "borderTop": "none",
+          "borderBottom": "none",
+          "rect": {
+            "x": 0,
+            "y": 2369,
+            "width": 375,
+            "height": 335
+          }
+        }
+      ],
+      "omissions": {
+        "zeroBorderRadius": true,
+        "zeroBoxShadows": true,
+        "zeroGradients": true,
+        "nonZeroRadiusSamples": [],
+        "nonNoneShadowSamples": [],
+        "gradientSamples": []
+      }
+    }
+  },
+  "interactions": {
+    "hover": [
+      {
+        "selector": "header nav a",
+        "before": {
+          "color": "rgb(92, 87, 79)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(92, 87, 79) rgb(92, 87, 79) rgba(0, 0, 0, 0)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0.16s, 0.16s, 0.16s"
+        },
+        "after": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(26, 25, 23) rgb(26, 25, 23) rgb(140, 63, 43)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "color",
+          "borderColor"
+        ]
+      },
+      {
+        "selector": "a[class*='cta'], a[class*='btn']",
+        "before": {
+          "color": "rgb(244, 241, 234)",
+          "backgroundColor": "rgb(140, 63, 43)",
+          "borderColor": "rgb(140, 63, 43)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0.16s, 0.16s, 0.16s"
+        },
+        "after": {
+          "color": "rgb(244, 241, 234)",
+          "backgroundColor": "rgb(26, 25, 23)",
+          "borderColor": "rgb(26, 25, 23)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "backgroundColor",
+          "borderColor"
+        ]
+      },
+      {
+        "selector": "button",
+        "before": {
+          "color": "rgb(26, 25, 23)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(213, 207, 194)",
+          "textDecorationLine": "none",
+          "transitionDuration": "0s"
+        },
+        "after": {
+          "color": "rgb(140, 63, 43)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(140, 63, 43)",
+          "textDecorationLine": "none"
+        },
+        "changedProps": [
+          "color",
+          "borderColor"
+        ]
+      }
+    ],
+    "focusVisible": [
+      {
+        "tag": "a",
+        "text": "Skip to content",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Kuroda & Lind",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Overview",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "Specifications",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "outlineColor": "rgb(140, 63, 43)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "matchesFocusVisible": true
+      }
+    ],
+    "scroll": {
+      "before": {
+        "position": "sticky",
+        "top": 0,
+        "backgroundColor": "rgb(244, 241, 234)"
+      },
+      "after": {
+        "scrollY": 600,
+        "position": "sticky",
+        "top": 0,
+        "backgroundColor": "rgb(244, 241, 234)"
+      }
+    },
+    "click": {
+      "selector": "#assembly-toggle",
+      "before": {
+        "ariaSelected": null,
+        "ariaExpanded": "false",
+        "ariaPressed": null,
+        "className": "disclosure-btn"
+      },
+      "after": {
+        "ariaSelected": null,
+        "ariaExpanded": "true",
+        "ariaPressed": null,
+        "className": "disclosure-btn"
+      }
+    }
+  },
+  "reducedMotion": {
+    "viewport": "1440x900",
+    "screenshot": "reduced-motion-1440x900.png",
+    "prefersReducedMotionMatched": true,
+    "samples": [
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "a",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "div",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "table",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      },
+      {
+        "tag": "section",
+        "transitionDuration": "1e-05s",
+        "animationDuration": "1e-05s"
+      }
+    ]
+  },
+  "screenshots": [
+    "viewport-1440x900-full.png",
+    "viewport-1440x900-fold.png",
+    "viewport-375x812-full.png",
+    "viewport-375x812-fold.png",
+    "reduced-motion-1440x900.png"
+  ]
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="site-build" content="${build_mode}">
+<meta name="sieve-build" content="${build_mode}">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<meta name="robots" content="${robots}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sieve Technology">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${og_url}">
+<meta property="og:image" content="${og_image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sieve Technology logo with the line: Hong Kong bank statements to JSON and Excel">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${title}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${og_image}">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon-180.png">
+<link rel="stylesheet" href="brand/sieve.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+${preview_banner}
+  <div class="wrap header-row">
+    <a class="logo" href="#top">
+      <picture>
+        <source srcset="brand/sieve-lockup-reverse.svg" media="(prefers-color-scheme: dark)">
+        <img src="brand/sieve-lockup-color.svg" alt="Sieve Technology" width="190" height="32">
+      </picture>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#accuracy">Accuracy</a>
+      <a href="#demo">Demo</a>
+      <a href="#security">Deployment</a>
+      <a href="#integration">Integration</a>
+      <a href="#founder">Founders</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <h1 id="hero-title">Sieve turns Hong Kong bank statements, text or scanned PDF, into JSON and Excel.</h1>
+    <p class="lead">Every extracted value carries a confidence score from 0 to 100, the reasons for that score and the page it was read from.</p>
+    <p>This page is for banks and licensed financial institutions assessing statement extraction for KYC proof-of-address and transaction review. It covers how errors are flagged, a demo on synthetic text and scanned statements, how Sieve is deployed, and how to reach the founders.</p>
+    <p class="actions">
+      <a class="button primary" href="#demo">See the demo</a>
+      <a class="button" href="#contact">Contact</a>
+    </p>
+  </div>
+</section>
+
+<section id="accuracy" aria-labelledby="accuracy-title">
+  <div class="wrap narrow">
+    <h2 id="accuracy-title">How accuracy is controlled</h2>
+    <p class="purpose">Use this section to judge which extracted values your team still needs to check.</p>
+    <p>Each value comes with three pieces of evidence:</p>
+    <ul>
+      <li>A confidence score from 0 to 100.</li>
+      <li>The reasons behind the score, with the points each deduction took off.</li>
+      <li>The page the value was read from.</li>
+    </ul>
+    <p>Scores fall into three tiers: ${high_min} and above is high, ${review_below} to ${medium_max} is medium, and below ${review_below} is low. Low values go to human review.</p>
+    <p>Statements are read by deterministic rules. With the rules alone, the same file, configuration and software version give the same output, byte for byte, so a result can be reproduced during an audit.</p>
+    <p>Three checks detect errors. When one fires, the account or row it concerns falls into the low tier and goes to human review, and its reasons name the check:</p>
+    <dl class="checks">
+      <dt>Reconciliation failure</dt>
+      <dd>The opening balance plus deposits minus withdrawals does not equal the printed closing balance. The account's amounts lose points and its score is cut.</dd>
+      <dt>Balance discontinuity</dt>
+      <dd>A printed balance does not follow from the previous balance and the row's amount. That row's amount and balance lose points.</dd>
+      <dt>Unrecognised layout</dt>
+      <dd>The statement table does not match the layout Sieve knows for that bank, for example an amount column with an unknown header. Scores are left unchanged, and the whole account goes to review whatever its score.</dd>
+    </dl>
+    <p>The demo below shows one case of each.</p>
+    <p>These checks do not catch every error. A misread value that keeps the arithmetic intact can still score high. Our own test runs still find such cases; we track them as a known limit.</p>
+  </div>
+</section>
+
+<section id="demo" aria-labelledby="demo-title">
+  <div class="wrap">
+    <h2 id="demo-title">Demo: four synthetic statements</h2>
+    <div class="narrow">
+      <p class="purpose">Use these four examples to see what a reviewer receives for a clean text statement, a text statement with printed errors, an unrecognised layout, and a degraded scanned PDF read by OCR — including extracted holder names, addresses and transaction scores.</p>
+      <ul>
+        <li>The statements are synthetic. Bank names, holders and account numbers are invented, and every page carries a synthetic-sample banner.</li>
+        <li>The values below are copied unchanged from Sieve's JSON output for each file, produced by rules only, with no language model.</li>
+        <li>Sieve writes its reasons in Chinese. They are shown here in English translation, and each original is kept next to it in the page source.</li>
+        <li>Accounts are numbered from 0, as in the JSON.</li>
+      </ul>
+    </div>
+${demo_cards}
+  </div>
+</section>
+
+<section id="security" aria-labelledby="security-title">
+  <div class="wrap narrow">
+    <h2 id="security-title">Deployment and data handling</h2>
+    <p class="purpose">Use this section to assess where statement data goes when Sieve runs in your environment.</p>
+    <ul>
+      <li>Sieve is self-hosted on a server in your network. With the default configuration it makes no outbound network calls.</li>
+      <li>Model features are optional, and none of them runs until you configure a model endpoint: a language model that re-reads the affected pages when a rule-based check fails, and an OCR model that gives a second reading of selected cells and lines on scanned pages. Once an endpoint is configured, only the page images or text each feature needs are sent to it. The endpoint can be a model server inside your own network. For production bank deployments, new layouts are not learned locally on raw statements; they arrive as signed configuration updates built from operator-approved masked outbox packages.</li>
+      <li>Configuration and layout-variant updates arrive as Ed25519-signed packages, separate from container or software releases. One operator reviews a package and a different operator imports it. Each step is written to an audit log before it takes effect; imported configuration updates are validated in shadow mode before switching and can be rolled back with one command, while signed product bundles are verified and staged for your container release workflow.</li>
+      <li>When a statement cannot be read well, the only material that can be returned to us is a masked structure package. It holds counts, a layout fingerprint and, once your reviewer approves it, the word positions with their text masked. On strict table header bands only, words matching built-in column keywords or a fixed audited banking column-header dictionary (such as "Date" or "Amount") stay readable; arbitrary free text, holder names, addresses and all body words are masked. Deterministic leak and shape checks block export if any statement value appears. The package never holds the PDF, the file name or any extracted value, and it leaves your network only when your operator exports it.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="integration" aria-labelledby="integration-title">
+  <div class="wrap narrow">
+    <h2 id="integration-title">Integration</h2>
+    <p class="purpose">Use this section to plan how extracted data reaches your own systems.</p>
+    <ul>
+      <li>Each statement produces one JSON file and one Excel workbook. Both carry the same values, scores and reasons. The workbook fills medium-tier cells yellow and low-tier cells red, and puts the reasons in cell comments.</li>
+      <li>The web interface runs on an HTTP API: your systems can upload a statement, start a job, and download the extracted JSON or Excel workbook directly.</li>
+      <li>The JSON Schema of the output is available on request, so you can validate results before loading them.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="founder" aria-labelledby="founder-title">
+  <div class="wrap narrow">
+    <h2 id="founder-title">About the founders</h2>
+    <p class="purpose">Use this section to know who you would be working with.</p>
+${founder_block}
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap narrow">
+    <h2 id="contact-title">Contact</h2>
+    <p class="purpose">Use these links to arrange a walkthrough in your environment or to request the output JSON Schema.</p>
+${contact_block}
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Sieve Technology. All statements on this page are synthetic.</p>
+  </div>
+</footer>
+</body>
+</html>

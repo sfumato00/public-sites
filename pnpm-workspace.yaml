@@ -1,0 +1,6 @@
+packages:
+  - "packages/*"
+  - "sites/*"
+allowBuilds:
+  sharp: true
+  workerd: true

@@ -1,0 +1,7 @@
+{
+  "schema_version": "ph-managed-manifest.v1",
+  "files": {
+    ".trellis/policies/zero-routine-qa.md": "791013177b22fe031a8018fd923129272e99e189b555cce197e85466086b95b5",
+    ".trellis/workflow.md": "252f6316283b837ca1cbe562d73bfe12aba0a97fbf5fcf6b4eaeebb6e33effae"
+  }
+}

@@ -1,0 +1,84 @@
+:root {
+  --canvas: #f4f1ea;
+  --surface: #eae4d7;
+  --ink: #1a1917;
+  --muted: #5c574f;
+  --accent: #8c3f2b;
+  --rule: #d5cfc2;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+header {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.cta {
+  display: inline-block;
+  padding: 12px 20px;
+  background: var(--accent);
+  color: var(--canvas);
+  border: 1px solid var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.panel {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border-left: 2px solid var(--ink);
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+figure {
+  margin: 28px 0 0;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,1877 @@
+{
+  "accounts": [
+    {
+      "account_no": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "801-234567-001"
+      },
+      "account_type": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "savings"
+      },
+      "calcs": {
+        "continuity_breaks": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8,
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          21,
+          23,
+          24,
+          27,
+          28
+        ],
+        "diff": "75708.21",
+        "expected_closing": "85573.18",
+        "recon_status": "failed",
+        "reconciled": false,
+        "sum_deposit": "67322.78",
+        "sum_withdrawal": "0.00"
+      },
+      "closing_balance": {
+        "confidence": 70,
+        "page": 2,
+        "reasons": [
+          "对账不平 −30"
+        ],
+        "source": "text",
+        "value": "9864.97"
+      },
+      "confidence": 37,
+      "currency": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "HKD"
+      },
+      "layout_mismatch": [
+        "money_in_unclassified_column",
+        "one_side_empty",
+        "unexplained_balance_moves",
+        "rows_without_amount"
+      ],
+      "opening_balance": {
+        "confidence": 70,
+        "page": 1,
+        "reasons": [
+          "对账不平 −30"
+        ],
+        "source": "text",
+        "value": "18250.40"
+      },
+      "reasons": [
+        "字段均分 62.0（n=129）",
+        "对账不平（预期期末 85573.18，实际期末 9864.97，差额 75708.21） ×0.6",
+        "余额不连续 17 行",
+        "版式不匹配·强制复核：金额落在未识别的列（20 个金额）；一侧合计为 0 且余额变动无法解释（14 处变动）；余额变动无法由金额解释（14/22 处变动）；交易无存取金额（15/29 笔交易）"
+      ],
+      "transactions": [
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 18250.40，实际 15995.32） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "15995.32"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3552,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3404
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-01"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 18250.40，实际 15995.32） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP"
+          },
+          "page": 1,
+          "row_index": 0,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 18250.40，实际 15995.32） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.3849,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9083,
+              "top": 0.3552
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-02"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "1650.12"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP CHEQUE DEPOSIT 000123"
+          },
+          "page": 1,
+          "row_index": 1,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 17645.44，实际 10597.81） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "10597.81"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3998,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3849
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-02"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 17645.44，实际 10597.81） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "POS PURCHASE SUPERMARKET"
+          },
+          "page": 1,
+          "row_index": 2,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 17645.44，实际 10597.81） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 10597.81，实际 8464.51） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "8464.51"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4146,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3998
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-05"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 10597.81，实际 8464.51） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS TO DEMO PAYEE"
+          },
+          "page": 1,
+          "row_index": 3,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 10597.81，实际 8464.51） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "17334.64"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4443,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4146
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-06"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "8870.13"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "SALARY EXAMPLE LOGISTICS LTD"
+          },
+          "page": 1,
+          "row_index": 4,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 17334.64，实际 16508.92） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "16508.92"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4592,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4443
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-08"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 17334.64，实际 16508.92） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "POS PURCHASE SUPERMARKET"
+          },
+          "page": 1,
+          "row_index": 5,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 17334.64，实际 16508.92） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 16508.92，实际 14226.82） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "14226.82"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4888,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4592
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-09"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 16508.92，实际 14226.82） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "ATM WITHDRAWAL MONG KOK ATM 0042"
+          },
+          "page": 1,
+          "row_index": 6,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 16508.92，实际 14226.82） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.5185,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9083,
+              "top": 0.4888
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-10"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "6169.62"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 1,
+          "row_index": 7,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 20396.44，实际 17822.80） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "17822.80"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5334,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5185
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-10"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 20396.44，实际 17822.80） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP"
+          },
+          "page": 1,
+          "row_index": 8,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 20396.44，实际 17822.80） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.5482,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9083,
+              "top": 0.5334
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-11"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "2318.64"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 1,
+          "row_index": 9,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.5779,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9083,
+              "top": 0.5482
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-11"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "8189.16"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "SALARY EXAMPLE LOGISTICS LTD"
+          },
+          "page": 1,
+          "row_index": 10,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 28330.60，实际 25923.68） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "25923.68"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5928,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5779
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-11"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 28330.60，实际 25923.68） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "POS PURCHASE SUPERMARKET"
+          },
+          "page": 1,
+          "row_index": 11,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 28330.60，实际 25923.68） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.6373,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9083,
+              "top": 0.5928
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-13"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 1,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "6629.47"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "ELECTRICITY BILL PAYMENT REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 1,
+          "row_index": 12,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 32553.15，实际 21182.04） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "21182.04"
+          },
+          "boxes": [
+            {
+              "bottom": 0.667,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.6373
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-13"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 32553.15，实际 21182.04） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "RENT FICTIONAL ESTATES LTD"
+          },
+          "page": 1,
+          "row_index": 13,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 32553.15，实际 21182.04） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 21182.04，实际 14099.62） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "14099.62"
+          },
+          "boxes": [
+            {
+              "bottom": 0.6819,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.667
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-14"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 21182.04，实际 14099.62） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 1,
+          "row_index": 14,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 21182.04，实际 14099.62） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 19933.79，实际 12784.28） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12784.28"
+          },
+          "boxes": [
+            {
+              "bottom": 0.7116,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.6819
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-15"
+          },
+          "deposit": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 19933.79，实际 12784.28） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "5834.17"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "ELECTRICITY BILL PAYMENT TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 1,
+          "row_index": 15,
+          "withdrawal": {
+            "confidence": 30,
+            "page": null,
+            "reasons": [
+              "余额不连续（预期 19933.79，实际 12784.28） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 1,
+            "reasons": [
+              "余额不连续（预期 12784.28，实际 5456.55） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "5456.55"
+          },
+          "boxes": [
+            {
+              "bottom": 0.7211,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.7116
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-16"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 12784.28，实际 5456.55） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP"
+          },
+          "page": 1,
+          "row_index": 16,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 12784.28，实际 5456.55） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12987.06"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2572,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2275
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-16"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "7530.51"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 2,
+          "row_index": 17,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 12987.06，实际 10394.91） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "10394.91"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2721,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2572
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-17"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 12987.06，实际 10394.91） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS TO DEMO PAYEE"
+          },
+          "page": 2,
+          "row_index": 18,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 12987.06，实际 10394.91） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "13020.91"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2869,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2721
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-18"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "2626.00"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 2,
+          "row_index": 19,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.3166,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9083,
+              "top": 0.2869
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-20"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "4025.02"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "ELECTRICITY BILL PAYMENT CHEQUE DEPOSIT 000123"
+          },
+          "page": 2,
+          "row_index": 20,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 18063.35，实际 12297.71） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12297.71"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3315,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.3166
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-20"
+          },
+          "deposit": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 18063.35，实际 12297.71） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "1017.42"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 2,
+          "row_index": 21,
+          "withdrawal": {
+            "confidence": 30,
+            "page": null,
+            "reasons": [
+              "余额不连续（预期 18063.35，实际 12297.71） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "boxes": [
+            {
+              "bottom": 0.3463,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9083,
+              "top": 0.3315
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-21"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "2317.60"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 2,
+          "row_index": 22,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 14615.31，实际 13952.62） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "13952.62"
+          },
+          "boxes": [
+            {
+              "bottom": 0.376,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.3463
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-21"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 14615.31，实际 13952.62） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "RENT FICTIONAL ESTATES LTD"
+          },
+          "page": 2,
+          "row_index": 23,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 14615.31，实际 13952.62） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 13952.62，实际 7933.72） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "7933.72"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4205,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.376
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-22"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 13952.62，实际 7933.72） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "MOBILE PHONE BILL ATM WITHDRAWAL MONG KOK ATM 0042"
+          },
+          "page": 2,
+          "row_index": 24,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 13952.62，实际 7933.72） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "13267.26"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4354,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4205
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-24"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "5333.54"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS FROM SAMPLE CLIENT"
+          },
+          "page": 2,
+          "row_index": 25,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "18078.64"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4502,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4354
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-25"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "4811.38"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS FROM SAMPLE CLIENT"
+          },
+          "page": 2,
+          "row_index": 26,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 18078.64，实际 12535.10） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12535.10"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4651,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4502
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-28"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 18078.64，实际 12535.10） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "ELECTRICITY BILL PAYMENT"
+          },
+          "page": 2,
+          "row_index": 27,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 18078.64，实际 12535.10） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 2,
+            "reasons": [
+              "余额不连续（预期 12535.10，实际 9864.97） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "9864.97"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4746,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4651
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-30"
+          },
+          "deposit": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 12535.10，实际 9864.97） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP"
+          },
+          "page": 2,
+          "row_index": 28,
+          "withdrawal": {
+            "confidence": 0,
+            "page": null,
+            "reasons": [
+              "缺少金额（存入、支出均无）→ 0",
+              "余额不连续（预期 12535.10，实际 9864.97） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        }
+      ]
+    }
+  ],
+  "address": [
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "FLAT 12A, 8/F, EXAMPLE COURT"
+    },
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "88 FICTION ROAD"
+    },
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "MONG KOK, KOWLOON"
+    }
+  ],
+  "bank": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "Harbourline Demo Bank"
+  },
+  "bank_code": "synth_harbourline",
+  "branch": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "Demo Quay Branch"
+  },
+  "confidence": 37,
+  "customer_no": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "4200017781"
+  },
+  "engine": {
+    "model": null,
+    "prompt_version": null,
+    "tessdata": null,
+    "tesseract": null,
+    "version": "0.1.0"
+  },
+  "file_sha256": "de76b1ccdf2755a5984b9d7921d72984b93ca7513bac72928336a6cf05759829",
+  "holder_names": [
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "MS WINNIE DEMO-LAU"
+    }
+  ],
+  "pages": [
+    {
+      "llm_fallback": false,
+      "ocr_mean_conf": null,
+      "page": 1,
+      "route": "text",
+      "route_reason": "text layer ok"
+    },
+    {
+      "llm_fallback": false,
+      "ocr_mean_conf": null,
+      "page": 2,
+      "route": "text",
+      "route_reason": "text layer ok"
+    }
+  ],
+  "period_end": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "2026-04-30"
+  },
+  "period_start": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "2026-04-01"
+  },
+  "reasons": [
+    "表头均分 95.0（n=8）",
+    "最低账户分 37（账户[0]）"
+  ],
+  "schema_version": "1.4",
+  "source_file": "harbourline-unseen-layout-2026-04.pdf",
+  "statement_date": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "2026-04-30"
+  }
+}

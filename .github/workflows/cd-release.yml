@@ -1,0 +1,501 @@
+name: CD Release
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "Target site to deploy (auto resolves changed release-ready sites)"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - sieve-tech
+          - sieve-banking
+          - all
+      mode:
+        description: "Deployment mode"
+        required: true
+        default: "release"
+        type: choice
+        options:
+          - dry-run
+          - preview
+          - release
+
+permissions:
+  contents: read
+
+jobs:
+  plan-release:
+    name: Plan release targets
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      all_release_sites: ${{ steps.plan.outputs.all_release_sites }}
+      has_targets: ${{ steps.plan.outputs.has_targets }}
+      deploy_mode: ${{ steps.plan.outputs.deploy_mode }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: "11.22.0"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Resolve deployment matrix and mode
+        id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+          INPUT_SITE: ${{ inputs.site }}
+          INPUT_MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'EOF'
+          import { execFileSync } from "node:child_process";
+          import { appendFileSync } from "node:fs";
+
+          const runResolver = (extraArgs) => {
+            const raw = execFileSync(
+              "node",
+              ["packages/deploy/src/resolve-affected-sites.ts", ...extraArgs, "--json"],
+              { encoding: "utf8" },
+            ).trim();
+            return JSON.parse(raw);
+          };
+
+          const eventName = process.env.EVENT_NAME ?? "";
+          let deployMode = "release";
+          let targets = [];
+          let allReleaseSites = [];
+          let resolutionNote = "";
+
+          if (eventName === "push") {
+            deployMode = "release";
+            const beforeSha = process.env.BEFORE_SHA ?? "";
+            const currentSha = process.env.CURRENT_SHA ?? "HEAD";
+            const resolved = runResolver(["--base", beforeSha, "--head", currentSha]);
+            targets = resolved.matrixAffectedRelease ?? [];
+            allReleaseSites = resolved.matrixReleaseReady ?? [];
+            resolutionNote = `push to \`main\` (\`${beforeSha.slice(0, 12) || "initial"}..${currentSha.slice(0, 12)}\`)`;
+          } else if (eventName === "workflow_dispatch") {
+            deployMode = process.env.INPUT_MODE || "release";
+            if (!["dry-run", "preview", "release"].includes(deployMode)) {
+              console.error(`cd-release: invalid mode '${deployMode}'`);
+              process.exit(2);
+            }
+            const requestedSite = process.env.INPUT_SITE || "auto";
+
+            if (requestedSite === "all") {
+              const resolved = runResolver([]);
+              allReleaseSites = resolved.matrixReleaseReady ?? [];
+              targets =
+                deployMode === "release"
+                  ? (resolved.matrixReleaseReady ?? [])
+                  : (resolved.matrixAll ?? []);
+              resolutionNote = `manual dispatch (\`site=all\`, \`mode=${deployMode}\`)`;
+            } else if (requestedSite === "auto") {
+              let hasParentCommit = false;
+              try {
+                execFileSync("git", ["rev-parse", "--verify", "--quiet", "HEAD~1"], {
+                  stdio: ["ignore", "ignore", "ignore"],
+                });
+                hasParentCommit = true;
+              } catch {
+                hasParentCommit = false;
+              }
+
+              if (hasParentCommit) {
+                const resolved = runResolver(["--base", "HEAD~1", "--head", "HEAD"]);
+                targets = resolved.matrixAffectedRelease ?? [];
+                allReleaseSites = resolved.matrixReleaseReady ?? [];
+                resolutionNote = `manual dispatch (\`site=auto\`, \`HEAD~1..HEAD\`, \`mode=${deployMode}\`)`;
+              } else {
+                const resolved = runResolver([]);
+                targets = resolved.matrixReleaseReady ?? [];
+                allReleaseSites = resolved.matrixReleaseReady ?? [];
+                resolutionNote = `manual dispatch (\`site=auto\`, root commit fallback, \`mode=${deployMode}\`)`;
+              }
+            } else {
+              const resolved = runResolver([]);
+              allReleaseSites = resolved.matrixReleaseReady ?? [];
+              const matched = (resolved.sites ?? []).find((site) => site.id === requestedSite);
+              if (!matched) {
+                console.error(
+                  `cd-release: requested site '${requestedSite}' was not discovered under sites/.`,
+                );
+                process.exit(2);
+              }
+              if (deployMode === "release" && !matched.releaseReady) {
+                console.error(
+                  `cd-release: site '${requestedSite}' is not release-ready (placeholder values or invalid site_url remain in content.yaml).`,
+                );
+                process.exit(2);
+              }
+              targets = [matched];
+              resolutionNote = `manual dispatch (\`site=${requestedSite}\`, \`mode=${deployMode}\`)`;
+            }
+          } else {
+            console.error(`cd-release: unsupported event '${eventName}'`);
+            process.exit(2);
+          }
+
+          const hasTargets = targets.length > 0;
+          appendFileSync(
+            process.env.GITHUB_OUTPUT,
+            [
+              `matrix=${JSON.stringify(targets)}`,
+              `all_release_sites=${JSON.stringify(allReleaseSites)}`,
+              `has_targets=${hasTargets ? "true" : "false"}`,
+              `deploy_mode=${deployMode}`,
+            ].join("\n") + "\n",
+          );
+
+          const summaryLines = ["### Release Deployment Plan", ""];
+          if (!hasTargets) {
+            summaryLines.push(
+              `No release-ready sites matched ${resolutionNote}. Skipping production deployment cleanly.`,
+            );
+          } else {
+            const ids = targets.map((site) => `\`${site.id}\``).join(", ");
+            summaryLines.push(`- **Trigger:** ${resolutionNote}`);
+            summaryLines.push(`- **Deploy Mode:** \`${deployMode}\``);
+            summaryLines.push(`- **Target Sites:** ${ids}`);
+          }
+          summaryLines.push("");
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${summaryLines.join("\n")}\n`);
+          EOF
+
+  release-site:
+    name: Release (${{ matrix.site.id }})
+    needs: plan-release
+    if: ${{ needs.plan-release.outputs.has_targets == 'true' }}
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      contents: read
+      deployments: write
+    concurrency:
+      group: cd-release-${{ matrix.site.id }}
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      matrix:
+        site: ${{ fromJson(needs.plan-release.outputs.matrix) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: "11.22.0"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Pre-deploy determinism and build verification
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          DEPLOY_MODE: ${{ needs.plan-release.outputs.deploy_mode }}
+        run: |
+          set -euo pipefail
+          pnpm --filter "@public-sites/${SITE_ID}" verify:determinism
+          if [[ "$DEPLOY_MODE" == "release" ]]; then
+            pnpm --filter "@public-sites/${SITE_ID}" build:release
+            pnpm --filter "@public-sites/${SITE_ID}" check:release
+          else
+            pnpm --filter "@public-sites/${SITE_ID}" build
+            pnpm --filter "@public-sites/${SITE_ID}" check
+          fi
+
+      - name: Deploy site via cf CLI
+        id: deploy
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          DEPLOY_MODE: ${{ needs.plan-release.outputs.deploy_mode }}
+          RUN_NUMBER: ${{ github.run_number }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]]; then
+            unset CLOUDFLARE_ACCOUNT_ID
+          fi
+          if [[ -z "${CLOUDFLARE_API_TOKEN:-}" ]]; then
+            unset CLOUDFLARE_API_TOKEN
+          fi
+
+          DEPLOY_LOG="${RUNNER_TEMP}/deploy-${SITE_ID}.log"
+          case "$DEPLOY_MODE" in
+            release)
+              packages/deploy/deploy.sh "$SITE_ID" release 2>&1 | tee "$DEPLOY_LOG"
+              ;;
+            preview)
+              packages/deploy/deploy.sh "$SITE_ID" preview "dispatch-${RUN_NUMBER}" 2>&1 | tee "$DEPLOY_LOG"
+              ;;
+            dry-run)
+              packages/deploy/deploy.sh "$SITE_ID" dry-run 2>&1 | tee "$DEPLOY_LOG"
+              ;;
+            *)
+              echo "cd-release: unsupported deploy mode '${DEPLOY_MODE}'" >&2
+              exit 2
+              ;;
+          esac
+
+          node packages/deploy/src/parse-cf-output.ts \
+            --file "$DEPLOY_LOG" \
+            --mode "$DEPLOY_MODE" \
+            --github-output "$GITHUB_OUTPUT" \
+            --url-key deployed_url
+
+      - name: Post-deploy live smoke and cross-site isolation verification
+        id: smoke
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          SITE_URL: ${{ matrix.site.siteUrl }}
+          STEALTH: ${{ matrix.site.stealth }}
+          DEPLOY_MODE: ${{ needs.plan-release.outputs.deploy_mode }}
+          DEPLOYED_URL: ${{ steps.deploy.outputs.deployed_url }}
+          ALL_RELEASE_SITES: ${{ needs.plan-release.outputs.all_release_sites }}
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'EOF'
+          import { spawnSync } from "node:child_process";
+          import { writeFileSync } from "node:fs";
+          import path from "node:path";
+
+          const siteId = process.env.SITE_ID;
+          const siteUrl = process.env.SITE_URL ?? "";
+          const stealth = String(process.env.STEALTH ?? "false");
+          const deployMode = process.env.DEPLOY_MODE ?? "release";
+          const deployedUrl = process.env.DEPLOYED_URL ?? "";
+          const allReleaseSites = JSON.parse(process.env.ALL_RELEASE_SITES || "[]");
+          const reportPath = path.join(process.env.RUNNER_TEMP, `smoke-report-${siteId}.json`);
+
+          const runSmoke = (targetUrl, mode, targetStealth) => {
+            const proc = spawnSync(
+              "node",
+              [
+                "packages/deploy/src/smoke-live.ts",
+                "--url",
+                targetUrl,
+                "--mode",
+                mode,
+                "--stealth",
+                String(targetStealth),
+                "--expected-csp-self",
+                "--retries",
+                "5",
+                "--retry-delay-ms",
+                "3000",
+              ],
+              { encoding: "utf8" },
+            );
+            if (proc.stdout) process.stdout.write(proc.stdout);
+            if (proc.stderr) process.stderr.write(proc.stderr);
+
+            let receipt = null;
+            try {
+              receipt = JSON.parse((proc.stdout ?? "").trim());
+            } catch {
+              receipt = null;
+            }
+            return {
+              ok: proc.status === 0 && Boolean(receipt?.ok),
+              exitCode: proc.status ?? 1,
+              url: targetUrl,
+              mode,
+              stealth: String(targetStealth),
+              receipt,
+            };
+          };
+
+          if (deployMode === "dry-run") {
+            const report = { mode: "dry-run", skipped: true, primary: null, siblings: [] };
+            writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`, "utf8");
+            console.log("Dry-run mode: skipped live HTTP smoke probes.");
+            process.exit(0);
+          }
+
+          if (deployMode === "preview") {
+            if (!deployedUrl) {
+              console.error(`cd-release: missing deployed preview URL for '${siteId}'.`);
+              process.exit(1);
+            }
+            const primary = runSmoke(deployedUrl, "preview", stealth);
+            const report = { mode: "preview", skipped: false, primary, siblings: [] };
+            writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`, "utf8");
+            if (!primary.ok) {
+              process.exit(1);
+            }
+            process.exit(0);
+          }
+
+          if (!siteUrl) {
+            console.error(`cd-release: missing siteUrl for release site '${siteId}'.`);
+            process.exit(1);
+          }
+
+          const primary = runSmoke(siteUrl, "release", stealth);
+          const siblings = [];
+          for (const sibling of allReleaseSites) {
+            if (!sibling || sibling.id === siteId || !sibling.siteUrl) continue;
+            const probe = runSmoke(sibling.siteUrl, "release", sibling.stealth);
+            siblings.push({ id: sibling.id, ...probe });
+          }
+
+          const report = { mode: "release", skipped: false, primary, siblings };
+          writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`, "utf8");
+
+          const anySiblingFailed = siblings.some((entry) => !entry.ok);
+          if (!primary.ok || anySiblingFailed) {
+            process.exit(1);
+          }
+          EOF
+
+      - name: Write deployment receipt summary
+        if: always()
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          SITE_URL: ${{ matrix.site.siteUrl }}
+          DEPLOY_MODE: ${{ needs.plan-release.outputs.deploy_mode }}
+          COMMIT_SHA: ${{ github.sha }}
+          VERSION_ID: ${{ steps.deploy.outputs.version_id }}
+          DEPLOYED_URL: ${{ steps.deploy.outputs.deployed_url }}
+          DEPLOY_OUTCOME: ${{ steps.deploy.outcome }}
+          SMOKE_OUTCOME: ${{ steps.smoke.outcome }}
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'EOF'
+          import { appendFileSync, existsSync, readFileSync } from "node:fs";
+          import path from "node:path";
+
+          const siteId = process.env.SITE_ID;
+          const deployMode = process.env.DEPLOY_MODE ?? "release";
+          const reportPath = path.join(process.env.RUNNER_TEMP, `smoke-report-${siteId}.json`);
+          let report = null;
+          if (existsSync(reportPath)) {
+            try {
+              report = JSON.parse(readFileSync(reportPath, "utf8"));
+            } catch {
+              report = null;
+            }
+          }
+
+          const escapeCell = (value) =>
+            String(value ?? "")
+              .replace(/[\r\n]+/g, " ")
+              .replaceAll("&", "&amp;")
+              .replaceAll("<", "&lt;")
+              .replaceAll(">", "&gt;")
+              .replaceAll("`", "\\`")
+              .replaceAll("|", "\\|")
+              .trim();
+
+          const encodeMarkdownUrl = (value) =>
+            String(value ?? "")
+              .replace(/[\r\n]+/g, "")
+              .trim()
+              .replace(/\s/g, "%20")
+              .replaceAll("(", "%28")
+              .replaceAll(")", "%29")
+              .replaceAll("<", "%3C")
+              .replaceAll(">", "%3E");
+
+          const formatMarkdownLink = (url) => {
+            if (typeof url !== "string" || !url.trim()) return "n/a";
+            if (!/^https?:\/\//i.test(url.trim())) return escapeCell(url);
+            try {
+              const parsed = new URL(url.trim());
+              const label = escapeCell(parsed.toString()).replaceAll("[", "\\[").replaceAll("]", "\\]");
+              return `[${label}](${encodeMarkdownUrl(parsed.toString())})`;
+            } catch {
+              return escapeCell(url);
+            }
+          };
+
+          const effectiveUrl =
+            deployMode === "preview"
+              ? process.env.DEPLOYED_URL || ""
+              : process.env.SITE_URL || process.env.DEPLOYED_URL || "";
+
+          const lines = [
+            `### Deployment Receipt — \`${escapeCell(siteId)}\``,
+            "",
+            "| Field | Value |",
+            "| --- | --- |",
+            `| Site | \`${escapeCell(siteId)}\` |`,
+            `| Mode | \`${escapeCell(deployMode)}\` |`,
+            `| Commit | \`${escapeCell((process.env.COMMIT_SHA ?? "").slice(0, 12))}\` |`,
+            `| Cloudflare Version ID | ${process.env.VERSION_ID ? escapeCell(process.env.VERSION_ID) : "n/a"} |`,
+            `| URL | ${formatMarkdownLink(effectiveUrl)} |`,
+            `| Deploy Step | \`${escapeCell(process.env.DEPLOY_OUTCOME || "unknown")}\` |`,
+            `| Smoke Step | \`${escapeCell(process.env.SMOKE_OUTCOME || "unknown")}\` |`,
+            "",
+          ];
+
+          if (report?.skipped) {
+            lines.push("_Dry-run mode: live HTTP smoke probes skipped._", "");
+          } else if (report?.primary) {
+            const p = report.primary;
+            const r = p.receipt;
+            lines.push(
+              "#### Primary Live Smoke Probe",
+              "",
+              `- **Result:** ${p.ok ? "Passed" : "Failed"}`,
+              `- **URL:** ${formatMarkdownLink(p.url)}`,
+              `- **HTTP Status:** ${escapeCell(r?.status ?? "n/a")} (\`${escapeCell(r?.outcome ?? "unknown")}\`, attempts: ${escapeCell(r?.attempts ?? "n/a")})`,
+            );
+            if (r?.location) {
+              lines.push(`- **Redirect Location:** ${escapeCell(r.location)}`);
+            }
+            if (Array.isArray(r?.failures) && r.failures.length > 0) {
+              lines.push(`- **Failures:** ${escapeCell(r.failures.join("; "))}`);
+            }
+            lines.push("");
+
+            if (Array.isArray(report.siblings) && report.siblings.length > 0) {
+              lines.push(
+                "#### Cross-Site Isolation Probes",
+                "",
+                "| Sibling Site | URL | Result | HTTP | Outcome |",
+                "| --- | --- | --- | --- | --- |",
+              );
+              for (const sib of report.siblings) {
+                const sr = sib.receipt;
+                lines.push(
+                  `| \`${escapeCell(sib.id)}\` | ${formatMarkdownLink(sib.url)} | ${sib.ok ? "Passed" : "Failed"} | \`${escapeCell(sr?.status ?? "n/a")}\` | \`${escapeCell(sr?.outcome ?? "failed")}\` |`,
+                );
+              }
+              lines.push("");
+            }
+          }
+
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join("\n")}\n`);
+          EOF

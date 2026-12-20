@@ -1,0 +1,4 @@
+# Trellis project configuration (managed by ph; compatible with upstream Trellis)
+session_commit_message: "chore: record journal"
+max_journal_lines: 2000
+session_auto_commit: false

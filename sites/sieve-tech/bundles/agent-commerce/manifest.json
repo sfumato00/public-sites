@@ -1,0 +1,12 @@
+{
+  "schema_version": "case-study-bundle.v1",
+  "subject_label": "US Custom Fine Jewelry D2C Platform",
+  "snapshot_date": "2026-12-19",
+  "head_sha_short": "f4fef0b9",
+  "anonymized": true,
+  "sanitization_checks_passed": true,
+  "files": {
+    "milestones.json": "8feea2dc9c81b3cd969930d6126360ca792d094e2a7a84c851f0d772aa1fef92",
+    "telemetry.json": "90ab2b7c5b637dfe3e84920dd457d547eafa0773d6e49f5c8f9a87bd4eefc4dd"
+  }
+}

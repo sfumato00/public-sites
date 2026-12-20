@@ -1,0 +1,47 @@
+# Sieve Technology corporate portfolio & case studies apex site (task 12-19-sieve-portfolio-site).
+# Any value starting with "TODO:" renders as a highlighted placeholder in preview builds;
+# release builds (--release) refuse to run (exit 2) while any TODO: remains.
+#
+# Brand & honesty guardrails:
+# - Anonymize consumer storefront case study strictly as "US Custom Fine Jewelry D2C Platform".
+# - Never include consumer brand names, domains, internal worker prefixes, account IDs, or PII.
+# - Never claim P99.99999, 1000%, or zero net loss; report denominator-disciplined metrics only.
+
+site_url: "https://sieve-tech.com"
+
+# While stealth is true, release builds emit `noindex, nofollow` in both HTML and `_headers`
+# (`X-Robots-Tag`) and remain gated behind Cloudflare Zero Trust Access until public launch.
+stealth: true
+
+meta:
+  title: "Sieve Technology: Deterministic Systems & Bounded-Autonomy Engineering"
+  description: >-
+    Sieve Technology builds deterministic, audit-grade systems and bounded agentic operations for
+    regulated financial institutions and high-stakes direct-to-consumer commerce.
+  case_study_title: "Case Study: Agent-Native Commerce Platform | Sieve Technology"
+  case_study_description: >-
+    Empirical engineering case study of a US custom fine jewelry D2C platform operating on a
+    three-plane Dev/Ops/BizOps architecture with a deterministic financial kernel, isolated
+    read-only monitoring, honest production GAP ledger, and P50/P85 empirical delivery roadmap.
+
+banking_site_url: "https://banking.sieve-tech.com"
+
+contact:
+  email: "contact@sieve-tech.com"
+  linkedin: ""
+
+founders:
+  - name: "John L."
+    title: "Co-founder"
+    bio:
+      - "Focuses on self-hosted deployment boundaries, deterministic financial kernels, isolated read-only observability, and signed configuration updates."
+      - "Builds reproducible audit trails, transactional outbox protocols, and rollback controls for high-stakes environments."
+    linkedin: ""
+    photo: ""
+  - name: "Stephanie L."
+    title: "Co-founder"
+    bio:
+      - "Focuses on deterministic extraction and validation rules, reconciliation checks, statistical evaluation discipline, and explainable confidence scoring."
+      - "Designs verifiable evaluation baselines and counterexample replay suites so reviewers can trace every automated output back to its evidence."
+    linkedin: ""
+    photo: ""

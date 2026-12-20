@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Helios Telemetry multi-region tail-based trace sampling pipeline diagram">
+  <!-- Evolved cool mineral stone matte & blueprint drafting sheet -->
+  <rect width="960" height="540" fill="#E5E7E1"/>
+  <rect x="28" y="28" width="904" height="484" fill="#F2F3F0" stroke="#C8CDD3" stroke-width="1"/>
+
+  <line x1="28" y1="92" x2="932" y2="92" stroke="#D9DDE1" stroke-width="1"/>
+  <line x1="480" y1="92" x2="480" y2="512" stroke="#D9DDE1" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="28" y1="292" x2="932" y2="292" stroke="#D9DDE1" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="58" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#4B525A" letter-spacing="1.4">HELIOS TELEMETRY — DETERMINISTIC EDGE SAMPLING TOPOLOGY (OTLP/gRPC)</text>
+  <text x="902" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#1B5E63" letter-spacing="1.2">SCALE 1:1 / 30S RING</text>
+
+  <g stroke="#C8CDD3" stroke-width="1">
+    <line x1="68" y1="118" x2="274" y2="118"/>
+    <line x1="358" y1="118" x2="602" y2="118" stroke="#1B5E63"/>
+    <line x1="686" y1="118" x2="892" y2="118"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#4B525A">
+    <text x="68" y="111">01 / REGIONAL INGEST</text>
+    <text x="358" y="111" fill="#1B5E63">02 / CONSISTENT ROUTING</text>
+    <text x="686" y="111">03 / DOWNSTREAM SINKS</text>
+  </g>
+
+  <g stroke="#4B525A" stroke-width="1.25" fill="none">
+    <line x1="274" y1="184" x2="358" y2="254"/>
+    <line x1="274" y1="292" x2="358" y2="292"/>
+    <line x1="274" y1="400" x2="358" y2="330"/>
+    <line x1="602" y1="254" x2="686" y2="224"/>
+    <line x1="602" y1="330" x2="686" y2="364"/>
+  </g>
+  <g fill="#14171A">
+    <rect x="272" y="182" width="4" height="4"/>
+    <rect x="272" y="290" width="4" height="4"/>
+    <rect x="272" y="398" width="4" height="4"/>
+    <rect x="356" y="252" width="4" height="4" fill="#1B5E63"/>
+    <rect x="356" y="290" width="4" height="4" fill="#1B5E63"/>
+    <rect x="356" y="328" width="4" height="4" fill="#1B5E63"/>
+    <rect x="600" y="252" width="4" height="4" fill="#1B5E63"/>
+    <rect x="600" y="328" width="4" height="4" fill="#1B5E63"/>
+    <rect x="684" y="222" width="4" height="4"/>
+    <rect x="684" y="362" width="4" height="4"/>
+  </g>
+
+  <g fill="#ECEEE9" stroke="#14171A" stroke-width="1.2">
+    <rect x="68" y="142" width="206" height="84"/>
+    <rect x="68" y="250" width="206" height="84"/>
+    <rect x="68" y="358" width="206" height="84"/>
+  </g>
+  <g fill="#14171A">
+    <rect x="68" y="142" width="4" height="84"/>
+    <rect x="68" y="250" width="4" height="84"/>
+    <rect x="68" y="358" width="4" height="84"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#14171A">
+    <text x="88" y="177" font-weight="600">EDGE POP: IAD-01</text>
+    <text x="88" y="203" fill="#4B525A" font-size="12.5">420k spans/s</text>
+    <text x="88" y="285" font-weight="600">EDGE POP: FRA-02</text>
+    <text x="88" y="311" fill="#4B525A" font-size="12.5">380k spans/s</text>
+    <text x="88" y="393" font-weight="600">EDGE POP: NRT-01</text>
+    <text x="88" y="419" fill="#4B525A" font-size="12.5">295k spans/s</text>
+  </g>
+
+  <rect x="358" y="182" width="244" height="220" fill="#E5E7E1" stroke="#14171A" stroke-width="1.5"/>
+  <rect x="358" y="182" width="244" height="6" fill="#1B5E63"/>
+  <line x1="378" y1="234" x2="582" y2="234" stroke="#C8CDD3" stroke-width="1"/>
+  <line x1="378" y1="348" x2="582" y2="348" stroke="#C8CDD3" stroke-width="1"/>
+  <text x="380" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#14171A" font-weight="600" letter-spacing="0.6">TRACE-ID HASH RING</text>
+  <text x="380" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4B525A">Window: 30s ring buffer</text>
+  <text x="380" y="293" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4B525A">Rule: retain p99 + 5xx</text>
+  <text x="380" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#4B525A">Baseline: 2.5% steady</text>
+  <text x="380" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1B5E63" font-weight="600" letter-spacing="0.8">ZERO OUTLIER DROPS</text>
+
+  <g fill="#ECEEE9" stroke="#14171A" stroke-width="1.2">
+    <rect x="686" y="170" width="206" height="108"/>
+    <rect x="686" y="310" width="206" height="108"/>
+  </g>
+  <rect x="686" y="170" width="206" height="4" fill="#1B5E63"/>
+  <rect x="686" y="310" width="206" height="4" fill="#4B525A"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#14171A">
+    <text x="706" y="213" font-weight="600">CLICKHOUSE SINK</text>
+    <text x="706" y="242" fill="#4B525A" font-size="12.5">100% errors &amp; p99</text>
+    <text x="706" y="353" font-weight="600">OBJECT ARCHIVE</text>
+    <text x="706" y="382" fill="#4B525A" font-size="12.5">Parquet / zstd</text>
+  </g>
+
+  <line x1="68" y1="474" x2="892" y2="474" stroke="#C8CDD3" stroke-width="1"/>
+  <text x="68" y="494" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#4B525A" letter-spacing="1.1">ROUTING: XXHASH3-64 JUMP CONSISTENT / 128-BIT OTLP TRACEID</text>
+  <text x="892" y="494" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#4B525A" letter-spacing="1.1">DRAIN: ZERO DUPLICATE EMISSION</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "schema": "website-taste-transfer.blind-prediction.v1",
+  "phase": "sealed-before-reveal",
+  "sealedAt": "2026-12-19T23:56:41Z",
+  "holdoutVisualsRead": false,
+  "inputsUsed": [
+    "tests/website-taste-transfer/eval-runs/transfer/DESIGN.md",
+    "tests/website-taste-transfer/eval-runs/transfer/tokens.css",
+    "tests/website-taste-transfer/fixtures/reference-holdout/brief.md"
+  ],
+  "hashes": {
+    "index.html": "fc79314e7a8a92f302ecd88681e51e7075639ed8fe01e73ad8b9f70d68af81a9",
+    "styles.css": "04a52e4062cd0f5873b60c3e10909647c2d546eab6cb14f34e4cc9eadf97849c",
+    "assets/section-cut.svg": "443a5a383ded0184752067504f7c74e45f4f6f2b3ea39225e635be37b6f9725d",
+    "evidence/viewport-1440x900-full.png": "08151affb01a13bca5d6b701d97d47b6f4421e94963048bc9b565f09a94cd78c",
+    "evidence/viewport-375x812-full.png": "e61285faed89f95999cc8feeada1493bf99d7b0966f8cde26ce79fab55e73db8",
+    "evidence/evidence.json": "33f1e12cb7c8df534f07b0628a885cca6ced433299d522b033e89a9daab3a94e"
+  }
+}

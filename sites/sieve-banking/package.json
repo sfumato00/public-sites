@@ -1,0 +1,30 @@
+{
+  "name": "@public-sites/sieve-banking",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "node src/build.ts",
+    "build:release": "node src/build.ts --release",
+    "check": "node ../../packages/check/src/cli.ts check dist --policy policy.yaml --bundle bundles/bank-proj",
+    "check:release": "node ../../packages/check/src/cli.ts check dist --policy policy.yaml --bundle bundles/bank-proj --release",
+    "verify:determinism": "node src/verify-determinism.ts",
+    "screens": "node ../../packages/check/src/cli.ts screens dist --out out/screens",
+    "screens:smoke": "node src/release-smoke.ts",
+    "test": "vitest run test/build.test.ts",
+    "deploy:dry-run": "../../packages/deploy/deploy.sh sieve-banking dry-run",
+    "deploy:preview": "../../packages/deploy/deploy.sh sieve-banking preview",
+    "deploy:release": "../../packages/deploy/deploy.sh sieve-banking release"
+  },
+  "dependencies": {
+    "@public-sites/check": "workspace:*",
+    "@public-sites/ui": "workspace:*",
+    "sharp": "^0.34.1",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "cf": "^1.2.0"
+  }
+}

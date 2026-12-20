@@ -1,0 +1,428 @@
+name: CD Preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cd-preview-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  detect-affected:
+    name: Detect affected sites
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.resolve.outputs.matrix }}
+      has_affected: ${{ steps.resolve.outputs.has_affected }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: "11.22.0"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Resolve affected release-ready sites
+        id: resolve
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          RESOLVED_JSON="$(node packages/deploy/src/resolve-affected-sites.ts --base "$BASE_SHA" --head "$HEAD_SHA" --merge-base --json)"
+          export RESOLVED_JSON
+          node --input-type=module <<'EOF'
+          import { appendFileSync } from "node:fs";
+
+          const resolved = JSON.parse(process.env.RESOLVED_JSON ?? "{}");
+          const matrix = Array.isArray(resolved.matrixAffectedRelease)
+            ? resolved.matrixAffectedRelease
+            : [];
+          const hasAffected = matrix.length > 0;
+
+          appendFileSync(
+            process.env.GITHUB_OUTPUT,
+            `matrix=${JSON.stringify(matrix)}\nhas_affected=${hasAffected ? "true" : "false"}\n`,
+          );
+
+          const baseShort = (process.env.BASE_SHA ?? "").slice(0, 12);
+          const headShort = (process.env.HEAD_SHA ?? "").slice(0, 12);
+          const summaryLines = ["### PR Preview Affected Sites", ""];
+          if (!hasAffected) {
+            summaryLines.push(
+              `No release-ready sites were affected in \`${baseShort}...${headShort}\`. Skipping preview deployments.`,
+            );
+          } else {
+            const ids = matrix.map((site) => `\`${site.id}\``).join(", ");
+            summaryLines.push(
+              `Deploying isolated previews for affected release-ready sites (${ids}) for \`${baseShort}...${headShort}\`.`,
+            );
+          }
+          summaryLines.push("");
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${summaryLines.join("\n")}\n`);
+          EOF
+
+  deploy-preview:
+    name: Preview (${{ matrix.site.id }})
+    needs: detect-affected
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && needs.detect-affected.outputs.has_affected == 'true' }}
+    runs-on: ubuntu-latest
+    environment: preview
+    permissions:
+      contents: read
+      deployments: write
+    strategy:
+      fail-fast: false
+      matrix:
+        site: ${{ fromJson(needs.detect-affected.outputs.matrix) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: "11.22.0"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Deploy PR preview via cf CLI
+        id: deploy
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]]; then
+            unset CLOUDFLARE_ACCOUNT_ID
+          fi
+          if [[ -z "${CLOUDFLARE_API_TOKEN:-}" ]]; then
+            unset CLOUDFLARE_API_TOKEN
+          fi
+
+          DEPLOY_LOG="${RUNNER_TEMP}/deploy-${SITE_ID}.log"
+          packages/deploy/deploy.sh "$SITE_ID" preview "pr-${PR_NUMBER}" 2>&1 | tee "$DEPLOY_LOG"
+
+          node packages/deploy/src/parse-cf-output.ts \
+            --file "$DEPLOY_LOG" \
+            --mode preview \
+            --github-output "$GITHUB_OUTPUT" \
+            --url-key preview_url
+
+      - name: Verify live preview HTTP and CSP headers
+        id: smoke
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          PREVIEW_URL: ${{ steps.deploy.outputs.preview_url }}
+          STEALTH: ${{ matrix.site.stealth }}
+        run: |
+          set -euo pipefail
+          SMOKE_OUT="${RUNNER_TEMP}/smoke-${SITE_ID}.json"
+          set +e
+          node packages/deploy/src/smoke-live.ts \
+            --url "$PREVIEW_URL" \
+            --mode preview \
+            --stealth "$STEALTH" \
+            --expected-csp-self \
+            --retries 5 \
+            --retry-delay-ms 3000 \
+            > "$SMOKE_OUT"
+          SMOKE_EXIT=$?
+          set -e
+          cat "$SMOKE_OUT"
+          exit "$SMOKE_EXIT"
+
+      - name: Write preview receipt
+        if: always()
+        env:
+          SITE_ID: ${{ matrix.site.id }}
+          COMMIT_SHA: ${{ github.event.pull_request.head.sha }}
+          PREVIEW_URL: ${{ steps.deploy.outputs.preview_url }}
+          VERSION_ID: ${{ steps.deploy.outputs.version_id }}
+          DEPLOY_OUTCOME: ${{ steps.deploy.outcome }}
+          SMOKE_OUTCOME: ${{ steps.smoke.outcome }}
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'EOF'
+          import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+          import path from "node:path";
+
+          const siteId = process.env.SITE_ID;
+          const runnerTemp = process.env.RUNNER_TEMP;
+          const smokePath = path.join(runnerTemp, `smoke-${siteId}.json`);
+          let smoke = null;
+          if (existsSync(smokePath)) {
+            try {
+              smoke = JSON.parse(readFileSync(smokePath, "utf8").trim());
+            } catch {
+              smoke = null;
+            }
+          }
+
+          const deployOutcome = process.env.DEPLOY_OUTCOME ?? "";
+          const smokeOutcome = process.env.SMOKE_OUTCOME ?? "";
+          let status = "failed";
+          if (deployOutcome === "success" && smokeOutcome === "success") {
+            status = "passed";
+          } else if (deployOutcome === "success" && smokeOutcome !== "success") {
+            status = "smoke-failed";
+          } else if (deployOutcome === "failure") {
+            status = "deploy-failed";
+          }
+
+          const receipt = {
+            site: siteId,
+            previewUrl: process.env.PREVIEW_URL || null,
+            versionId: process.env.VERSION_ID || null,
+            smoke,
+            sha: process.env.COMMIT_SHA || "",
+            status,
+          };
+
+          const receiptsDir = path.join(runnerTemp, "preview-receipts");
+          mkdirSync(receiptsDir, { recursive: true });
+          const receiptPath = path.join(receiptsDir, `preview-receipt-${siteId}.json`);
+          writeFileSync(receiptPath, `${JSON.stringify(receipt, null, 2)}\n`, "utf8");
+
+          const escapeCell = (value) =>
+            String(value ?? "")
+              .replace(/[\r\n]+/g, " ")
+              .replaceAll("&", "&amp;")
+              .replaceAll("<", "&lt;")
+              .replaceAll(">", "&gt;")
+              .replaceAll("`", "\\`")
+              .replaceAll("|", "\\|")
+              .trim();
+
+          const encodeMarkdownUrl = (value) =>
+            String(value ?? "")
+              .replace(/[\r\n]+/g, "")
+              .trim()
+              .replace(/\s/g, "%20")
+              .replaceAll("(", "%28")
+              .replaceAll(")", "%29")
+              .replaceAll("<", "%3C")
+              .replaceAll(">", "%3E");
+
+          const formatMarkdownLink = (url) => {
+            if (typeof url !== "string" || !url.startsWith("https://")) return "n/a";
+            try {
+              const parsed = new URL(url);
+              const label = escapeCell(parsed.toString()).replaceAll("[", "\\[").replaceAll("]", "\\]");
+              return `[${label}](${encodeMarkdownUrl(parsed.toString())})`;
+            } catch {
+              return escapeCell(url);
+            }
+          };
+
+          const lines = [
+            `### Preview Receipt — \`${escapeCell(siteId)}\``,
+            "",
+            `- **Status:** \`${escapeCell(status)}\``,
+            `- **Commit:** \`${escapeCell(receipt.sha.slice(0, 12))}\``,
+            `- **Preview URL:** ${formatMarkdownLink(receipt.previewUrl)}`,
+            `- **Version ID:** ${receipt.versionId ? escapeCell(receipt.versionId) : "n/a"}`,
+            `- **Smoke HTTP:** ${escapeCell(smoke?.status ?? "n/a")} (${escapeCell(smoke?.outcome ?? "not run")})`,
+            "",
+          ];
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join("\n")}\n`);
+          EOF
+
+      - name: Upload preview receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-receipt-${{ matrix.site.id }}
+          path: ${{ runner.temp }}/preview-receipts/preview-receipt-${{ matrix.site.id }}.json
+          retention-days: 1
+          if-no-files-found: warn
+
+  comment-preview:
+    name: Update PR preview comment
+    needs: [detect-affected, deploy-preview]
+    if: ${{ always() && !cancelled() && github.event.pull_request.head.repo.full_name == github.repository && needs.detect-affected.outputs.has_affected == 'true' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Download preview receipts
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: preview-receipt-*
+          path: ${{ runner.temp }}/preview-receipts
+          merge-multiple: true
+
+      - name: Upsert sticky PR preview comment
+        uses: actions/github-script@v7
+        env:
+          AFFECTED_MATRIX: ${{ needs.detect-affected.outputs.matrix }}
+          DEPLOY_RESULT: ${{ needs.deploy-preview.result }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          RECEIPTS_DIR: ${{ runner.temp }}/preview-receipts
+        with:
+          script: |
+            const fs = require("node:fs");
+            const path = require("node:path");
+
+            const MARKER = "<!-- public-sites-preview -->";
+            const affectedSites = JSON.parse(process.env.AFFECTED_MATRIX || "[]").sort((a, b) =>
+              a.id < b.id ? -1 : a.id > b.id ? 1 : 0,
+            );
+
+            const receiptsBySite = new Map();
+            const receiptsDir = process.env.RECEIPTS_DIR;
+            if (receiptsDir && fs.existsSync(receiptsDir)) {
+              for (const entry of fs.readdirSync(receiptsDir)) {
+                if (!entry.startsWith("preview-receipt-") || !entry.endsWith(".json")) continue;
+                try {
+                  const parsed = JSON.parse(fs.readFileSync(path.join(receiptsDir, entry), "utf8"));
+                  if (parsed && typeof parsed.site === "string") {
+                    receiptsBySite.set(parsed.site, parsed);
+                  }
+                } catch (err) {
+                  core.warning(`Failed to parse receipt ${entry}: ${err.message}`);
+                }
+              }
+            }
+
+            const escapeCell = (value) =>
+              String(value ?? "")
+                .replace(/[\r\n]+/g, " ")
+                .replaceAll("&", "&amp;")
+                .replaceAll("<", "&lt;")
+                .replaceAll(">", "&gt;")
+                .replaceAll("`", "\\`")
+                .replaceAll("|", "\\|")
+                .trim();
+
+            const encodeMarkdownUrl = (value) =>
+              String(value ?? "")
+                .replace(/[\r\n]+/g, "")
+                .trim()
+                .replace(/\s/g, "%20")
+                .replaceAll("(", "%28")
+                .replaceAll(")", "%29")
+                .replaceAll("<", "%3C")
+                .replaceAll(">", "%3E");
+
+            const formatStatus = (status) => {
+              switch (status) {
+                case "passed":
+                  return "Passed";
+                case "smoke-failed":
+                  return "Smoke Failed";
+                case "deploy-failed":
+                  return "Deploy Failed";
+                default:
+                  return "Failed";
+              }
+            };
+
+            const formatUrl = (url) => {
+              if (typeof url !== "string" || !url.startsWith("https://")) return "—";
+              try {
+                const parsed = new URL(url);
+                const label = escapeCell(parsed.host).replaceAll("[", "\\[").replaceAll("]", "\\]");
+                return `[${label}](${encodeMarkdownUrl(parsed.toString())})`;
+              } catch {
+                return "—";
+              }
+            };
+
+            const formatSmoke = (receipt) => {
+              if (!receipt || !receipt.smoke) {
+                return receipt?.status === "deploy-failed" ? "Deploy failed before smoke probe" : "Not verified";
+              }
+              const { ok, outcome, failures } = receipt.smoke;
+              if (ok) {
+                return `Verified (${escapeCell(outcome)}: CSP default-src 'self', nosniff, no-referrer, noindex)`;
+              }
+              const detail = Array.isArray(failures) && failures.length > 0 ? failures.join("; ") : "Failed";
+              return `Failed: ${escapeCell(detail)}`;
+            };
+
+            const rows = affectedSites.map((site) => {
+              const receipt = receiptsBySite.get(site.id);
+              const status = formatStatus(receipt?.status);
+              const urlCell = formatUrl(receipt?.previewUrl);
+              const httpCell = receipt?.smoke?.status != null ? `\`${escapeCell(receipt.smoke.status)}\`` : "—";
+              const cspCell = formatSmoke(receipt);
+              return `| \`${escapeCell(site.id)}\` | ${status} | ${urlCell} | ${httpCell} | ${cspCell} |`;
+            });
+
+            const headSha = process.env.PR_HEAD_SHA || context.sha;
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const body = [
+              MARKER,
+              "### Cloudflare Workers PR Previews",
+              "",
+              `Commit \`${escapeCell(headSha.slice(0, 12))}\` · Workflow result: \`${escapeCell(process.env.DEPLOY_RESULT || "unknown")}\` · [View run](${encodeMarkdownUrl(runUrl)})`,
+              "",
+              "| Site | Status | Preview URL | HTTP | CSP & Security Headers |",
+              "| --- | --- | --- | --- | --- |",
+              ...rows,
+              "",
+            ].join("\n");
+
+            const issueNumber = context.issue.number;
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issueNumber,
+              per_page: 100,
+            });
+            const existing = comments.find(
+              (comment) => typeof comment.body === "string" && comment.body.includes(MARKER),
+            );
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+              core.info(`Updated sticky preview comment #${existing.id}`);
+            } else {
+              const created = await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: issueNumber,
+                body,
+              });
+              core.info(`Created sticky preview comment #${created.data.id}`);
+            }
+
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${body}\n`);
+            }

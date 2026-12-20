@@ -1,0 +1,263 @@
+/*
+ * Sieve Technology — Canonical Brand Design System Tokens (`02 · Adapted`, Option A)
+ * SSOT: .trellis/spec/brand/sieve-design-system.md
+ * Calibration & Canvas-Verified Target Record: sites/sieve-tech/brand/DESIGN.md
+ *
+ * Polarities:
+ *   - Light (Archival Paper #F5F4F0): :root, [data-theme="light"]
+ *   - Dark  (Obsidian       #05050A): @media (prefers-color-scheme: dark) & [data-theme="dark"]
+ * All legacy --sieve-* custom property names are preserved for backward compatibility.
+ */
+
+:root,
+[data-theme="light"] {
+  /* Primitive neutral & chromatic scales (retained for compatibility) */
+  --sieve-white: #FFFFFF;
+  --sieve-black: #000000;
+  --sieve-ink-50: #F5F4F0;
+  --sieve-ink-100: #ECEAE3;
+  --sieve-ink-200: #D6D3C9;
+  --sieve-ink-300: #B8B4A8;
+  --sieve-ink-400: #8D94A1;
+  --sieve-ink-500: #6B7485;
+  --sieve-ink-600: #5C6470;
+  --sieve-ink-700: #525966;
+  --sieve-ink-800: #21262D;
+  --sieve-ink-900: #11151F;
+  --sieve-ink-950: #0A0C10;
+  --sieve-cobalt-50: #F3F7FF;
+  --sieve-cobalt-100: #E6EEFC;
+  --sieve-cobalt-200: #CEDEFF;
+  --sieve-cobalt-300: #A7C4FF;
+  --sieve-cobalt-400: #7FA2FF;
+  --sieve-cobalt-500: #4980FF;
+  --sieve-cobalt-600: #2457D6;
+  --sieve-cobalt-700: #1848C7;
+  --sieve-cobalt-800: #0A32A1;
+  --sieve-cobalt-900: #14203B;
+  --sieve-cobalt-950: #0C172F;
+  --sieve-success-50: #E6F5EC;
+  --sieve-success-100: #D1FBD8;
+  --sieve-success-200: #B0F1BD;
+  --sieve-success-300: #7EE09B;
+  --sieve-success-400: #55C273;
+  --sieve-success-500: #25A351;
+  --sieve-success-600: #02853C;
+  --sieve-success-700: #046C32;
+  --sieve-success-800: #015122;
+  --sieve-success-900: #0D2315;
+  --sieve-success-950: #091D0E;
+  --sieve-warning-50: #FBF2E3;
+  --sieve-warning-100: #FFEBD2;
+  --sieve-warning-200: #FFD7A0;
+  --sieve-warning-300: #F4BA60;
+  --sieve-warning-400: #DE970C;
+  --sieve-warning-500: #B77B04;
+  --sieve-warning-600: #8A5400;
+  --sieve-warning-700: #774F00;
+  --sieve-warning-800: #5B3B00;
+  --sieve-warning-900: #2B1D06;
+  --sieve-warning-950: #231502;
+  --sieve-error-50: #FCECEB;
+  --sieve-error-100: #FEE9E6;
+  --sieve-error-200: #FFD2CC;
+  --sieve-error-300: #FF9C91;
+  --sieve-error-400: #F97E72;
+  --sieve-error-500: #D95B52;
+  --sieve-error-600: #BA3E38;
+  --sieve-error-700: #A6211E;
+  --sieve-error-800: #7E0E10;
+  --sieve-error-900: #301513;
+  --sieve-error-950: #28100E;
+  --sieve-info-50: #E7F3FA;
+  --sieve-info-100: #DDF2FF;
+  --sieve-info-200: #BAE5FF;
+  --sieve-info-300: #7CCFFE;
+  --sieve-info-400: #13B5F9;
+  --sieve-info-500: #0394CD;
+  --sieve-info-600: #0278A7;
+  --sieve-info-700: #025F86;
+  --sieve-info-800: #014867;
+  --sieve-info-900: #0B2435;
+  --sieve-info-950: #031B28;
+
+  /* Mixed-Voice Typography — Option A (Zero-CSP-Diff Metric-Matched Cross-OS Stacks) */
+  --sieve-font-display: "Helvetica Neue", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --sieve-font-editorial: Didot, "Bodoni 72", "Iowan Old Style", "Playfair Display", Georgia, serif;
+  --sieve-font-condensed: "Arial Narrow", "Roboto Condensed", "Liberation Sans Narrow", "Helvetica Neue", Arial, sans-serif;
+  --sieve-font-body: "Helvetica Neue", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, "PingFang SC", "Noto Sans SC", sans-serif;
+  --sieve-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Legacy font aliases (preserved for compatibility) */
+  --sieve-font-family-latin: var(--sieve-font-body);
+  --sieve-font-family-cjk: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --sieve-font-family-cjk-brand: "Source Han Sans SC", "Noto Sans SC";
+  --sieve-font-weight-regular: 400;
+  --sieve-font-weight-medium: 500;
+  --sieve-font-weight-semibold: 600;
+  --sieve-font-size-xs: 12px;
+  --sieve-font-size-sm: 14px;
+  --sieve-font-size-base: 16px;
+  --sieve-font-size-lg: 18px;
+  --sieve-font-size-xl: 20px;
+  --sieve-font-size-2xl: 24px;
+  --sieve-font-size-3xl: 30px;
+  --sieve-font-size-4xl: 36px;
+  --sieve-font-size-5xl: 48px;
+  --sieve-font-line-height-cjk: 1.7;
+  --sieve-font-line-height-ui: 1.5;
+  --sieve-font-line-height-latin: 1.6;
+  --sieve-font-line-height-heading: 1.15;
+
+  /* Spatial Rhythm, Grid Rails & Architectural Geometry */
+  --sieve-space-0: 0px;
+  --sieve-space-1: 4px;
+  --sieve-space-2: 8px;
+  --sieve-space-3: 12px;
+  --sieve-space-4: 16px;
+  --sieve-space-5: 20px;
+  --sieve-space-6: 24px;
+  --sieve-space-8: 32px;
+  --sieve-space-10: 40px;
+  --sieve-space-12: 48px;
+  --sieve-space-16: 64px;
+  --sieve-rail-outer: clamp(20px, 6.5vw, 96px);
+  --sieve-container-max: 1248px;
+  --sieve-measure-prose: 64ch;
+  --sieve-grid-pitch: 46px;
+  --sieve-radius-chrome: 0px;
+  --sieve-radius-plate: 2px;
+  --sieve-radius-control: 2px;
+  --sieve-shadow-none: none;
+  --sieve-transition-fast: 150ms ease;
+  --sieve-transition-base: 180ms ease;
+
+  /* Legacy radius tokens (retained for existing consumers; new components use --sieve-radius-chrome/plate/control) */
+  --sieve-radius-sm: 4px;
+  --sieve-radius-md: 8px;
+  --sieve-radius-lg: 12px;
+  --sieve-radius-full: 9999px;
+
+  /* Semantic Surface, Ink, Hairline & Accent Tokens — Light Polarity (Archival Paper) */
+  --sieve-bg: #F5F4F0;
+  --sieve-surface: #FFFFFF;
+  --sieve-surface-2: #ECEAE3;
+  --sieve-border: #D6D3C9;
+  --sieve-border-subtle: rgba(10, 12, 16, 0.11);
+  --sieve-border-rule: #B8B4A8;
+  --sieve-border-strong: #5C6470;
+  --sieve-border-peak: #0A0C10;
+  --sieve-ink-peak: #07090D;
+  --sieve-ink-strong: #0A0C10;
+  --sieve-ink-body: #21262D;
+  --sieve-text: #0A0C10;
+  --sieve-text-muted: #525966;
+  --sieve-accent: #2457D6;
+  --sieve-accent-fg: #FFFFFF;
+  --sieve-accent-soft: #E6EEFC;
+  --sieve-focus: #2457D6;
+
+  /* Semantic Status Tokens — Light Polarity (WCAG AA verified across canvas, plate, ledger & tint) */
+  --sieve-success-fg: #046C32;
+  --sieve-success-bg: #E6F5EC;
+  --sieve-warning-fg: #8A5400;
+  --sieve-warning-bg: #FBF2E3;
+  --sieve-error-fg: #A6211E;
+  --sieve-error-bg: #FCECEB;
+  --sieve-info-fg: #025F86;
+  --sieve-info-bg: #E7F3FA;
+
+  /* Architectural Drafting Field — Light Polarity (hero & structural seams only) */
+  --sieve-grid-line: rgba(10, 12, 16, 0.055);
+  --sieve-grid-tick: rgba(10, 12, 16, 0.18);
+  --sieve-grid-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'%3E%3Cpath d='M23 0V46M0 23H46' stroke='%230a0c10' stroke-opacity='0.055' stroke-width='1'/%3E%3Cpath d='M23 17V29M17 23H29' stroke='%230a0c10' stroke-opacity='0.18' stroke-width='1'/%3E%3C/svg%3E");
+  --sieve-hero-glow:
+    radial-gradient(ellipse 52% 48% at 24% 22%, rgba(36, 87, 214, 0.055), rgba(245, 244, 240, 0) 68%),
+    radial-gradient(ellipse 46% 40% at 76% 32%, rgba(10, 12, 16, 0.03), rgba(245, 244, 240, 0) 64%);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    /* Semantic Surface, Ink, Hairline & Accent Tokens — Dark Polarity (Obsidian) */
+    --sieve-bg: #05050A;
+    --sieve-surface: #0B0D12;
+    --sieve-surface-2: #11151F;
+    --sieve-border: #1E2534;
+    --sieve-border-subtle: rgba(217, 224, 234, 0.16);
+    --sieve-border-rule: #38445C;
+    --sieve-border-strong: rgba(217, 224, 234, 0.44);
+    --sieve-border-peak: rgba(255, 255, 255, 0.56);
+    --sieve-ink-peak: #FFFFFF;
+    --sieve-ink-strong: #FAFAFA;
+    --sieve-ink-body: #E6E4DD;
+    --sieve-text: #FAFAFA;
+    --sieve-text-muted: #A7B0BF;
+    --sieve-accent: #7FA2FF;
+    --sieve-accent-fg: #05050A;
+    --sieve-accent-soft: #14203B;
+    --sieve-focus: #7FA2FF;
+
+    /* Semantic Status Tokens — Dark Polarity (WCAG AA verified across canvas, plate, ledger & tint) */
+    --sieve-success-fg: #7EE09B;
+    --sieve-success-bg: #0D2315;
+    --sieve-warning-fg: #F4BA60;
+    --sieve-warning-bg: #2B1D06;
+    --sieve-error-fg: #FF9C91;
+    --sieve-error-bg: #301513;
+    --sieve-info-fg: #7CCFFE;
+    --sieve-info-bg: #0B2435;
+
+    /* Architectural Drafting Field — Dark Polarity (hero & structural seams only) */
+    --sieve-grid-line: rgba(215, 224, 235, 0.055);
+    --sieve-grid-tick: rgba(215, 224, 235, 0.17);
+    --sieve-grid-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'%3E%3Cpath d='M23 0V46M0 23H46' stroke='%23d7e0eb' stroke-opacity='0.055' stroke-width='1'/%3E%3Cpath d='M23 17V29M17 23H29' stroke='%23d7e0eb' stroke-opacity='0.17' stroke-width='1'/%3E%3C/svg%3E");
+    --sieve-hero-glow:
+      radial-gradient(ellipse 52% 48% at 24% 22%, rgba(127, 162, 255, 0.08), rgba(5, 5, 10, 0) 68%),
+      radial-gradient(ellipse 48% 42% at 76% 32%, rgba(168, 178, 201, 0.09), rgba(5, 5, 10, 0) 64%);
+
+    color-scheme: dark;
+  }
+}
+
+[data-theme="dark"] {
+  /* Semantic Surface, Ink, Hairline & Accent Tokens — Dark Polarity (Obsidian) */
+  --sieve-bg: #05050A;
+  --sieve-surface: #0B0D12;
+  --sieve-surface-2: #11151F;
+  --sieve-border: #1E2534;
+  --sieve-border-subtle: rgba(217, 224, 234, 0.16);
+  --sieve-border-rule: #38445C;
+  --sieve-border-strong: rgba(217, 224, 234, 0.44);
+  --sieve-border-peak: rgba(255, 255, 255, 0.56);
+  --sieve-ink-peak: #FFFFFF;
+  --sieve-ink-strong: #FAFAFA;
+  --sieve-ink-body: #E6E4DD;
+  --sieve-text: #FAFAFA;
+  --sieve-text-muted: #A7B0BF;
+  --sieve-accent: #7FA2FF;
+  --sieve-accent-fg: #05050A;
+  --sieve-accent-soft: #14203B;
+  --sieve-focus: #7FA2FF;
+
+  /* Semantic Status Tokens — Dark Polarity (WCAG AA verified across canvas, plate, ledger & tint) */
+  --sieve-success-fg: #7EE09B;
+  --sieve-success-bg: #0D2315;
+  --sieve-warning-fg: #F4BA60;
+  --sieve-warning-bg: #2B1D06;
+  --sieve-error-fg: #FF9C91;
+  --sieve-error-bg: #301513;
+  --sieve-info-fg: #7CCFFE;
+  --sieve-info-bg: #0B2435;
+
+  /* Architectural Drafting Field — Dark Polarity (hero & structural seams only) */
+  --sieve-grid-line: rgba(215, 224, 235, 0.055);
+  --sieve-grid-tick: rgba(215, 224, 235, 0.17);
+  --sieve-grid-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'%3E%3Cpath d='M23 0V46M0 23H46' stroke='%23d7e0eb' stroke-opacity='0.055' stroke-width='1'/%3E%3Cpath d='M23 17V29M17 23H29' stroke='%23d7e0eb' stroke-opacity='0.17' stroke-width='1'/%3E%3C/svg%3E");
+  --sieve-hero-glow:
+    radial-gradient(ellipse 52% 48% at 24% 22%, rgba(127, 162, 255, 0.08), rgba(5, 5, 10, 0) 68%),
+    radial-gradient(ellipse 48% 42% at 76% 32%, rgba(168, 178, 201, 0.09), rgba(5, 5, 10, 0) 64%);
+
+  color-scheme: dark;
+}

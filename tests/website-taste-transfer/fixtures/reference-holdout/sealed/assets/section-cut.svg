@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="Longitudinal section drawing of Seto Timber Reading Hall">
+  <rect width="960" height="460" fill="#EAE4D7"/>
+  <rect x="36" y="36" width="888" height="388" fill="#F4F1EA" stroke="#D5CFC2" stroke-width="1"/>
+  <!-- Ground datum -->
+  <line x1="72" y1="340" x2="888" y2="340" stroke="#1A1917" stroke-width="2"/>
+  <rect x="116" y="340" width="728" height="32" fill="#D5CFC2" stroke="#1A1917" stroke-width="1"/>
+  <!-- Three sawtooth north light wells -->
+  <polygon points="140,190 360,118 360,190" fill="#E3DCCD" stroke="#1A1917" stroke-width="1.5"/>
+  <polygon points="360,190 580,118 580,190" fill="#E3DCCD" stroke="#1A1917" stroke-width="1.5"/>
+  <polygon points="580,190 800,118 800,190" fill="#E3DCCD" stroke="#1A1917" stroke-width="1.5"/>
+  <!-- Daylight accent vectors -->
+  <g stroke="#8C3F2B" stroke-width="1.2" stroke-dasharray="5 4">
+    <line x1="360" y1="130" x2="260" y2="320"/>
+    <line x1="580" y1="130" x2="480" y2="320"/>
+    <line x1="800" y1="130" x2="700" y2="320"/>
+  </g>
+  <!-- Reading bay frame -->
+  <rect x="140" y="190" width="660" height="150" fill="none" stroke="#1A1917" stroke-width="1.5"/>
+  <line x1="360" y1="190" x2="360" y2="340" stroke="#5C574F" stroke-width="1"/>
+  <line x1="580" y1="190" x2="580" y2="340" stroke="#5C574F" stroke-width="1"/>
+  <!-- Reading desks -->
+  <g fill="#1A1917">
+    <rect x="200" y="302" width="108" height="8"/>
+    <rect x="420" y="302" width="108" height="8"/>
+    <rect x="640" y="302" width="108" height="8"/>
+  </g>
+  <text x="76" y="76" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#5C574F" letter-spacing="1.8">SECTION A-A  /  SETO TIMBER READING HALL  /  NORTH LIGHT WELLS</text>
+  <text x="76" y="404" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#5C574F" letter-spacing="1.4">MODULE 3.20 M   CLEAR SPAN 18.40 M   RT60 0.61 S</text>
+</svg>

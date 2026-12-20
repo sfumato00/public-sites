@@ -1,0 +1,21 @@
+public-sites
+Copyright 2026 Sieve Technology (https://sieve-tech.com)
+
+This product includes software developed by Sieve Technology
+(https://sieve-tech.com).
+
+Trademark & Brand Assets Reservation
+------------------------------------
+Pursuant to Section 6 of the Apache License, Version 2.0, the Apache-2.0
+license granted in LICENSE applies strictly to the software source code,
+schemas, and build/verification tooling in this repository.
+
+It does NOT grant any trademark, service mark, trade name, or brand license
+to "Sieve Technology", the Sieve wordmark or lockup files
+(`sieve-lockup-color.svg`, `sieve-lockup-reverse.svg`), Open Graph and social
+icon assets (`og.png`, `favicon.ico`, `apple-touch-icon-180.png`), or
+Sieve Technology corporate and institutional copy.
+
+Forks and derivative deployments MUST replace all Sieve Technology brand
+marks, social/icon assets, domains, and corporate identity copy with their
+own before publishing or deploying.

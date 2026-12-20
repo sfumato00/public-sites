@@ -1,0 +1,11 @@
+{
+  "name": "@public-sites/ui",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    "./base-a11y.css": "./base-a11y.css",
+    "./print.css": "./print.css"
+  }
+}

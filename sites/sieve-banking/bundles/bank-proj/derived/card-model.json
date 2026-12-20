@@ -1,0 +1,1749 @@
+{
+  "tier_policy": {
+    "high_min": 90,
+    "review_below": 70
+  },
+  "og_lines": [
+    "Hong Kong bank statements to JSON and Excel,",
+    "every value scored and explained"
+  ],
+  "samples": {
+    "harbourline-demo-2026-04": {
+      "stem": "harbourline-demo-2026-04",
+      "page": 1,
+      "page_count": 2,
+      "img_width": 1200,
+      "img_height": 1698,
+      "title": "Clean statement",
+      "look_for": "The account reconciles and no value falls into the low tier.",
+      "caption": "Page 1 of 2 of the synthetic Harbourline Demo Bank statement.",
+      "image_file": "img/harbourline-demo-2026-04-p1.webp",
+      "bank": {
+        "value_ptr": "/bank/value",
+        "confidence_ptr": "/bank/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "route_ptr": "/pages/0/route",
+      "holder_names": [
+        {
+          "value_ptr": "/holder_names/0/value",
+          "confidence_ptr": "/holder_names/0/confidence",
+          "reason_ptrs": [
+            "/holder_names/0/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "address": [
+        {
+          "value_ptr": "/address/0/value",
+          "confidence_ptr": "/address/0/confidence",
+          "reason_ptrs": [
+            "/address/0/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/1/value",
+          "confidence_ptr": "/address/1/confidence",
+          "reason_ptrs": [
+            "/address/1/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/2/value",
+          "confidence_ptr": "/address/2/confidence",
+          "reason_ptrs": [
+            "/address/2/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "statement_date": {
+        "value_ptr": "/statement_date/value",
+        "confidence_ptr": "/statement_date/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "confidence_ptr": "/confidence",
+      "reason_ptrs": [
+        "/reasons/0",
+        "/reasons/1"
+      ],
+      "accounts": [
+        {
+          "index": 0,
+          "currency_ptr": "/accounts/0/currency/value",
+          "account_type_ptr": "/accounts/0/account_type/value",
+          "flag_ptrs": [],
+          "opening": {
+            "value_ptr": "/accounts/0/opening_balance/value",
+            "confidence_ptr": "/accounts/0/opening_balance/confidence",
+            "reason_ptrs": [],
+            "is_none": false
+          },
+          "closing": {
+            "value_ptr": "/accounts/0/closing_balance/value",
+            "confidence_ptr": "/accounts/0/closing_balance/confidence",
+            "reason_ptrs": [],
+            "is_none": false
+          },
+          "recon_status": "reconciled",
+          "recon_ptr": "/accounts/0/calcs/recon_status",
+          "diff_ptr": null,
+          "confidence_ptr": "/accounts/0/confidence",
+          "reason_ptrs": [
+            "/accounts/0/reasons/0",
+            "/accounts/0/reasons/1"
+          ],
+          "n_tx": 34,
+          "n_low": 0,
+          "forced": false,
+          "shown_rows": []
+        }
+      ],
+      "values": {
+        "/bank/value": {
+          "raw": "Harbourline Demo Bank",
+          "text": "Harbourline Demo Bank",
+          "fmt": "text"
+        },
+        "/bank/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/pages/0/route": {
+          "raw": "text",
+          "text": "Text layer",
+          "fmt": "route"
+        },
+        "/holder_names/0/value": {
+          "raw": "MS WINNIE DEMO-LAU",
+          "text": "MS WINNIE DEMO-LAU",
+          "fmt": "text"
+        },
+        "/holder_names/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/holder_names/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/0/value": {
+          "raw": "FLAT 12A, 8/F, EXAMPLE COURT",
+          "text": "FLAT 12A, 8/F, EXAMPLE COURT",
+          "fmt": "text"
+        },
+        "/address/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/1/value": {
+          "raw": "88 FICTION ROAD",
+          "text": "88 FICTION ROAD",
+          "fmt": "text"
+        },
+        "/address/1/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/1/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/2/value": {
+          "raw": "MONG KOK, KOWLOON",
+          "text": "MONG KOK, KOWLOON",
+          "fmt": "text"
+        },
+        "/address/2/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/2/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/statement_date/value": {
+          "raw": "2026-04-30",
+          "text": "30 Apr 2026",
+          "fmt": "date"
+        },
+        "/statement_date/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/confidence": {
+          "raw": "95",
+          "text": "95 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/reasons/0": {
+          "raw": "表头均分 95.0（n=8）",
+          "text": "Header fields: mean score 95.0 (n=8)",
+          "fmt": "reason"
+        },
+        "/reasons/1": {
+          "raw": "最低账户分 100（账户[0]）",
+          "text": "Lowest account score: 100 (accounts[0])",
+          "fmt": "reason"
+        },
+        "/accounts/0/currency/value": {
+          "raw": "HKD",
+          "text": "HKD",
+          "fmt": "text"
+        },
+        "/accounts/0/account_type/value": {
+          "raw": "savings",
+          "text": "savings",
+          "fmt": "text"
+        },
+        "/accounts/0/opening_balance/value": {
+          "raw": "18250.40",
+          "text": "18,250.40",
+          "fmt": "money"
+        },
+        "/accounts/0/opening_balance/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/closing_balance/value": {
+          "raw": "9864.97",
+          "text": "9,864.97",
+          "fmt": "money"
+        },
+        "/accounts/0/closing_balance/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/calcs/recon_status": {
+          "raw": "reconciled",
+          "text": "Reconciles",
+          "fmt": "recon"
+        },
+        "/accounts/0/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/reasons/0": {
+          "raw": "字段均分 100.0（n=129）",
+          "text": "Account fields: mean score 100.0 (n=129)",
+          "fmt": "reason"
+        },
+        "/accounts/0/reasons/1": {
+          "raw": "对账平衡 ×1.0",
+          "text": "Reconciles ×1.0",
+          "fmt": "reason"
+        }
+      },
+      "required_pointers": []
+    },
+    "kowloon-sample-2026-04": {
+      "stem": "kowloon-sample-2026-04",
+      "page": 3,
+      "page_count": 3,
+      "img_width": 1200,
+      "img_height": 1698,
+      "title": "Two printed errors in the USD account",
+      "look_for": "The printed closing balance of accounts[1] does not match its transactions, so the account fails reconciliation. One row prints a wrong balance; that row and the next one no longer follow from the balance before them, so both are marked low.",
+      "caption": "Page 3 of 3 of the synthetic Kowloon Sample Bank statement, with the misprinted balance.",
+      "image_file": "img/kowloon-sample-2026-04-p3.webp",
+      "bank": {
+        "value_ptr": "/bank/value",
+        "confidence_ptr": "/bank/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "route_ptr": "/pages/2/route",
+      "holder_names": [
+        {
+          "value_ptr": "/holder_names/0/value",
+          "confidence_ptr": "/holder_names/0/confidence",
+          "reason_ptrs": [
+            "/holder_names/0/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "address": [
+        {
+          "value_ptr": "/address/0/value",
+          "confidence_ptr": "/address/0/confidence",
+          "reason_ptrs": [
+            "/address/0/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/1/value",
+          "confidence_ptr": "/address/1/confidence",
+          "reason_ptrs": [
+            "/address/1/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/2/value",
+          "confidence_ptr": "/address/2/confidence",
+          "reason_ptrs": [
+            "/address/2/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "statement_date": {
+        "value_ptr": "/statement_date/value",
+        "confidence_ptr": "/statement_date/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "confidence_ptr": "/confidence",
+      "reason_ptrs": [
+        "/reasons/0",
+        "/reasons/1"
+      ],
+      "accounts": [
+        {
+          "index": 0,
+          "currency_ptr": "/accounts/0/currency/value",
+          "account_type_ptr": "/accounts/0/account_type/value",
+          "flag_ptrs": [],
+          "opening": {
+            "value_ptr": "/accounts/0/opening_balance/value",
+            "confidence_ptr": "/accounts/0/opening_balance/confidence",
+            "reason_ptrs": [],
+            "is_none": false
+          },
+          "closing": {
+            "value_ptr": "/accounts/0/closing_balance/value",
+            "confidence_ptr": "/accounts/0/closing_balance/confidence",
+            "reason_ptrs": [],
+            "is_none": false
+          },
+          "recon_status": "reconciled",
+          "recon_ptr": "/accounts/0/calcs/recon_status",
+          "diff_ptr": null,
+          "confidence_ptr": "/accounts/0/confidence",
+          "reason_ptrs": [
+            "/accounts/0/reasons/0",
+            "/accounts/0/reasons/1"
+          ],
+          "n_tx": 30,
+          "n_low": 0,
+          "forced": false,
+          "shown_rows": []
+        },
+        {
+          "index": 1,
+          "currency_ptr": "/accounts/1/currency/value",
+          "account_type_ptr": "/accounts/1/account_type/value",
+          "flag_ptrs": [],
+          "opening": {
+            "value_ptr": "/accounts/1/opening_balance/value",
+            "confidence_ptr": "/accounts/1/opening_balance/confidence",
+            "reason_ptrs": [
+              "/accounts/1/opening_balance/reasons/0"
+            ],
+            "is_none": false
+          },
+          "closing": {
+            "value_ptr": "/accounts/1/closing_balance/value",
+            "confidence_ptr": "/accounts/1/closing_balance/confidence",
+            "reason_ptrs": [
+              "/accounts/1/closing_balance/reasons/0"
+            ],
+            "is_none": false
+          },
+          "recon_status": "failed",
+          "recon_ptr": "/accounts/1/calcs/recon_status",
+          "diff_ptr": "/accounts/1/calcs/diff",
+          "confidence_ptr": "/accounts/1/confidence",
+          "reason_ptrs": [
+            "/accounts/1/reasons/0",
+            "/accounts/1/reasons/1",
+            "/accounts/1/reasons/2"
+          ],
+          "n_tx": 12,
+          "n_low": 2,
+          "forced": false,
+          "shown_rows": [
+            {
+              "row_index": 8,
+              "row_index_ptr": "/accounts/1/transactions/8/row_index",
+              "date_ptr": "/accounts/1/transactions/8/date/value",
+              "description_ptr": "/accounts/1/transactions/8/description/value",
+              "amounts": [
+                {
+                  "label": "Withdrawal",
+                  "ptr": "/accounts/1/transactions/8/withdrawal/value"
+                }
+              ],
+              "balance_ptr": "/accounts/1/transactions/8/balance/value",
+              "score_ptr": "/accounts/1/transactions/8/withdrawal/confidence",
+              "reason_ptrs": [
+                "/accounts/1/transactions/8/withdrawal/reasons/0",
+                "/accounts/1/transactions/8/withdrawal/reasons/1"
+              ]
+            },
+            {
+              "row_index": 9,
+              "row_index_ptr": "/accounts/1/transactions/9/row_index",
+              "date_ptr": "/accounts/1/transactions/9/date/value",
+              "description_ptr": "/accounts/1/transactions/9/description/value",
+              "amounts": [
+                {
+                  "label": "Deposit",
+                  "ptr": "/accounts/1/transactions/9/deposit/value"
+                }
+              ],
+              "balance_ptr": "/accounts/1/transactions/9/balance/value",
+              "score_ptr": "/accounts/1/transactions/9/deposit/confidence",
+              "reason_ptrs": [
+                "/accounts/1/transactions/9/deposit/reasons/0",
+                "/accounts/1/transactions/9/deposit/reasons/1"
+              ]
+            }
+          ]
+        }
+      ],
+      "values": {
+        "/bank/value": {
+          "raw": "Kowloon Sample Bank",
+          "text": "Kowloon Sample Bank",
+          "fmt": "text"
+        },
+        "/bank/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/pages/2/route": {
+          "raw": "text",
+          "text": "Text layer",
+          "fmt": "route"
+        },
+        "/holder_names/0/value": {
+          "raw": "SAMPLE TRADING COMPANY LIMITED",
+          "text": "SAMPLE TRADING COMPANY LIMITED",
+          "fmt": "text"
+        },
+        "/holder_names/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/holder_names/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/0/value": {
+          "raw": "UNIT 3, 15/F, DEMO INDUSTRIAL BUILDING",
+          "text": "UNIT 3, 15/F, DEMO INDUSTRIAL BUILDING",
+          "fmt": "text"
+        },
+        "/address/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/1/value": {
+          "raw": "21 EXAMPLE STREET",
+          "text": "21 EXAMPLE STREET",
+          "fmt": "text"
+        },
+        "/address/1/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/1/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/2/value": {
+          "raw": "KWUN TONG, KOWLOON",
+          "text": "KWUN TONG, KOWLOON",
+          "fmt": "text"
+        },
+        "/address/2/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/2/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/statement_date/value": {
+          "raw": "2026-04-30",
+          "text": "30 Apr 2026",
+          "fmt": "date"
+        },
+        "/statement_date/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/confidence": {
+          "raw": "49",
+          "text": "49 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/reasons/0": {
+          "raw": "表头均分 95.0（n=8）",
+          "text": "Header fields: mean score 95.0 (n=8)",
+          "fmt": "reason"
+        },
+        "/reasons/1": {
+          "raw": "最低账户分 49（账户[1]）",
+          "text": "Lowest account score: 49 (accounts[1])",
+          "fmt": "reason"
+        },
+        "/accounts/0/currency/value": {
+          "raw": "HKD",
+          "text": "HKD",
+          "fmt": "text"
+        },
+        "/accounts/0/account_type/value": {
+          "raw": "current",
+          "text": "current",
+          "fmt": "text"
+        },
+        "/accounts/0/opening_balance/value": {
+          "raw": "152300.00",
+          "text": "152,300.00",
+          "fmt": "money"
+        },
+        "/accounts/0/opening_balance/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/closing_balance/value": {
+          "raw": "157325.78",
+          "text": "157,325.78",
+          "fmt": "money"
+        },
+        "/accounts/0/closing_balance/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/calcs/recon_status": {
+          "raw": "reconciled",
+          "text": "Reconciles",
+          "fmt": "recon"
+        },
+        "/accounts/0/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/reasons/0": {
+          "raw": "字段均分 100.0（n=125）",
+          "text": "Account fields: mean score 100.0 (n=125)",
+          "fmt": "reason"
+        },
+        "/accounts/0/reasons/1": {
+          "raw": "对账平衡 ×1.0",
+          "text": "Reconciles ×1.0",
+          "fmt": "reason"
+        },
+        "/accounts/1/currency/value": {
+          "raw": "USD",
+          "text": "USD",
+          "fmt": "text"
+        },
+        "/accounts/1/account_type/value": {
+          "raw": "savings",
+          "text": "savings",
+          "fmt": "text"
+        },
+        "/accounts/1/opening_balance/value": {
+          "raw": "8420.75",
+          "text": "8,420.75",
+          "fmt": "money"
+        },
+        "/accounts/1/opening_balance/confidence": {
+          "raw": "70",
+          "text": "70 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/accounts/1/opening_balance/reasons/0": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/closing_balance/value": {
+          "raw": "14838.80",
+          "text": "14,838.80",
+          "fmt": "money"
+        },
+        "/accounts/1/closing_balance/confidence": {
+          "raw": "70",
+          "text": "70 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/accounts/1/closing_balance/reasons/0": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/calcs/recon_status": {
+          "raw": "failed",
+          "text": "Does not reconcile",
+          "fmt": "recon"
+        },
+        "/accounts/1/calcs/diff": {
+          "raw": "-1250.00",
+          "text": "-1,250.00",
+          "fmt": "money"
+        },
+        "/accounts/1/confidence": {
+          "raw": "49",
+          "text": "49 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/reasons/0": {
+          "raw": "字段均分 82.3（n=53）",
+          "text": "Account fields: mean score 82.3 (n=53)",
+          "fmt": "reason"
+        },
+        "/accounts/1/reasons/1": {
+          "raw": "对账不平（预期期末 13588.80，实际期末 14838.80，差额 -1250.00） ×0.6",
+          "text": "Does not reconcile (expected closing 13588.80, printed closing 14838.80, difference -1250.00) ×0.6",
+          "fmt": "reason"
+        },
+        "/accounts/1/reasons/2": {
+          "raw": "余额不连续 2 行",
+          "text": "Balance breaks: 2 rows",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/8/date/value": {
+          "raw": "2026-04-27",
+          "text": "27 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/1/transactions/8/description/value": {
+          "raw": "MOBILE PHONE BILL",
+          "text": "MOBILE PHONE BILL",
+          "fmt": "text"
+        },
+        "/accounts/1/transactions/8/withdrawal/value": {
+          "raw": "645.43",
+          "text": "645.43",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/8/balance/value": {
+          "raw": "11091.19",
+          "text": "11,091.19",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/8/withdrawal/confidence": {
+          "raw": "30",
+          "text": "30 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/transactions/8/withdrawal/reasons/0": {
+          "raw": "余额不连续（预期 10991.19，实际 11091.19） −40",
+          "text": "Balance does not follow from the previous row (expected 10991.19, printed 11091.19) −40",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/8/withdrawal/reasons/1": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/9/date/value": {
+          "raw": "2026-04-28",
+          "text": "28 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/1/transactions/9/description/value": {
+          "raw": "SALARY EXAMPLE LOGISTICS LTD",
+          "text": "SALARY EXAMPLE LOGISTICS LTD",
+          "fmt": "text"
+        },
+        "/accounts/1/transactions/9/deposit/value": {
+          "raw": "1314.34",
+          "text": "1,314.34",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/9/balance/value": {
+          "raw": "12305.53",
+          "text": "12,305.53",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/9/deposit/confidence": {
+          "raw": "30",
+          "text": "30 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/transactions/9/deposit/reasons/0": {
+          "raw": "余额不连续（预期 12405.53，实际 12305.53） −40",
+          "text": "Balance does not follow from the previous row (expected 12405.53, printed 12305.53) −40",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/9/deposit/reasons/1": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        }
+      },
+      "required_pointers": [
+        "/accounts/1/calcs/recon_status",
+        "/accounts/1/transactions/8/row_index",
+        "/accounts/1/transactions/9/row_index"
+      ]
+    },
+    "harbourline-unseen-layout-2026-04": {
+      "stem": "harbourline-unseen-layout-2026-04",
+      "page": 1,
+      "page_count": 2,
+      "img_width": 1200,
+      "img_height": 1698,
+      "title": "Unrecognised layout",
+      "look_for": "The withdrawal column has a header Sieve does not recognise. Its amounts are not read, the account fails reconciliation, and the layout flag sends the whole account to review.",
+      "caption": "Page 1 of 2 of the same synthetic statement with an unfamiliar withdrawal header.",
+      "image_file": "img/harbourline-unseen-layout-2026-04-p1.webp",
+      "bank": {
+        "value_ptr": "/bank/value",
+        "confidence_ptr": "/bank/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "route_ptr": "/pages/0/route",
+      "holder_names": [
+        {
+          "value_ptr": "/holder_names/0/value",
+          "confidence_ptr": "/holder_names/0/confidence",
+          "reason_ptrs": [
+            "/holder_names/0/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "address": [
+        {
+          "value_ptr": "/address/0/value",
+          "confidence_ptr": "/address/0/confidence",
+          "reason_ptrs": [
+            "/address/0/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/1/value",
+          "confidence_ptr": "/address/1/confidence",
+          "reason_ptrs": [
+            "/address/1/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/2/value",
+          "confidence_ptr": "/address/2/confidence",
+          "reason_ptrs": [
+            "/address/2/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "statement_date": {
+        "value_ptr": "/statement_date/value",
+        "confidence_ptr": "/statement_date/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "confidence_ptr": "/confidence",
+      "reason_ptrs": [
+        "/reasons/0",
+        "/reasons/1"
+      ],
+      "accounts": [
+        {
+          "index": 0,
+          "currency_ptr": "/accounts/0/currency/value",
+          "account_type_ptr": "/accounts/0/account_type/value",
+          "flag_ptrs": [
+            "/accounts/0/reasons/3"
+          ],
+          "opening": {
+            "value_ptr": "/accounts/0/opening_balance/value",
+            "confidence_ptr": "/accounts/0/opening_balance/confidence",
+            "reason_ptrs": [
+              "/accounts/0/opening_balance/reasons/0"
+            ],
+            "is_none": false
+          },
+          "closing": {
+            "value_ptr": "/accounts/0/closing_balance/value",
+            "confidence_ptr": "/accounts/0/closing_balance/confidence",
+            "reason_ptrs": [
+              "/accounts/0/closing_balance/reasons/0"
+            ],
+            "is_none": false
+          },
+          "recon_status": "failed",
+          "recon_ptr": "/accounts/0/calcs/recon_status",
+          "diff_ptr": "/accounts/0/calcs/diff",
+          "confidence_ptr": "/accounts/0/confidence",
+          "reason_ptrs": [
+            "/accounts/0/reasons/0",
+            "/accounts/0/reasons/1",
+            "/accounts/0/reasons/2"
+          ],
+          "n_tx": 29,
+          "n_low": 17,
+          "forced": true,
+          "shown_rows": [
+            {
+              "row_index": 0,
+              "row_index_ptr": "/accounts/0/transactions/0/row_index",
+              "date_ptr": "/accounts/0/transactions/0/date/value",
+              "description_ptr": "/accounts/0/transactions/0/description/value",
+              "amounts": [],
+              "balance_ptr": "/accounts/0/transactions/0/balance/value",
+              "score_ptr": "/accounts/0/transactions/0/deposit/confidence",
+              "reason_ptrs": [
+                "/accounts/0/transactions/0/deposit/reasons/0",
+                "/accounts/0/transactions/0/deposit/reasons/1",
+                "/accounts/0/transactions/0/deposit/reasons/2"
+              ]
+            },
+            {
+              "row_index": 2,
+              "row_index_ptr": "/accounts/0/transactions/2/row_index",
+              "date_ptr": "/accounts/0/transactions/2/date/value",
+              "description_ptr": "/accounts/0/transactions/2/description/value",
+              "amounts": [],
+              "balance_ptr": "/accounts/0/transactions/2/balance/value",
+              "score_ptr": "/accounts/0/transactions/2/deposit/confidence",
+              "reason_ptrs": [
+                "/accounts/0/transactions/2/deposit/reasons/0",
+                "/accounts/0/transactions/2/deposit/reasons/1",
+                "/accounts/0/transactions/2/deposit/reasons/2"
+              ]
+            },
+            {
+              "row_index": 3,
+              "row_index_ptr": "/accounts/0/transactions/3/row_index",
+              "date_ptr": "/accounts/0/transactions/3/date/value",
+              "description_ptr": "/accounts/0/transactions/3/description/value",
+              "amounts": [],
+              "balance_ptr": "/accounts/0/transactions/3/balance/value",
+              "score_ptr": "/accounts/0/transactions/3/deposit/confidence",
+              "reason_ptrs": [
+                "/accounts/0/transactions/3/deposit/reasons/0",
+                "/accounts/0/transactions/3/deposit/reasons/1",
+                "/accounts/0/transactions/3/deposit/reasons/2"
+              ]
+            }
+          ]
+        }
+      ],
+      "values": {
+        "/bank/value": {
+          "raw": "Harbourline Demo Bank",
+          "text": "Harbourline Demo Bank",
+          "fmt": "text"
+        },
+        "/bank/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/pages/0/route": {
+          "raw": "text",
+          "text": "Text layer",
+          "fmt": "route"
+        },
+        "/holder_names/0/value": {
+          "raw": "MS WINNIE DEMO-LAU",
+          "text": "MS WINNIE DEMO-LAU",
+          "fmt": "text"
+        },
+        "/holder_names/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/holder_names/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/0/value": {
+          "raw": "FLAT 12A, 8/F, EXAMPLE COURT",
+          "text": "FLAT 12A, 8/F, EXAMPLE COURT",
+          "fmt": "text"
+        },
+        "/address/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/1/value": {
+          "raw": "88 FICTION ROAD",
+          "text": "88 FICTION ROAD",
+          "fmt": "text"
+        },
+        "/address/1/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/1/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/2/value": {
+          "raw": "MONG KOK, KOWLOON",
+          "text": "MONG KOK, KOWLOON",
+          "fmt": "text"
+        },
+        "/address/2/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/2/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/statement_date/value": {
+          "raw": "2026-04-30",
+          "text": "30 Apr 2026",
+          "fmt": "date"
+        },
+        "/statement_date/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/confidence": {
+          "raw": "37",
+          "text": "37 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/reasons/0": {
+          "raw": "表头均分 95.0（n=8）",
+          "text": "Header fields: mean score 95.0 (n=8)",
+          "fmt": "reason"
+        },
+        "/reasons/1": {
+          "raw": "最低账户分 37（账户[0]）",
+          "text": "Lowest account score: 37 (accounts[0])",
+          "fmt": "reason"
+        },
+        "/accounts/0/currency/value": {
+          "raw": "HKD",
+          "text": "HKD",
+          "fmt": "text"
+        },
+        "/accounts/0/account_type/value": {
+          "raw": "savings",
+          "text": "savings",
+          "fmt": "text"
+        },
+        "/accounts/0/reasons/3": {
+          "raw": "版式不匹配·强制复核：金额落在未识别的列（20 个金额）；一侧合计为 0 且余额变动无法解释（14 处变动）；余额变动无法由金额解释（14/22 处变动）；交易无存取金额（15/29 笔交易）",
+          "text": "Layout mismatch, forced review: amounts in an unrecognised column (20 amounts); one side totals 0 and balance moves are unexplained (14 moves); balance moves the amounts do not explain (14/22 moves); transactions without an amount (15/29 transactions)",
+          "fmt": "reason"
+        },
+        "/accounts/0/opening_balance/value": {
+          "raw": "18250.40",
+          "text": "18,250.40",
+          "fmt": "money"
+        },
+        "/accounts/0/opening_balance/confidence": {
+          "raw": "70",
+          "text": "70 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/0/opening_balance/reasons/0": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/0/closing_balance/value": {
+          "raw": "9864.97",
+          "text": "9,864.97",
+          "fmt": "money"
+        },
+        "/accounts/0/closing_balance/confidence": {
+          "raw": "70",
+          "text": "70 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/0/closing_balance/reasons/0": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/0/calcs/recon_status": {
+          "raw": "failed",
+          "text": "Does not reconcile",
+          "fmt": "recon"
+        },
+        "/accounts/0/calcs/diff": {
+          "raw": "75708.21",
+          "text": "75,708.21",
+          "fmt": "money"
+        },
+        "/accounts/0/confidence": {
+          "raw": "37",
+          "text": "37 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/0/reasons/0": {
+          "raw": "字段均分 62.0（n=129）",
+          "text": "Account fields: mean score 62.0 (n=129)",
+          "fmt": "reason"
+        },
+        "/accounts/0/reasons/1": {
+          "raw": "对账不平（预期期末 85573.18，实际期末 9864.97，差额 75708.21） ×0.6",
+          "text": "Does not reconcile (expected closing 85573.18, printed closing 9864.97, difference 75708.21) ×0.6",
+          "fmt": "reason"
+        },
+        "/accounts/0/reasons/2": {
+          "raw": "余额不连续 17 行",
+          "text": "Balance breaks: 17 rows",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/0/date/value": {
+          "raw": "2026-04-01",
+          "text": "1 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/0/transactions/0/description/value": {
+          "raw": "STORED VALUE CARD TOP-UP",
+          "text": "STORED VALUE CARD TOP-UP",
+          "fmt": "text"
+        },
+        "/accounts/0/transactions/0/balance/value": {
+          "raw": "15995.32",
+          "text": "15,995.32",
+          "fmt": "money"
+        },
+        "/accounts/0/transactions/0/deposit/confidence": {
+          "raw": "0",
+          "text": "0 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/0/transactions/0/deposit/reasons/0": {
+          "raw": "缺少金额（存入、支出均无）→ 0",
+          "text": "No amount read (neither deposit nor withdrawal) → 0",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/0/deposit/reasons/1": {
+          "raw": "余额不连续（预期 18250.40，实际 15995.32） −40",
+          "text": "Balance does not follow from the previous row (expected 18250.40, printed 15995.32) −40",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/0/deposit/reasons/2": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/2/date/value": {
+          "raw": "2026-04-02",
+          "text": "2 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/0/transactions/2/description/value": {
+          "raw": "POS PURCHASE SUPERMARKET",
+          "text": "POS PURCHASE SUPERMARKET",
+          "fmt": "text"
+        },
+        "/accounts/0/transactions/2/balance/value": {
+          "raw": "10597.81",
+          "text": "10,597.81",
+          "fmt": "money"
+        },
+        "/accounts/0/transactions/2/deposit/confidence": {
+          "raw": "0",
+          "text": "0 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/0/transactions/2/deposit/reasons/0": {
+          "raw": "缺少金额（存入、支出均无）→ 0",
+          "text": "No amount read (neither deposit nor withdrawal) → 0",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/2/deposit/reasons/1": {
+          "raw": "余额不连续（预期 17645.44，实际 10597.81） −40",
+          "text": "Balance does not follow from the previous row (expected 17645.44, printed 10597.81) −40",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/2/deposit/reasons/2": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/3/date/value": {
+          "raw": "2026-04-05",
+          "text": "5 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/0/transactions/3/description/value": {
+          "raw": "FPS TO DEMO PAYEE",
+          "text": "FPS TO DEMO PAYEE",
+          "fmt": "text"
+        },
+        "/accounts/0/transactions/3/balance/value": {
+          "raw": "8464.51",
+          "text": "8,464.51",
+          "fmt": "money"
+        },
+        "/accounts/0/transactions/3/deposit/confidence": {
+          "raw": "0",
+          "text": "0 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/0/transactions/3/deposit/reasons/0": {
+          "raw": "缺少金额（存入、支出均无）→ 0",
+          "text": "No amount read (neither deposit nor withdrawal) → 0",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/3/deposit/reasons/1": {
+          "raw": "余额不连续（预期 10597.81，实际 8464.51） −40",
+          "text": "Balance does not follow from the previous row (expected 10597.81, printed 8464.51) −40",
+          "fmt": "reason"
+        },
+        "/accounts/0/transactions/3/deposit/reasons/2": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        }
+      },
+      "required_pointers": [
+        "/accounts/0/reasons/3"
+      ]
+    },
+    "kowloon-scan-2026-04": {
+      "stem": "kowloon-scan-2026-04",
+      "page": 3,
+      "page_count": 3,
+      "img_width": 1200,
+      "img_height": 1697,
+      "title": "Degraded scanned PDF (OCR)",
+      "look_for": "A synthetic scanned copy of the Kowloon Sample Bank statement with skew, blur, speckles, JPEG artefacts and vertical table rules. Every page routes through OCR: accounts[0] still reconciles cleanly, while accounts[1] surfaces low OCR confidence flags and a cell digit re-read signal alongside the balance breaks.",
+      "caption": "Page 3 of 3 of the degraded scanned synthetic Kowloon Sample Bank statement.",
+      "image_file": "img/kowloon-scan-2026-04-p3.webp",
+      "bank": {
+        "value_ptr": "/bank/value",
+        "confidence_ptr": "/bank/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "route_ptr": "/pages/2/route",
+      "holder_names": [
+        {
+          "value_ptr": "/holder_names/0/value",
+          "confidence_ptr": "/holder_names/0/confidence",
+          "reason_ptrs": [
+            "/holder_names/0/reasons/0",
+            "/holder_names/0/reasons/1"
+          ],
+          "is_none": false
+        }
+      ],
+      "address": [
+        {
+          "value_ptr": "/address/0/value",
+          "confidence_ptr": "/address/0/confidence",
+          "reason_ptrs": [
+            "/address/0/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/1/value",
+          "confidence_ptr": "/address/1/confidence",
+          "reason_ptrs": [
+            "/address/1/reasons/0"
+          ],
+          "is_none": false
+        },
+        {
+          "value_ptr": "/address/2/value",
+          "confidence_ptr": "/address/2/confidence",
+          "reason_ptrs": [
+            "/address/2/reasons/0"
+          ],
+          "is_none": false
+        }
+      ],
+      "statement_date": {
+        "value_ptr": "/statement_date/value",
+        "confidence_ptr": "/statement_date/confidence",
+        "reason_ptrs": [],
+        "is_none": false
+      },
+      "confidence_ptr": "/confidence",
+      "reason_ptrs": [
+        "/reasons/0",
+        "/reasons/1"
+      ],
+      "accounts": [
+        {
+          "index": 0,
+          "currency_ptr": "/accounts/0/currency/value",
+          "account_type_ptr": "/accounts/0/account_type/value",
+          "flag_ptrs": [],
+          "opening": {
+            "value_ptr": "/accounts/0/opening_balance/value",
+            "confidence_ptr": "/accounts/0/opening_balance/confidence",
+            "reason_ptrs": [],
+            "is_none": false
+          },
+          "closing": {
+            "value_ptr": "/accounts/0/closing_balance/value",
+            "confidence_ptr": "/accounts/0/closing_balance/confidence",
+            "reason_ptrs": [],
+            "is_none": false
+          },
+          "recon_status": "reconciled",
+          "recon_ptr": "/accounts/0/calcs/recon_status",
+          "diff_ptr": null,
+          "confidence_ptr": "/accounts/0/confidence",
+          "reason_ptrs": [
+            "/accounts/0/reasons/0",
+            "/accounts/0/reasons/1"
+          ],
+          "n_tx": 30,
+          "n_low": 0,
+          "forced": false,
+          "shown_rows": []
+        },
+        {
+          "index": 1,
+          "currency_ptr": "/accounts/1/currency/value",
+          "account_type_ptr": "/accounts/1/account_type/value",
+          "flag_ptrs": [],
+          "opening": {
+            "value_ptr": "/accounts/1/opening_balance/value",
+            "confidence_ptr": "/accounts/1/opening_balance/confidence",
+            "reason_ptrs": [
+              "/accounts/1/opening_balance/reasons/0"
+            ],
+            "is_none": false
+          },
+          "closing": {
+            "value_ptr": "/accounts/1/closing_balance/value",
+            "confidence_ptr": "/accounts/1/closing_balance/confidence",
+            "reason_ptrs": [
+              "/accounts/1/closing_balance/reasons/0",
+              "/accounts/1/closing_balance/reasons/1"
+            ],
+            "is_none": false
+          },
+          "recon_status": "failed",
+          "recon_ptr": "/accounts/1/calcs/recon_status",
+          "diff_ptr": "/accounts/1/calcs/diff",
+          "confidence_ptr": "/accounts/1/confidence",
+          "reason_ptrs": [
+            "/accounts/1/reasons/0",
+            "/accounts/1/reasons/1",
+            "/accounts/1/reasons/2"
+          ],
+          "n_tx": 12,
+          "n_low": 3,
+          "forced": false,
+          "shown_rows": [
+            {
+              "row_index": 8,
+              "row_index_ptr": "/accounts/1/transactions/8/row_index",
+              "date_ptr": "/accounts/1/transactions/8/date/value",
+              "description_ptr": "/accounts/1/transactions/8/description/value",
+              "amounts": [
+                {
+                  "label": "Withdrawal",
+                  "ptr": "/accounts/1/transactions/8/withdrawal/value"
+                }
+              ],
+              "balance_ptr": "/accounts/1/transactions/8/balance/value",
+              "score_ptr": "/accounts/1/transactions/8/withdrawal/confidence",
+              "reason_ptrs": [
+                "/accounts/1/transactions/8/withdrawal/reasons/0",
+                "/accounts/1/transactions/8/withdrawal/reasons/1"
+              ]
+            },
+            {
+              "row_index": 9,
+              "row_index_ptr": "/accounts/1/transactions/9/row_index",
+              "date_ptr": "/accounts/1/transactions/9/date/value",
+              "description_ptr": "/accounts/1/transactions/9/description/value",
+              "amounts": [
+                {
+                  "label": "Deposit",
+                  "ptr": "/accounts/1/transactions/9/deposit/value"
+                }
+              ],
+              "balance_ptr": "/accounts/1/transactions/9/balance/value",
+              "score_ptr": "/accounts/1/transactions/9/deposit/confidence",
+              "reason_ptrs": [
+                "/accounts/1/transactions/9/deposit/reasons/0",
+                "/accounts/1/transactions/9/deposit/reasons/1"
+              ]
+            },
+            {
+              "row_index": 11,
+              "row_index_ptr": "/accounts/1/transactions/11/row_index",
+              "date_ptr": "/accounts/1/transactions/11/date/value",
+              "description_ptr": "/accounts/1/transactions/11/description/value",
+              "amounts": [
+                {
+                  "label": "Deposit",
+                  "ptr": "/accounts/1/transactions/11/deposit/value"
+                }
+              ],
+              "balance_ptr": "/accounts/1/transactions/11/balance/value",
+              "score_ptr": "/accounts/1/transactions/11/deposit/confidence",
+              "reason_ptrs": [
+                "/accounts/1/transactions/11/deposit/reasons/0",
+                "/accounts/1/transactions/11/deposit/reasons/1",
+                "/accounts/1/transactions/11/deposit/reasons/2"
+              ]
+            }
+          ]
+        }
+      ],
+      "values": {
+        "/bank/value": {
+          "raw": "Kowloon Sample Bank",
+          "text": "Kowloon Sample Bank",
+          "fmt": "text"
+        },
+        "/bank/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/pages/2/route": {
+          "raw": "ocr",
+          "text": "Scanned PDF (OCR)",
+          "fmt": "route"
+        },
+        "/holder_names/0/value": {
+          "raw": "SAMPLE TRADING COMPANY LIMITED",
+          "text": "SAMPLE TRADING COMPANY LIMITED",
+          "fmt": "text"
+        },
+        "/holder_names/0/confidence": {
+          "raw": "79",
+          "text": "79 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/holder_names/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/holder_names/0/reasons/1": {
+          "raw": "OCR置信度低（最低 89） −1",
+          "text": "Low OCR confidence (min 89) −1",
+          "fmt": "reason"
+        },
+        "/address/0/value": {
+          "raw": "UNIT 3, 15/F, DEMO INDUSTRIAL BUILDING",
+          "text": "UNIT 3, 15/F, DEMO INDUSTRIAL BUILDING",
+          "fmt": "text"
+        },
+        "/address/0/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/0/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/1/value": {
+          "raw": "21 EXAMPLE STREET",
+          "text": "21 EXAMPLE STREET",
+          "fmt": "text"
+        },
+        "/address/1/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/1/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/address/2/value": {
+          "raw": "KWUN TONG, KOWLOON",
+          "text": "KWUN TONG, KOWLOON",
+          "fmt": "text"
+        },
+        "/address/2/confidence": {
+          "raw": "80",
+          "text": "80 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/address/2/reasons/0": {
+          "raw": "按位置推定（未找到标签） −20",
+          "text": "Read by position (no label found) −20",
+          "fmt": "reason"
+        },
+        "/statement_date/value": {
+          "raw": "2026-04-30",
+          "text": "30 Apr 2026",
+          "fmt": "date"
+        },
+        "/statement_date/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/confidence": {
+          "raw": "49",
+          "text": "49 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/reasons/0": {
+          "raw": "表头均分 94.6（n=8）",
+          "text": "Header fields: mean score 94.6 (n=8)",
+          "fmt": "reason"
+        },
+        "/reasons/1": {
+          "raw": "最低账户分 49（账户[1]）",
+          "text": "Lowest account score: 49 (accounts[1])",
+          "fmt": "reason"
+        },
+        "/accounts/0/currency/value": {
+          "raw": "HKD",
+          "text": "HKD",
+          "fmt": "text"
+        },
+        "/accounts/0/account_type/value": {
+          "raw": "current",
+          "text": "current",
+          "fmt": "text"
+        },
+        "/accounts/0/opening_balance/value": {
+          "raw": "152300.00",
+          "text": "152,300.00",
+          "fmt": "money"
+        },
+        "/accounts/0/opening_balance/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/closing_balance/value": {
+          "raw": "157325.78",
+          "text": "157,325.78",
+          "fmt": "money"
+        },
+        "/accounts/0/closing_balance/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/calcs/recon_status": {
+          "raw": "reconciled",
+          "text": "Reconciles",
+          "fmt": "recon"
+        },
+        "/accounts/0/confidence": {
+          "raw": "100",
+          "text": "100 · high",
+          "fmt": "tier",
+          "tier": "high"
+        },
+        "/accounts/0/reasons/0": {
+          "raw": "字段均分 100.0（n=125）",
+          "text": "Account fields: mean score 100.0 (n=125)",
+          "fmt": "reason"
+        },
+        "/accounts/0/reasons/1": {
+          "raw": "对账平衡 ×1.0",
+          "text": "Reconciles ×1.0",
+          "fmt": "reason"
+        },
+        "/accounts/1/currency/value": {
+          "raw": "USD",
+          "text": "USD",
+          "fmt": "text"
+        },
+        "/accounts/1/account_type/value": {
+          "raw": "savings",
+          "text": "savings",
+          "fmt": "text"
+        },
+        "/accounts/1/opening_balance/value": {
+          "raw": "8420.75",
+          "text": "8,420.75",
+          "fmt": "money"
+        },
+        "/accounts/1/opening_balance/confidence": {
+          "raw": "70",
+          "text": "70 · medium",
+          "fmt": "tier",
+          "tier": "medium"
+        },
+        "/accounts/1/opening_balance/reasons/0": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/closing_balance/value": {
+          "raw": "14838.80",
+          "text": "14,838.80",
+          "fmt": "money"
+        },
+        "/accounts/1/closing_balance/confidence": {
+          "raw": "67",
+          "text": "67 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/closing_balance/reasons/0": {
+          "raw": "OCR置信度低（最低 87） −3",
+          "text": "Low OCR confidence (min 87) −3",
+          "fmt": "reason"
+        },
+        "/accounts/1/closing_balance/reasons/1": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/calcs/recon_status": {
+          "raw": "failed",
+          "text": "Does not reconcile",
+          "fmt": "recon"
+        },
+        "/accounts/1/calcs/diff": {
+          "raw": "-1143.96",
+          "text": "-1,143.96",
+          "fmt": "money"
+        },
+        "/accounts/1/confidence": {
+          "raw": "49",
+          "text": "49 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/reasons/0": {
+          "raw": "字段均分 81.2（n=53）",
+          "text": "Account fields: mean score 81.2 (n=53)",
+          "fmt": "reason"
+        },
+        "/accounts/1/reasons/1": {
+          "raw": "对账不平（预期期末 13694.84，实际期末 14838.80，差额 -1143.96） ×0.6",
+          "text": "Does not reconcile (expected closing 13694.84, printed closing 14838.80, difference -1143.96) ×0.6",
+          "fmt": "reason"
+        },
+        "/accounts/1/reasons/2": {
+          "raw": "余额不连续 2 行",
+          "text": "Balance breaks: 2 rows",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/8/date/value": {
+          "raw": "2026-04-27",
+          "text": "27 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/1/transactions/8/description/value": {
+          "raw": "MOBILE PHONE BILL",
+          "text": "MOBILE PHONE BILL",
+          "fmt": "text"
+        },
+        "/accounts/1/transactions/8/withdrawal/value": {
+          "raw": "545.43",
+          "text": "545.43",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/8/balance/value": {
+          "raw": "11091.19",
+          "text": "11,091.19",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/8/withdrawal/confidence": {
+          "raw": "55",
+          "text": "55 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/transactions/8/withdrawal/reasons/0": {
+          "raw": "数字重读：原读「645.43」，候选 20 个，按余额衔接选用（重读一致 0/5）（未经重读确认） −15",
+          "text": "Cell digit re-read: OCR read \"645.43\", 20 candidates, chosen by running balance (re-read agreement 0/5) (unconfirmed) −15",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/8/withdrawal/reasons/1": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/9/date/value": {
+          "raw": "2026-04-28",
+          "text": "28 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/1/transactions/9/description/value": {
+          "raw": "SALARY EXAMPLE LOGISTICS LTD",
+          "text": "SALARY EXAMPLE LOGISTICS LTD",
+          "fmt": "text"
+        },
+        "/accounts/1/transactions/9/deposit/value": {
+          "raw": "1314.34",
+          "text": "1,314.34",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/9/balance/value": {
+          "raw": "12305.53",
+          "text": "12,305.53",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/9/deposit/confidence": {
+          "raw": "30",
+          "text": "30 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/transactions/9/deposit/reasons/0": {
+          "raw": "余额不连续（预期 12405.53，实际 12305.53） −40",
+          "text": "Balance does not follow from the previous row (expected 12405.53, printed 12305.53) −40",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/9/deposit/reasons/1": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/11/date/value": {
+          "raw": "2026-04-29",
+          "text": "29 Apr 2026",
+          "fmt": "date"
+        },
+        "/accounts/1/transactions/11/description/value": {
+          "raw": "HEQUE DEPOSIT 000123",
+          "text": "HEQUE DEPOSIT 000123",
+          "fmt": "text"
+        },
+        "/accounts/1/transactions/11/deposit/value": {
+          "raw": "1199.19",
+          "text": "1,199.19",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/11/balance/value": {
+          "raw": "13588.80",
+          "text": "13,588.80",
+          "fmt": "money"
+        },
+        "/accounts/1/transactions/11/deposit/confidence": {
+          "raw": "0",
+          "text": "0 · low, to review",
+          "fmt": "tier",
+          "tier": "low"
+        },
+        "/accounts/1/transactions/11/deposit/reasons/0": {
+          "raw": "OCR置信度低（最低 47） −40",
+          "text": "Low OCR confidence (min 47) −40",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/11/deposit/reasons/1": {
+          "raw": "余额不连续（预期 13594.84，实际 13588.80） −40",
+          "text": "Balance does not follow from the previous row (expected 13594.84, printed 13588.80) −40",
+          "fmt": "reason"
+        },
+        "/accounts/1/transactions/11/deposit/reasons/2": {
+          "raw": "对账不平 −30",
+          "text": "Account does not reconcile −30",
+          "fmt": "reason"
+        }
+      },
+      "required_pointers": [
+        "/pages/2/route"
+      ]
+    }
+  }
+}

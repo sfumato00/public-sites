@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Architectural elevation drawing of the Kamakura Timber Pavilion">
+  <rect width="960" height="640" fill="#E6DFD1"/>
+  <rect x="48" y="48" width="864" height="544" fill="#EFEAE0" stroke="#C7BFAF" stroke-width="1"/>
+  <!-- Horizon & plinth -->
+  <line x1="88" y1="472" x2="872" y2="472" stroke="#1A1917" stroke-width="2"/>
+  <rect x="132" y="446" width="696" height="26" fill="#D5CFC2" stroke="#1A1917" stroke-width="1.2"/>
+  <!-- Cantilevered timber roof -->
+  <rect x="108" y="196" width="744" height="24" fill="#1A1917"/>
+  <rect x="148" y="220" width="664" height="10" fill="#8C3F2B"/>
+  <!-- Structural columns -->
+  <g stroke="#1A1917" stroke-width="1.5" fill="#F4F1EA">
+    <rect x="176" y="230" width="16" height="216"/>
+    <rect x="336" y="230" width="16" height="216"/>
+    <rect x="496" y="230" width="16" height="216"/>
+    <rect x="656" y="230" width="16" height="216"/>
+    <rect x="768" y="230" width="16" height="216"/>
+  </g>
+  <!-- Interior shoji & timber bays -->
+  <rect x="192" y="256" width="144" height="190" fill="#DDD6C7" stroke="#5C574F" stroke-width="1"/>
+  <rect x="352" y="256" width="144" height="190" fill="#F4F1EA" stroke="#5C574F" stroke-width="1"/>
+  <rect x="512" y="256" width="144" height="190" fill="#DDD6C7" stroke="#5C574F" stroke-width="1"/>
+  <rect x="672" y="256" width="96" height="190" fill="#E9E3D6" stroke="#5C574F" stroke-width="1"/>
+  <!-- Fine mullion grid -->
+  <g stroke="#B8B0A0" stroke-width="1">
+    <line x1="240" y1="256" x2="240" y2="446"/>
+    <line x1="288" y1="256" x2="288" y2="446"/>
+    <line x1="400" y1="256" x2="400" y2="446"/>
+    <line x1="448" y1="256" x2="448" y2="446"/>
+    <line x1="560" y1="256" x2="560" y2="446"/>
+    <line x1="608" y1="256" x2="608" y2="446"/>
+    <line x1="192" y1="320" x2="768" y2="320"/>
+    <line x1="192" y1="384" x2="768" y2="384"/>
+  </g>
+  <!-- Dimension ticks -->
+  <g stroke="#8C3F2B" stroke-width="1">
+    <line x1="108" y1="156" x2="852" y2="156"/>
+    <line x1="108" y1="148" x2="108" y2="164"/>
+    <line x1="852" y1="148" x2="852" y2="164"/>
+  </g>
+  <text x="480" y="144" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#5C574F" letter-spacing="2">SPAN 24.80 M  /  SOUTH ELEVATION  /  SCALE 1:100</text>
+  <text x="88" y="544" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#5C574F" letter-spacing="1.5">FIG. 01 — KAMAKURA TIMBER PAVILION, KANAGAWA (2025)</text>
+</svg>

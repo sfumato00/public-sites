@@ -1,0 +1,41 @@
+# Stage 4 — Content-Role Mapping & Real-Copy Stress Analysis
+
+## 1. Role-Based Mapping (`Reference -> Helios Telemetry`)
+
+Elements are mapped strictly by **reader job**, never by literal architectural domain cloning. All Helios Telemetry brand strings, technical copy, links, and interactive controls are preserved verbatim.
+
+| Reference Element (`Kuroda & Lind`) | Visual / Reader Role | Helios Telemetry Equivalent | Action | Rationale |
+|---|---|---|---|---|
+| Sticky top bar (`brand-mark` + 3 mono nav links + `1px` bottom rule) | Persistent orientation without visual weight | Sticky `#top` header (`Helios Telemetry` brand mark + 4 nav links: `Edge Pipeline`, `Benchmarks`, `Deployment Tiers`, `Operations`) | `Adapt` | Inherit sticky `#F4F1EA` surface, `12px` tracked uppercase mono nav, and terracotta hover underline; adapt horizontal wrap spacing and mobile container padding (`18px`/`16px`) to accommodate 4 longer technical labels cleanly without the reference's `x: 0` mobile nav quirk. |
+| Accent numbered eyebrow (`01 / Kyoto & Copenhagen`) | Anchors section index & technical scope without pill chrome | `OTLP v1.3 / Multi-Region Edge Collectors` (replacing blue rounded `.badge` pill) | `Inherit` | Eliminates generic SaaS blue pill badge while preserving exact specification text as an unboxed `12px` uppercase mono terracotta eyebrow. |
+| Hero display `H1` (`Iowan Old Style`, `400`, `-0.02em`) | Immediate editorial authority | 112-character headline (`"Deterministic tail-based trace sampling across multi-region edge collectors without losing p99 latency outliers"`) | `Adapt` | Retain regular-weight serif authority; clamp scale to `clamp(2rem, 3.1vw, 3rem)` with `line-height: 1.12` and wider measure (`22–24ch`) so 112 chars wrap in 3–4 poised lines instead of 6–7 cramped lines. |
+| Hero lede + dual sharp rectangular mono CTAs (`#8C3F2B` primary + hairline secondary) | Concise mechanism summary + primary/secondary next actions | Hero paragraph + `Inspect Live Benchmarks` (`#benchmarks`) & `Compare Deployment Tiers` (`#tiers`) | `Inherit` | Replaces blue drop-shadowed pill buttons (`border-radius: 999px`) with sharp `0px` rectangular mono CTAs (`#8C3F2B` -> `#1A1917` hover; hairline -> `#EAE4D7` + `#1A1917` hover). |
+| Framed architectural elevation SVG (`figure.hero-figure` on `#EAE4D7` matte + `FIG. 01` mono caption) | Material credibility & visual proof of structure | Helios Telemetry's own `assets/pipeline-diagram.svg` + `Topology — Edge PoP collectors feeding trace-ID hash rings and dual downstream sinks` | `Adapt` | Restyle Helios Telemetry's existing SVG onto the warm limestone/linen/charcoal/terracotta palette (keeping all OTLP/gRPC PoPs, 30s hash ring, and ClickHouse/Object Archive sinks accurate). In `Adapted`, widen the plate so all 3 horizontal pipeline stages remain legible above the fold instead of shrinking to `458px`. |
+| Practice narrative + terracotta-ruled `blockquote` + hairline `disclosure-btn` (`#practice`) | Engineering philosophy, quotable thesis, and progressive technical depth | `#pipeline` (`Zero-drop tail retention...`, checkout-trace blockquote, `#ring-toggle` disclosure revealing `#ring-spec`) | `Inherit` | Exact role match: regular serif H2, readable `55ch` sans body, `2px solid #8C3F2B` left-ruled `22px` serif pull quote (replacing unstyled browser indent), and sharp hairline disclosure toggle replacing rounded light-blue button. |
+| Second architectural plan drawing (`figure.editorial-figure` in `#practice`) | Secondary visual illustration | *None (Helios Telemetry has one topology diagram, in Hero)* | `Drop` | Do not fabricate a second decorative diagram just to mirror reference section symmetry; balance `#pipeline` with a clean two-column prose + quote/spec split instead. |
+| Commission Ledger (`#works`: `1fr:2fr` header + sharp mono filter tabs + hairline table) | Interactive filtering & verifiable factual proof | `#benchmarks` (`Benchmarks` + `c7g.4xlarge` note + 4 workload filter tabs + 6-column benchmark table) | `Adapt` | Inherit `1px solid #1A1917` table-header rule, `11px` uppercase mono `th`, `#D5CFC2` row hairlines, mono `HT-01` codes, and right-aligned tabular numerals; adapt inactive filter tabs with subtle hairline borders (`#D5CFC2`) for clearer multi-filter affordance and preserve `.table-scroll` horizontal scrolling for narrow viewports. |
+| *No equivalent in reference* | Commercial packaging & capacity comparison | `#tiers` (`Deployment Tiers`: `Starter Collector`, `Dedicated Edge`, `Enterprise Sovereign`) | `Adapt` | Target-native section. Apply the reference's Law of Unboxed Continuity and Deliberate Omissions: replace 3 rounded shadowed `.tier-card` boxes with a hairline-ruled 3-column architectural specification matrix (`border-top: 1px solid #1A1917`, vertical column hairlines on desktop, stacked rules on mobile, tabular pricing). |
+| Minimal architectural footer (`#contact`: studio name/note + underlined mono links) | Quiet operational closure & contact destinations | `#contact` (`Helios Telemetry` + tagline + `ops@helios-telemetry.example`, `Protocol Spec`, `Back to Top`) | `Inherit` | Exact role match; preserves all 3 footer destinations (`mailto:`, external docs spec URL, `#top` anchor) with uppercase mono links and clean underlines. |
+
+---
+
+## 2. Real-Copy & Accessibility Stress Analysis
+
+Testing against Helios Telemetry's verbatim copy surfaces five real layout stress points that naive copying would break:
+
+1. **112-Character Hero Headline (`2.04x` reference length):**
+   - Reference `H1` is 55 chars (`67.68px`, 3 lines). Helios `H1` is 112 chars including hyphenated compounds (`tail-based`, `multi-region`) and technical tokens (`p99`).
+   - **Mitigation:** Fluid `clamp(1.875rem, 3.1vw, 3rem)` (`30px`–`48px`), `line-height: 1.12`, `text-wrap: balance`, `overflow-wrap: break-word` — yields 3–4 crisp lines at `1440px` and 5 clean lines at `320px` with zero clipping or overflow.
+2. **Wide `16:9` Three-Stage Pipeline SVG (`960x540`):**
+   - Unlike a centered architectural elevation, Helios's diagram packs three horizontal columns (`EDGE POP` -> `TRACE-ID HASH RING` -> `CLICKHOUSE SINK / OBJECT ARCHIVE`) with 12–13px SVG text.
+   - **Mitigation:** In `Faithful`, constraining it to `458px` compresses text by `>50%`; in `Adapted`, giving it a wider architectural plate (`100%` container width in a stacked hero plate) renders it at near-native clarity while keeping the hero headline, CTAs, and diagram visible above the `1440x900` fold.
+3. **Six-Column Benchmark Table at `375px` & `320px`:**
+   - Six columns (`Profile`, `Workload`, `Sustained Rate`, `Collector p99`, `RAM / 100k spans`, `Outlier Drop`) with values like `1,180,000 spans/s` and `gRPC Mesh (Burst 3x)` require ~`640px` minimum readable width.
+   - **Mitigation:** Retain `.table-scroll { overflow-x: auto; max-width: 100%; }` with `min-width: 640px` on `table`, `white-space: nowrap` on numeric/code cells, and `font-variant-numeric: tabular-nums`. Ensures `documentElement.scrollWidth <= clientWidth` at `375px` and `320px` while keeping every column readable instead of wrapping numbers mid-value.
+4. **Four Navigation Links + Long Email Address on `320px` Narrow Mobile:**
+   - Header has `Helios Telemetry` + 4 nav items (`Edge Pipeline`, `Benchmarks`, `Deployment Tiers`, `Operations`); footer has `ops@helios-telemetry.example` (28 chars, unbroken).
+   - **Mitigation:** Flex wrap with `min-width: 0` on all grid/flex children, `gap: 10px 18px` on mobile nav, and `overflow-wrap: anywhere` on footer email links so `320x568` never triggers horizontal scroll.
+5. **Interactive Affordance, Keyboard Operability & WCAG AA Contrast:**
+   - Preserve exact DOM IDs and attributes (`#main-content`, `#pipeline`, `#benchmarks`, `#tiers`, `#contact`, `#ring-toggle`, `#ring-spec`, `#benchmark-rows`, `role="tablist"`, `role="tab"`, `aria-selected`, `aria-expanded`, `aria-controls`).
+   - Add arrow-key navigation (`ArrowLeft`/`ArrowRight`/`Home`/`End`) on workload tabs alongside click handlers.
+   - Maintain `>= 5.6:1` text contrast on every text/canvas and text/surface pair, visible `2px solid` `:focus-visible` outlines (`outline-offset: 3px`), and accessible skip-link styling (`0px` sharp geometry matching transferred taste).

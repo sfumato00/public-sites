@@ -1,0 +1,125 @@
+zero_js: true
+allowed_external_href_prefixes:
+  - "mailto:"
+  - "https://banking.sieve-tech.com"
+  - "https://www.linkedin.com/"
+required_headers:
+  x_content_type_options: nosniff
+  referrer_policy: no-referrer
+  csp:
+    default-src: ["'self'"]
+    img-src: ["'self'", "data:"]
+    style-src: ["'self'"]
+    frame-ancestors: ["'none'"]
+og_lines:
+  - "Deterministic systems and bounded-autonomy engineering"
+  - "for institutional banking and direct-to-consumer commerce"
+showcase_bundle:
+  enabled: false
+forbidden:
+  # Public-safe generic anti-exaggeration, secret-pattern, AI-tool, and banking hygiene rules.
+  # Confidential brand anonymization (D-PORT-2), personal/workstation identifiers, and Cloudflare
+  # infrastructure IDs are enforced via salted one-way SHA-256 digests (`FORBIDDEN_TOKEN_HASHES`)
+  # in `src/telemetry/schema.ts` and `src/check-site.ts` (optionally augmented via
+  # `SIEVE_EXTRA_FORBIDDEN_WORDS`) so public source control never stores plaintext confidential strings.
+  dev_words:
+    # Exaggerated reliability / hype claims banned by technical review
+    - "P99.99999"
+    - "99.99999%"
+    - "1000%"
+    - "zero net loss"
+    - "seven nines"
+    - "ChatGPT"
+    - "Copilot"
+    - "Claude"
+  price_patterns:
+    - "\\$\\s*0\\s+net\\s+loss"
+    - "\\bsk_live_[A-Za-z0-9]+"
+    - "\\bwhsec_[A-Za-z0-9]+"
+  extra_bank_terms:
+    - "Hang Seng"
+    - "Dah Sing"
+    - "Nanyang Commercial"
+    - "Bank of China"
+    - "Bank of Communications"
+    - "Hongkong and Shanghai"
+    - "Hong Kong and Shanghai"
+    - "Standard Chartered"
+    - "StanChart"
+    - "Citibank"
+    - "Chong Hing"
+    - "Wing Lung"
+    - "Shanghai Commercial"
+    - "China Construction Bank"
+    - "Industrial and Commercial Bank"
+    - "China Merchants Bank"
+    - "Public Bank"
+    - "Airstar"
+    - "livi bank"
+    - "Mox Bank"
+    - "WeLab"
+    - "Fusion Bank"
+    - "Ant Bank"
+    - "Barclays"
+    - "JPMorgan"
+    - "Morgan Stanley"
+    - "Goldman Sachs"
+    - "Deutsche Bank"
+    - "BNP Paribas"
+    - "Credit Suisse"
+    - "滙豐"
+    - "匯豐"
+    - "汇丰"
+    - "恒生"
+    - "恆生"
+    - "中銀"
+    - "中银"
+    - "中國銀行"
+    - "中国银行"
+    - "東亞"
+    - "东亚银行"
+    - "交通銀行"
+    - "交通银行"
+    - "花旗"
+    - "大新銀行"
+    - "大新银行"
+    - "星展"
+    - "富邦"
+    - "南洋商業"
+    - "南洋商业"
+    - "渣打"
+    - "眾安"
+    - "众安"
+    - "創興"
+    - "创兴"
+    - "華僑"
+    - "华侨"
+    - "工銀"
+    - "工银"
+    - "建銀"
+    - "建银"
+    - "招商銀行"
+    - "招商银行"
+    - "永隆"
+    - "上海商業"
+    - "上海商业"
+    - "天星銀行"
+    - "天星银行"
+  bank_acronyms:
+    - "HSBC"
+    - "BOCHK"
+    - "BOCOM"
+    - "OCBC"
+    - "ICBC"
+    - "DBS"
+    - "BEA"
+    - "BOC"
+    - "SCB"
+    - "NCB"
+    - "CCB"
+    - "CMB"
+    - "PAO"
+    - "ZA"
+    - "UBS"
+  generic_bank_rules: true
+  synthetic_bank_names: []

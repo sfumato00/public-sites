@@ -1,0 +1,87 @@
+{
+  "schema_version": "showcase-bundle.v1",
+  "producer_repo": "bank-proj",
+  "producer_commit": "2accf2ef2f0a",
+  "tier_policy": {
+    "high_min": 90,
+    "review_below": 70
+  },
+  "samples": [
+    {
+      "stem": "harbourline-demo-2026-04",
+      "page": 1,
+      "page_count": 2,
+      "title": "Clean statement",
+      "look_for": "The account reconciles and no value falls into the low tier.",
+      "caption": "Page 1 of 2 of the synthetic Harbourline Demo Bank statement.",
+      "json_file": "samples/harbourline-demo-2026-04.json",
+      "image_file": "img/harbourline-demo-2026-04-p1.webp"
+    },
+    {
+      "stem": "kowloon-sample-2026-04",
+      "page": 3,
+      "page_count": 3,
+      "title": "Two printed errors in the USD account",
+      "look_for": "The printed closing balance of accounts[1] does not match its transactions, so the account fails reconciliation. One row prints a wrong balance; that row and the next one no longer follow from the balance before them, so both are marked low.",
+      "caption": "Page 3 of 3 of the synthetic Kowloon Sample Bank statement, with the misprinted balance.",
+      "json_file": "samples/kowloon-sample-2026-04.json",
+      "image_file": "img/kowloon-sample-2026-04-p3.webp"
+    },
+    {
+      "stem": "harbourline-unseen-layout-2026-04",
+      "page": 1,
+      "page_count": 2,
+      "title": "Unrecognised layout",
+      "look_for": "The withdrawal column has a header Sieve does not recognise. Its amounts are not read, the account fails reconciliation, and the layout flag sends the whole account to review.",
+      "caption": "Page 1 of 2 of the same synthetic statement with an unfamiliar withdrawal header.",
+      "json_file": "samples/harbourline-unseen-layout-2026-04.json",
+      "image_file": "img/harbourline-unseen-layout-2026-04-p1.webp"
+    },
+    {
+      "stem": "kowloon-scan-2026-04",
+      "page": 3,
+      "page_count": 3,
+      "title": "Degraded scanned PDF (OCR)",
+      "look_for": "A synthetic scanned copy of the Kowloon Sample Bank statement with skew, blur, speckles, JPEG artefacts and vertical table rules. Every page routes through OCR: accounts[0] still reconciles cleanly, while accounts[1] surfaces low OCR confidence flags and a cell digit re-read signal alongside the balance breaks.",
+      "caption": "Page 3 of 3 of the degraded scanned synthetic Kowloon Sample Bank statement.",
+      "json_file": "samples/kowloon-scan-2026-04.json",
+      "image_file": "img/kowloon-scan-2026-04-p3.webp"
+    }
+  ],
+  "required_evidences": {
+    "recon_failed_stems": [
+      "kowloon-sample-2026-04"
+    ],
+    "low_row_stems": [
+      "kowloon-sample-2026-04"
+    ],
+    "layout_flag_stems": [
+      "harbourline-unseen-layout-2026-04"
+    ],
+    "ocr_stems": [
+      "kowloon-scan-2026-04"
+    ]
+  },
+  "files": {
+    "brand/apple-touch-icon-180.png": "e8fe51e4580751562078625397be8480db6d3e44bac54d414b81711b777236d1",
+    "brand/favicon.ico": "c61c4194a639119b85fc0178717832514e16184e73653915b1027747b3af901f",
+    "brand/og.png": "67245c05dc93e95cefeb7e242355ef16234d0a9bdf2c7ae0531a9c7a46352781",
+    "brand/sieve-lockup-color.svg": "0a7f170ed856062295c8031964b8fb29022a52b2a99be2b5277ecae92518cf8d",
+    "brand/sieve-lockup-reverse.svg": "b15f0a364acd554023ca8eeb09c580c1b23a88f5b758888c7cbebcb46b42908b",
+    "brand/sieve.css": "3349cac74e42cac01241e899987707e4b22c72aef461797e765bbd3431a93a58",
+    "derived/card-model.json": "f7b7e7e3e0e70f9592ed5fd6594d26c933bfafe9cfd335816026e18499ca1929",
+    "img/harbourline-demo-2026-04-p1.webp": "c55650ee19099e0ee31a6495bbe3f78e8773916a5a8b4e74966b7f36cf77babe",
+    "img/harbourline-unseen-layout-2026-04-p1.webp": "02e22d7bce7fe6fb1859dcc9380189d5d8e3abaf9ce35b12ac30baf7744c8af2",
+    "img/kowloon-sample-2026-04-p3.webp": "8714de22e9bbc14cd18910c344fc73fb35ecee12417dfccbfa5a7efdbbf0e3d0",
+    "img/kowloon-scan-2026-04-p3.webp": "33398fe4ebd8d1b8ae45b967cb6e940dbdb65258f05575f418c2ae10b14d0654",
+    "samples/harbourline-demo-2026-04.json": "a8514c964eee6c9ec439b6f2ce4c20018a3f71636669c71eec4120363022bf60",
+    "samples/harbourline-unseen-layout-2026-04.json": "feee0f1c0adb26d1e9adafa0d4d9586ad89bb17cec82e2506ee259188fa867a0",
+    "samples/kowloon-sample-2026-04.json": "0bb5cf69c844c5a5ca3434bd963e4d9cbea47bd5c247959ab2428fc55439f629",
+    "samples/kowloon-scan-2026-04.json": "10be371d43422bc75ca7100261c7a1f8c5841d4957c0729ba0507bed762079de"
+  },
+  "compliance_attestation": {
+    "ac4_passed": true,
+    "ac5_passed": true,
+    "ac5_rules_count": 175
+  }
+}

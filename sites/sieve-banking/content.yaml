@@ -1,0 +1,40 @@
+# Sieve institutional banking public page (task 12-19-sieve-banking-site).
+# Any value starting with "TODO:" is rendered as a placeholder in preview builds;
+# release builds (--release) refuse to run (exit 2) while any TODO: remains.
+#
+# Copy rules (copy-must-have-purpose): every line must serve a reader action; no slogans;
+# never mention pricing, a real bank, development time, team size, or how the code was written.
+
+site_url: "https://banking.sieve-tech.com"
+
+# While stealth is true, release builds emit `noindex, nofollow` in both HTML and `_headers`
+# (`X-Robots-Tag`) and pair with Cloudflare Zero Trust Access for internal-only evaluation.
+# Set stealth: false when removing Cloudflare Access for public launch.
+stealth: true
+
+meta:
+  title: "Sieve Technology: Hong Kong bank statements to JSON and Excel"
+  description: >-
+    Sieve reads Hong Kong bank statements, text or scanned PDF, into JSON and Excel. Every
+    value carries a confidence score, its reasons and its source page; errors its checks
+    detect go to human review.
+
+contact:
+  email: "contact@sieve-tech.com"
+  linkedin: ""
+
+founders:
+  - name: "John L."
+    title: "Co-founder"
+    bio:
+      - "Focuses on self-hosted deployment boundaries, masked structure packages, and signed configuration updates."
+      - "Builds reproducible audit trails and rollback controls for institutional environments."
+    linkedin: ""
+    photo: ""
+  - name: "Stephanie L."
+    title: "Co-founder"
+    bio:
+      - "Focuses on deterministic extraction rules, reconciliation checks, and explainable confidence scoring for statement review."
+      - "Designs evaluation baselines so reviewers can trace every extracted value back to its source page."
+    linkedin: ""
+    photo: ""

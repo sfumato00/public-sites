@@ -1,0 +1,25 @@
+{
+  "name": "public-sites",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "scripts": {
+    "audit:oss": "node scripts/audit-oss.ts",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "build:all": "pnpm --filter './sites/*' --if-present build",
+    "check:all": "pnpm --filter './sites/*' --if-present check",
+    "screens:all": "pnpm --filter './sites/*' --if-present screens",
+    "verify:all": "pnpm typecheck && pnpm test && pnpm build:all && pnpm check:all && pnpm screens:all"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5",
+    "cf": "^1.2.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  }
+}

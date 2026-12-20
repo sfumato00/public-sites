@@ -1,0 +1,18 @@
+node_modules/
+dist/
+sites/*/dist/
+out/
+test-results/
+playwright-report/
+.cloudflare/
+.wrangler/
+.env
+.env.*
+.env.local
+.DS_Store
+*.log
+
+# Private local policy overrides & internal Trellis task/workspace logs (excluded from public OSS scope)
+sites/sieve-tech/policy.local.yaml
+.trellis/tasks/
+.trellis/workspace/

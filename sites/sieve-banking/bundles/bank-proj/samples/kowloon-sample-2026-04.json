@@ -1,0 +1,2375 @@
+{
+  "accounts": [
+    {
+      "account_no": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "902-778812-3"
+      },
+      "account_type": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "current"
+      },
+      "calcs": {
+        "continuity_breaks": [],
+        "diff": "0.00",
+        "expected_closing": "157325.78",
+        "recon_status": "reconciled",
+        "reconciled": true,
+        "sum_deposit": "356623.53",
+        "sum_withdrawal": "351597.75"
+      },
+      "closing_balance": {
+        "confidence": 100,
+        "page": 2,
+        "reasons": [],
+        "source": "text",
+        "value": "157325.78"
+      },
+      "confidence": 100,
+      "currency": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "HKD"
+      },
+      "opening_balance": {
+        "confidence": 100,
+        "page": 1,
+        "reasons": [],
+        "source": "text",
+        "value": "152300.00"
+      },
+      "reasons": [
+        "字段均分 100.0（n=125）",
+        "对账平衡 ×1.0"
+      ],
+      "transactions": [
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "180527.50"
+          },
+          "boxes": [
+            {
+              "bottom": 0.316,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3018
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-03"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "28227.50"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "SALARY EXAMPLE LOGISTICS LTD"
+          },
+          "page": 1,
+          "row_index": 0,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "156544.01"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3303,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.316
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-03"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "RENT FICTIONAL ESTATES LTD"
+          },
+          "page": 1,
+          "row_index": 1,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "23983.49"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "126293.10"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3445,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3303
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-05"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 1,
+          "row_index": 2,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "30250.91"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "119614.64"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3588,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3445
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-06"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "RENT FICTIONAL ESTATES LTD"
+          },
+          "page": 1,
+          "row_index": 3,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "6678.46"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "137470.47"
+          },
+          "boxes": [
+            {
+              "bottom": 0.373,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3588
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-08"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "17855.83"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS FROM SAMPLE CLIENT"
+          },
+          "page": 1,
+          "row_index": 4,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "109832.12"
+          },
+          "boxes": [
+            {
+              "bottom": 0.3873,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.373
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-09"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "ATM WITHDRAWAL MONG KOK ATM 0042"
+          },
+          "page": 1,
+          "row_index": 5,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "27638.35"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "141950.71"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4015,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.3873
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-13"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "32118.59"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CASH DEPOSIT"
+          },
+          "page": 1,
+          "row_index": 6,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "105346.47"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4158,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4015
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-13"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "ELECTRICITY BILL PAYMENT"
+          },
+          "page": 1,
+          "row_index": 7,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "36604.24"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "144469.74"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4301,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4158
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-13"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "39123.27"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS FROM SAMPLE CLIENT"
+          },
+          "page": 1,
+          "row_index": 8,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "179928.43"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4443,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4301
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-14"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "35458.69"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "SALARY EXAMPLE LOGISTICS LTD"
+          },
+          "page": 1,
+          "row_index": 9,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "204017.79"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4586,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4443
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-14"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "24089.36"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "SALARY EXAMPLE LOGISTICS LTD"
+          },
+          "page": 1,
+          "row_index": 10,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "227132.22"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4728,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4586
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-14"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "23114.43"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 1,
+          "row_index": 11,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "211090.42"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4871,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4728
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-15"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP"
+          },
+          "page": 1,
+          "row_index": 12,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "16041.80"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "215444.70"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5013,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.4871
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-15"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "4354.28"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CASH DEPOSIT"
+          },
+          "page": 1,
+          "row_index": 13,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "176330.23"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5156,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5013
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-15"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS TO DEMO PAYEE"
+          },
+          "page": 1,
+          "row_index": 14,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "39114.47"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "137066.20"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5298,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5156
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-16"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "MOBILE PHONE BILL"
+          },
+          "page": 1,
+          "row_index": 15,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "39264.03"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "169629.82"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5441,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5298
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-16"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "32563.62"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CASH DEPOSIT"
+          },
+          "page": 1,
+          "row_index": 16,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "160596.81"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5583,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5441
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-20"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 1,
+          "row_index": 17,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "9033.01"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "171462.39"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5726,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5583
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-21"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "10865.58"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "FPS FROM SAMPLE CLIENT"
+          },
+          "page": 1,
+          "row_index": 18,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "194934.40"
+          },
+          "boxes": [
+            {
+              "bottom": 0.5868,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5726
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-22"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "23472.01"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 1,
+          "row_index": 19,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "162581.58"
+          },
+          "boxes": [
+            {
+              "bottom": 0.6011,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.5868
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-23"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 1,
+          "row_index": 20,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "32352.82"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "178352.42"
+          },
+          "boxes": [
+            {
+              "bottom": 0.6106,
+              "left": 0.0672,
+              "page": 1,
+              "right": 0.9323,
+              "top": 0.6011
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-24"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "15770.84"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 1,
+            "reasons": [],
+            "source": "text",
+            "value": "TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 1,
+          "row_index": 21,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "146165.75"
+          },
+          "boxes": [
+            {
+              "bottom": 0.1854,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.1711
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-24"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 2,
+          "row_index": 22,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "32186.67"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "184580.16"
+          },
+          "boxes": [
+            {
+              "bottom": 0.1996,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.1854
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-25"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "38414.41"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 2,
+          "row_index": 23,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "185693.80"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2139,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.1996
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-25"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "1113.64"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 2,
+          "row_index": 24,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "195462.32"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2281,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2139
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-27"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "9768.52"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 2,
+          "row_index": 25,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "168749.57"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2424,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2281
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-28"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 2,
+          "row_index": 26,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "26712.75"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "162525.02"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2566,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2424
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-28"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "RENT FICTIONAL ESTATES LTD"
+          },
+          "page": 2,
+          "row_index": 27,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "6224.55"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "137012.82"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2709,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2566
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-28"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "RENT FICTIONAL ESTATES LTD"
+          },
+          "page": 2,
+          "row_index": 28,
+          "withdrawal": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "25512.20"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "157325.78"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2804,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.2709
+            }
+          ],
+          "currency": "HKD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-29"
+          },
+          "deposit": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "20312.96"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 2,
+          "row_index": 29,
+          "withdrawal": {
+            "confidence": 100,
+            "page": null,
+            "reasons": [],
+            "source": "text",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "account_no": {
+        "confidence": 100,
+        "page": 2,
+        "reasons": [],
+        "source": "text",
+        "value": "902-778812-5"
+      },
+      "account_type": {
+        "confidence": 100,
+        "page": 2,
+        "reasons": [],
+        "source": "text",
+        "value": "savings"
+      },
+      "calcs": {
+        "continuity_breaks": [
+          8,
+          9
+        ],
+        "diff": "-1250.00",
+        "expected_closing": "13588.80",
+        "recon_status": "failed",
+        "reconciled": false,
+        "sum_deposit": "7681.61",
+        "sum_withdrawal": "2513.56"
+      },
+      "closing_balance": {
+        "confidence": 70,
+        "page": 3,
+        "reasons": [
+          "对账不平 −30"
+        ],
+        "source": "text",
+        "value": "14838.80"
+      },
+      "confidence": 49,
+      "currency": {
+        "confidence": 100,
+        "page": 2,
+        "reasons": [],
+        "source": "text",
+        "value": "USD"
+      },
+      "opening_balance": {
+        "confidence": 70,
+        "page": 2,
+        "reasons": [
+          "对账不平 −30"
+        ],
+        "source": "text",
+        "value": "8420.75"
+      },
+      "reasons": [
+        "字段均分 82.3（n=53）",
+        "对账不平（预期期末 13588.80，实际期末 14838.80，差额 -1250.00） ×0.6",
+        "余额不连续 2 行"
+      ],
+      "transactions": [
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "8994.18"
+          },
+          "boxes": [
+            {
+              "bottom": 0.411,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.3968
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-02"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "573.43"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 2,
+          "row_index": 0,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "8139.93"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4253,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.411
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-07"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CREDIT CARD REPAYMENT"
+          },
+          "page": 2,
+          "row_index": 1,
+          "withdrawal": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "854.25"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "8869.05"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4396,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4253
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-07"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "729.12"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "REFUND FICTIONAL TRAVEL CO"
+          },
+          "page": 2,
+          "row_index": 2,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "10297.17"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4538,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4396
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-07"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "1428.12"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 2,
+          "row_index": 3,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "10790.24"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4681,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4538
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-11"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "493.07"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 2,
+          "row_index": 4,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "11740.28"
+          },
+          "boxes": [
+            {
+              "bottom": 0.4776,
+              "left": 0.0672,
+              "page": 2,
+              "right": 0.9323,
+              "top": 0.4681
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-18"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 2,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "950.04"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 2,
+            "reasons": [],
+            "source": "text",
+            "value": "TRANSFER FROM DEMO SAVINGS"
+          },
+          "page": 2,
+          "row_index": 5,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12650.50"
+          },
+          "boxes": [
+            {
+              "bottom": 0.1854,
+              "left": 0.0672,
+              "page": 3,
+              "right": 0.9323,
+              "top": 0.1711
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-21"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "910.22"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 3,
+          "row_index": 6,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "11636.62"
+          },
+          "boxes": [
+            {
+              "bottom": 0.1996,
+              "left": 0.0672,
+              "page": 3,
+              "right": 0.9323,
+              "top": 0.1854
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-21"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "STORED VALUE CARD TOP-UP"
+          },
+          "page": 3,
+          "row_index": 7,
+          "withdrawal": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "1013.88"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 3,
+            "reasons": [
+              "余额不连续（预期 10991.19，实际 11091.19） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "11091.19"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2139,
+              "left": 0.0672,
+              "page": 3,
+              "right": 0.9323,
+              "top": 0.1996
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-27"
+          },
+          "deposit": {
+            "confidence": 30,
+            "page": null,
+            "reasons": [
+              "余额不连续（预期 10991.19，实际 11091.19） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          },
+          "description": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "MOBILE PHONE BILL"
+          },
+          "page": 3,
+          "row_index": 8,
+          "withdrawal": {
+            "confidence": 30,
+            "page": 3,
+            "reasons": [
+              "余额不连续（预期 10991.19，实际 11091.19） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "645.43"
+          }
+        },
+        {
+          "balance": {
+            "confidence": 30,
+            "page": 3,
+            "reasons": [
+              "余额不连续（预期 12405.53，实际 12305.53） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12305.53"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2281,
+              "left": 0.0672,
+              "page": 3,
+              "right": 0.9323,
+              "top": 0.2139
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-28"
+          },
+          "deposit": {
+            "confidence": 30,
+            "page": 3,
+            "reasons": [
+              "余额不连续（预期 12405.53，实际 12305.53） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "1314.34"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "SALARY EXAMPLE LOGISTICS LTD"
+          },
+          "page": 3,
+          "row_index": 9,
+          "withdrawal": {
+            "confidence": 30,
+            "page": null,
+            "reasons": [
+              "余额不连续（预期 12405.53，实际 12305.53） −40",
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "12395.65"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2424,
+              "left": 0.0672,
+              "page": 3,
+              "right": 0.9323,
+              "top": 0.2281
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-28"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "90.12"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 3,
+          "row_index": 10,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        },
+        {
+          "balance": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "13588.80"
+          },
+          "boxes": [
+            {
+              "bottom": 0.2519,
+              "left": 0.0672,
+              "page": 3,
+              "right": 0.9323,
+              "top": 0.2424
+            }
+          ],
+          "currency": "USD",
+          "date": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "2026-04-29"
+          },
+          "deposit": {
+            "confidence": 70,
+            "page": 3,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": "1193.15"
+          },
+          "description": {
+            "confidence": 100,
+            "page": 3,
+            "reasons": [],
+            "source": "text",
+            "value": "CHEQUE DEPOSIT 000123"
+          },
+          "page": 3,
+          "row_index": 11,
+          "withdrawal": {
+            "confidence": 70,
+            "page": null,
+            "reasons": [
+              "对账不平 −30"
+            ],
+            "source": "text",
+            "value": null
+          }
+        }
+      ]
+    }
+  ],
+  "address": [
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "UNIT 3, 15/F, DEMO INDUSTRIAL BUILDING"
+    },
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "21 EXAMPLE STREET"
+    },
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "KWUN TONG, KOWLOON"
+    }
+  ],
+  "bank": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "Kowloon Sample Bank"
+  },
+  "bank_code": "synth_kowloon",
+  "branch": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "Sample Plaza Branch"
+  },
+  "confidence": 49,
+  "customer_no": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "7700123456"
+  },
+  "engine": {
+    "model": null,
+    "prompt_version": null,
+    "tessdata": null,
+    "tesseract": null,
+    "version": "0.1.0"
+  },
+  "file_sha256": "d13aaf72a42855039622e9263fcccf397cb9fd37f657f9c731ef4f0c16882697",
+  "holder_names": [
+    {
+      "confidence": 80,
+      "page": 1,
+      "reasons": [
+        "按位置推定（未找到标签） −20"
+      ],
+      "source": "text",
+      "value": "SAMPLE TRADING COMPANY LIMITED"
+    }
+  ],
+  "pages": [
+    {
+      "llm_fallback": false,
+      "ocr_mean_conf": null,
+      "page": 1,
+      "route": "text",
+      "route_reason": "text layer ok"
+    },
+    {
+      "llm_fallback": false,
+      "ocr_mean_conf": null,
+      "page": 2,
+      "route": "text",
+      "route_reason": "text layer ok"
+    },
+    {
+      "llm_fallback": false,
+      "ocr_mean_conf": null,
+      "page": 3,
+      "route": "text",
+      "route_reason": "text layer ok"
+    }
+  ],
+  "period_end": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "2026-04-30"
+  },
+  "period_start": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "2026-04-01"
+  },
+  "reasons": [
+    "表头均分 95.0（n=8）",
+    "最低账户分 49（账户[1]）"
+  ],
+  "schema_version": "1.4",
+  "source_file": "kowloon-sample-2026-04.pdf",
+  "statement_date": {
+    "confidence": 100,
+    "page": 1,
+    "reasons": [],
+    "source": "text",
+    "value": "2026-04-30"
+  }
+}
