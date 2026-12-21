@@ -4,6 +4,12 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import YAML from "yaml";
 import { verifyShowcaseBundle } from "@public-sites/check/bundle";
+import {
+  renderAirGapTopologySvg,
+  renderDeterministicCoreSvg,
+  renderDifferentiationMatrixSvg,
+  renderPositioningSpectrumSvg,
+} from "./svg/diagrams.ts";
 
 export class BuildError extends Error {}
 export class ContentError extends Error {}
@@ -122,6 +128,12 @@ const TODO = "TODO:";
 const LINKEDIN_RX = /^https:\/\/www\.linkedin\.com\/[^\s"'<>]*$/;
 const EMAIL_RX = /^[^@\s"'<>]+@[^@\s"'<>]+\.[^@\s"'<>]+$/;
 const PHOTO_SIZE = 384;
+const PLATE_WIDTH = 1600;
+const PLATE_HEIGHT = 900;
+const ARCHITECTURAL_PLATES: ReadonlyArray<{ src: string; dest: string }> = [
+  { src: "cover-cobalt-hk.png", dest: "img/cover-cobalt-hk.webp" },
+  { src: "vault-cobalt-seal.png", dest: "img/vault-cobalt-seal.webp" },
+];
 
 function esc(s: string): string {
   return s
@@ -353,13 +365,20 @@ function renderContactBlock(contact: ContentContact): string {
   const email = isTodo(contact.email)
     ? textOrTodo(contact.email)
     : `<a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>`;
-  const lines = [`      <li>Email: ${email}</li>`];
+  const lines = [
+    `      <li class="contact-item"><span class="contact-lbl">Direct inquiries</span><span class="contact-val">${email}</span></li>`,
+  ];
   if (contact.linkedin) {
     const linkedin = isTodo(contact.linkedin)
       ? textOrTodo(contact.linkedin)
       : `<a href="${esc(contact.linkedin)}">${esc(contact.linkedin)}</a>`;
-    lines.push(`      <li>LinkedIn: ${linkedin}</li>`);
+    lines.push(
+      `      <li class="contact-item"><span class="contact-lbl">LinkedIn</span><span class="contact-val">${linkedin}</span></li>`,
+    );
   }
+  lines.push(
+    '      <li class="contact-item"><span class="contact-lbl">Jurisdiction</span><span class="contact-val">Sieve Technology · Hong Kong</span></li>',
+  );
   return `    <ul class="contact-links">\n${lines.join("\n")}\n    </ul>`;
 }
 
@@ -371,6 +390,19 @@ async function renderFounderPhoto(srcPath: string, destPath: string): Promise<vo
     .resize(PHOTO_SIZE, PHOTO_SIZE, { fit: "cover", position: "centre", kernel: "lanczos3" })
     .webp({ quality: 90, effort: 6 })
     .toFile(destPath);
+}
+
+async function renderArchitecturalPlate(srcPath: string, destPath: string): Promise<void> {
+  await mkdir(path.dirname(destPath), { recursive: true });
+  // Re-encode strictly from decoded pixels with fixed sharp options so output is
+  // metadata-free (extractImageMetadata === []) and 2x byte-identical across runs.
+  const raw = await sharp(srcPath)
+    .rotate()
+    .flatten({ background: { r: 14, g: 23, b: 38 } })
+    .resize(PLATE_WIDTH, PLATE_HEIGHT, { fit: "cover", position: "centre", kernel: "lanczos3" })
+    .webp({ quality: 82, effort: 6 })
+    .toBuffer();
+  await writeFile(destPath, raw);
 }
 
 async function safeReset(outDir: string): Promise<void> {
@@ -420,6 +452,13 @@ export async function buildSite(opts: {
     );
   }
 
+  for (const plate of ARCHITECTURAL_PLATES) {
+    await renderArchitecturalPlate(
+      path.join(SITE_DIR, "assets", plate.src),
+      path.join(opts.outDir, plate.dest),
+    );
+  }
+
   const renderedFounders: Array<{ founder: ContentFounder; photoHref: string | null }> = [];
   for (let i = 0; i < content.founders.length; i += 1) {
     const f = content.founders[i]!;
@@ -453,6 +492,10 @@ export async function buildSite(opts: {
     demo_cards: demoCards.join("\n"),
     founder_block: renderFoundersBlock(renderedFounders),
     contact_block: renderContactBlock(content.contact),
+    svg_positioning_spectrum: renderPositioningSpectrumSvg(),
+    svg_deterministic_core: renderDeterministicCoreSvg(),
+    svg_airgap_topology: renderAirGapTopologySvg(),
+    svg_differentiation_matrix: renderDifferentiationMatrixSvg(),
   };
 
   const renderedHtml = template.replace(/\$\{([a-z_]+)\}/g, (m, k: string) =>
