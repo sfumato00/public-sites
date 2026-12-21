@@ -38,7 +38,7 @@ describe("@public-sites/sieve-banking", () => {
       bundleDir: BUNDLE_DIR,
       release: true,
     });
-    expect(built.files).toBe(13);
+    expect(built.files).toBe(15);
 
     const html = await readFile(path.join(outDir, "index.html"), "utf8");
     const headers = await readFile(path.join(outDir, "_headers"), "utf8");
@@ -48,6 +48,25 @@ describe("@public-sites/sieve-banking", () => {
     expect(html).toContain("mailto:contact@sieve-tech.com");
     expect(html).toContain('name="robots" content="noindex, nofollow"');
     expect(headers).toContain("X-Robots-Tag: noindex, nofollow");
+
+    // Design A (swiss-cobalt-ledger) diagrams, masked outbox, and OD-2 Option A invariants
+    expect(html).toContain("diagram-spectrum");
+    expect(html).toContain("diagram-orbital");
+    expect(html).toContain("diagram-topology");
+    expect(html).toContain("diagram-matrix");
+    expect(html).toContain("canary_leak_check: 0 hits");
+    expect(html).not.toContain("99.85%");
+    expect(html).not.toContain("96.42%");
+    expect(html).not.toContain("Docsintel");
+
+    // Architectural WebP plates exist, match 1600x900, and contain zero image metadata
+    for (const plate of ["cover-cobalt-hk.webp", "vault-cobalt-seal.webp"]) {
+      const platePath = path.join(outDir, "img", plate);
+      const plateMeta = await sharp(platePath).metadata();
+      expect(plateMeta.width).toBe(1600);
+      expect(plateMeta.height).toBe(900);
+      expect(await extractImageMetadata(platePath)).toEqual([]);
+    }
 
     const res = await runStaticCheck({
       distDir: outDir,
@@ -70,7 +89,7 @@ describe("@public-sites/sieve-banking", () => {
     await buildSite({ outDir: b, contentPath: CONTENT_PATH, bundleDir: BUNDLE_DIR, release: true });
     const det = await verifyDeterminism(a, b);
     expect(det.ok).toBe(true);
-    expect(det.files).toBe(13);
+    expect(det.files).toBe(15);
   });
 
   it("refuses --release when TODO: placeholders remain in content.yaml", async () => {

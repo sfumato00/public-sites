@@ -28,19 +28,18 @@
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to main content</a>
+
 <header class="site-header">
 ${preview_banner}
   <div class="wrap header-row">
     <a class="logo" href="#top">
-      <picture>
-        <source srcset="brand/sieve-lockup-reverse.svg" media="(prefers-color-scheme: dark)">
-        <img src="brand/sieve-lockup-color.svg" alt="Sieve Technology" width="190" height="32">
-      </picture>
+      <img class="logo-screen" src="brand/sieve-lockup-reverse.svg" alt="Sieve Technology" width="190" height="25">
+      <img class="logo-print" src="brand/sieve-lockup-color.svg" alt="" aria-hidden="true" width="190" height="25">
     </a>
-    <nav aria-label="Sections">
+    <nav class="site-nav" aria-label="Sections">
       <a href="#accuracy">Accuracy</a>
       <a href="#demo">Demo</a>
-      <a href="#security">Deployment</a>
+      <a href="#security">Security</a>
       <a href="#integration">Integration</a>
       <a href="#founder">Founders</a>
       <a href="#contact">Contact</a>
@@ -49,105 +48,643 @@ ${preview_banner}
 </header>
 
 <main id="main">
-<section class="hero" aria-labelledby="hero-title">
-  <div class="wrap">
-    <h1 id="hero-title">Sieve turns Hong Kong bank statements, text or scanned PDF, into JSON and Excel.</h1>
-    <p class="lead">Every extracted value carries a confidence score from 0 to 100, the reasons for that score and the page it was read from.</p>
-    <p>This page is for banks and licensed financial institutions assessing statement extraction for KYC proof-of-address and transaction review. It covers how errors are flagged, a demo on synthetic text and scanned statements, how Sieve is deployed, and how to reach the founders.</p>
-    <p class="actions">
-      <a class="button primary" href="#demo">See the demo</a>
-      <a class="button" href="#contact">Contact</a>
-    </p>
-  </div>
-</section>
 
-<section id="accuracy" aria-labelledby="accuracy-title">
-  <div class="wrap narrow">
-    <h2 id="accuracy-title">How accuracy is controlled</h2>
-    <p class="purpose">Use this section to judge which extracted values your team still needs to check.</p>
-    <p>Each value comes with three pieces of evidence:</p>
-    <ul>
-      <li>A confidence score from 0 to 100.</li>
-      <li>The reasons behind the score, with the points each deduction took off.</li>
-      <li>The page the value was read from.</li>
-    </ul>
-    <p>Scores fall into three tiers: ${high_min} and above is high, ${review_below} to ${medium_max} is medium, and below ${review_below} is low. Low values go to human review.</p>
-    <p>Statements are read by deterministic rules. With the rules alone, the same file, configuration and software version give the same output, byte for byte, so a result can be reproduced during an audit.</p>
-    <p>Three checks detect errors. When one fires, the account or row it concerns falls into the low tier and goes to human review, and its reasons name the check:</p>
-    <dl class="checks">
-      <dt>Reconciliation failure</dt>
-      <dd>The opening balance plus deposits minus withdrawals does not equal the printed closing balance. The account's amounts lose points and its score is cut.</dd>
-      <dt>Balance discontinuity</dt>
-      <dd>A printed balance does not follow from the previous balance and the row's amount. That row's amount and balance lose points.</dd>
-      <dt>Unrecognised layout</dt>
-      <dd>The statement table does not match the layout Sieve knows for that bank, for example an amount column with an unknown header. Scores are left unchanged, and the whole account goes to review whatever its score.</dd>
-    </dl>
-    <p>The demo below shows one case of each.</p>
-    <p>These checks do not catch every error. A misread value that keeps the arithmetic intact can still score high. Our own test runs still find such cases; we track them as a known limit.</p>
-  </div>
-</section>
-
-<section id="demo" aria-labelledby="demo-title">
-  <div class="wrap">
-    <h2 id="demo-title">Demo: four synthetic statements</h2>
-    <div class="narrow">
-      <p class="purpose">Use these four examples to see what a reviewer receives for a clean text statement, a text statement with printed errors, an unrecognised layout, and a degraded scanned PDF read by OCR — including extracted holder names, addresses and transaction scores.</p>
-      <ul>
-        <li>The statements are synthetic. Bank names, holders and account numbers are invented, and every page carries a synthetic-sample banner.</li>
-        <li>The values below are copied unchanged from Sieve's JSON output for each file, produced by rules only, with no language model.</li>
-        <li>Sieve writes its reasons in Chinese. They are shown here in English translation, and each original is kept next to it in the page source.</li>
-        <li>Accounts are numbered from 0, as in the JSON.</li>
-      </ul>
+<!-- 00 · OBSIDIAN VAULT HERO -->
+<section class="band band-obsidian hero" aria-labelledby="hero-title">
+  <img class="band-plate" src="img/cover-cobalt-hk.webp" width="1600" height="900" alt="" aria-hidden="true">
+  <div class="band-scrim band-scrim-hero" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-meta-row">
+      <span class="eyebrow eyebrow-dark">Hong Kong Institutional Statement Verification</span>
+      <span class="status-bracket status-bracket-dark"><span class="status-dot status-dot-cobalt" aria-hidden="true"></span>AIR-GAP READY · ZERO-JS</span>
     </div>
+    <h1 id="hero-title" class="hero-title">Hong Kong bank statement extraction <span class="hl-accent">built for audit</span>, not black-box guesses.</h1>
+    <p class="hero-lead">Sieve turns Hong Kong bank statements — text or scanned PDF — into verified Schema 1.4 JSON and audit-annotated Excel. Every extracted value carries a 0–100 confidence score, explicit deduction reasons, and the source PDF page.</p>
+    <p class="hero-scope">Structured for KYC operations, compliance and audit, IT security, and engineering teams assessing proof-of-address and transaction review.</p>
+    <div class="actions">
+      <a class="button primary" href="#demo">See the live proof</a>
+      <a class="button secondary-dark" href="#contact">Arrange a walkthrough</a>
+    </div>
+    <dl class="hero-ledger" aria-label="Core engineering guarantees">
+      <div class="hero-ledger-item">
+        <dt>Default egress</dt>
+        <dd>0 outbound calls</dd>
+      </div>
+      <div class="hero-ledger-item">
+        <dt>Arithmetic check</dt>
+        <dd>Exact Decimal math</dd>
+      </div>
+      <div class="hero-ledger-item">
+        <dt>Review routing</dt>
+        <dd>90 / 70 score tiers</dd>
+      </div>
+      <div class="hero-ledger-item">
+        <dt>Output contract</dt>
+        <dd>Schema 1.4 &amp; b-1.1</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- 00B · EXECUTIVE THESIS -->
+<section class="band band-tinted thesis-band" aria-labelledby="thesis-title">
+  <div class="wrap">
+    <p class="eyebrow">00 / Core Engineering Thesis</p>
+    <h2 id="thesis-title" class="manifesto-title">Probabilistic models guess figures smoothly. Banking compliance requires <span class="hl-accent">arithmetic proof</span> and byte-exact replay.</h2>
+    <div class="manifesto-rule" aria-hidden="true"></div>
+    <p class="manifesto-note">Sieve executes deterministic per-bank rules offline first — reserving optional vision or OCR models strictly as validated, intranet-hosted fallbacks on flagged pages.</p>
+  </div>
+</section>
+
+<!-- 01 · OPERATIONAL WEDGE & SPECTRUM -->
+<section id="wedge" class="band band-light" aria-labelledby="wedge-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">01 / Operational Wedge</p>
+      <h2 id="wedge-title">Manual keying drains analyst hours; opaque OCR hides silent misreads</h2>
+      <p class="purpose">Use this comparison to see how deterministic triage separates routine statement lines from arithmetic or layout exceptions.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-panel compare-before">
+        <span class="status-bracket"><span class="status-dot status-dot-muted" aria-hidden="true"></span>STATUS QUO</span>
+        <h3>Slow manual checks or un-auditable black boxes</h3>
+        <ul class="ledger-list">
+          <li>Manual proof-of-address and running-balance checking stalls KYC throughput under uneven reviewer rigor.</li>
+          <li>Hosted cloud OCR and generic language models invent plausible digits without enforcing balance reconciliation.</li>
+          <li>Probabilistic runs fail byte-exact replay when internal or regulatory auditors re-check historical files.</li>
+          <li>Silent statement layout shifts break brittle internal scripts without explicit forced-review stops.</li>
+        </ul>
+      </div>
+
+      <div class="compare-panel compare-after">
+        <span class="status-bracket status-bracket-dark"><span class="status-dot status-dot-cobalt" aria-hidden="true"></span>SIEVE · DETERMINISTIC TRIAGE</span>
+        <h3>Arithmetic verification routes only exceptions</h3>
+        <ul class="ledger-list ledger-list-dark">
+          <li>Per-bank YAML rules parse bilingual, multi-currency statements into byte-identical JSON and Excel.</li>
+          <li>Every extracted value carries a 0–100 score, point deductions, source pointer, and PDF page number.</li>
+          <li>Reconciliation, continuity, and layout-mismatch stops force risky accounts straight to human review.</li>
+          <li>Analysts inspect only amber or red items with direct page traceability instead of re-keying clean pages.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="verdict-rule">Automation earns institutional trust only when its stop rules are stricter than a human reviewer.</p>
+
+    <div class="subsection">
+      <p class="eyebrow">Category Positioning</p>
+      <h3 class="sub-title">The auditable middle ground between manual keying and probabilistic models</h3>
+      <div class="diagram-frame">
+        ${svg_positioning_spectrum}
+      </div>
+      <div class="spectrum-grid">
+        <div class="spectrum-col">
+          <p class="spectrum-tag">Manual Review</p>
+          <ul class="compact-list">
+            <li>Defensible human sign-off on high-risk KYC cases</li>
+            <li>Severe throughput bottleneck under multi-page PDFs</li>
+            <li>Inconsistent reviewer rigor during peak onboarding</li>
+          </ul>
+        </div>
+        <div class="spectrum-col spectrum-col-focus">
+          <p class="spectrum-tag spectrum-tag-accent">Deterministic Core + Bounded Intranet Fallback</p>
+          <p>Rules process clean multi-account statements offline with zero external data transfer; optional bank-hosted models re-read only flagged cells or pages and must still pass arithmetic and anchor verification.</p>
+        </div>
+        <div class="spectrum-col">
+          <p class="spectrum-tag">Unconstrained Vision LLMs</p>
+          <ul class="compact-list">
+            <li>Fast first-pass extraction on unfamiliar layouts</li>
+            <li>No exact Decimal reconciliation guarantee</li>
+            <li>Non-reproducible outputs and external egress risk</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · VERIFIABLE ACCURACY -->
+<section id="accuracy" class="band-group" aria-labelledby="accuracy-title">
+  <div class="band band-obsidian chapter-band">
+    <div class="wrap chapter-inner">
+      <p class="eyebrow eyebrow-dark">Part 01 · Verifiable Accuracy</p>
+      <div class="chapter-row">
+        <span class="chapter-num" aria-hidden="true">01</span>
+        <div>
+          <h2 id="accuracy-title" class="chapter-title">How accuracy is <span class="hl-accent">controlled and proven</span></h2>
+          <p class="chapter-lead">Use this section to judge which extracted values can flow straight through — and which still require your team's eyes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-light">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Per-Value Provenance</p>
+        <h3>Every extracted value ships with three auditable pieces of evidence</h3>
+      </div>
+
+      <div class="evidence-strip">
+        <div class="evidence-cell">
+          <span class="cell-index">01</span>
+          <h4>Confidence score (0–100)</h4>
+          <p>Computed by a pure scoring function with deterministic point deductions.</p>
+        </div>
+        <div class="evidence-cell">
+          <span class="cell-index">02</span>
+          <h4>Explicit deduction reasons</h4>
+          <p>Every lost point names the exact rule or arithmetic check that triggered it.</p>
+        </div>
+        <div class="evidence-cell">
+          <span class="cell-index">03</span>
+          <h4>Source PDF page</h4>
+          <p>Pinpoints the exact statement page so reviewers jump straight to the printed line.</p>
+        </div>
+      </div>
+
+      <div class="tier-policy-bar">
+        <p class="tier-sentence">Scores fall into three tiers: ${high_min} and above is high, ${review_below} to ${medium_max} is medium, and below ${review_below} is low. Low values go to human review.</p>
+        <div class="tier-legend" aria-label="Confidence tier visual brackets">
+          <span class="tier tier-high">High · ${high_min}–100</span>
+          <span class="tier tier-medium">Medium · ${review_below}–${medium_max}</span>
+          <span class="tier tier-low">Low · below ${review_below} (Review)</span>
+        </div>
+      </div>
+
+      <div class="orbital-grid">
+        <div class="diagram-frame">
+          ${svg_deterministic_core}
+        </div>
+        <ol class="orbital-list">
+          <li class="orbital-item">
+            <span class="orbital-code">01</span>
+            <div>
+              <h4>Text / OCR Router</h4>
+              <p>Routes each page between native PDF text and 300-DPI Traditional Chinese plus English OCR automatically.</p>
+            </div>
+          </li>
+          <li class="orbital-item">
+            <span class="orbital-code">02</span>
+            <div>
+              <h4>Per-bank YAML Rules</h4>
+              <p>Declarative bank configs segment multi-currency accounts and normalize ISO dates and exact Decimal amounts.</p>
+            </div>
+          </li>
+          <li class="orbital-item">
+            <span class="orbital-code">03</span>
+            <div>
+              <h4>Explainable 0–100 Scorer</h4>
+              <p>Deterministic scoring assigns high, medium, and low tiers with byte-exact replay under the same file, config, and version.</p>
+            </div>
+          </li>
+          <li class="orbital-item">
+            <span class="orbital-code">04</span>
+            <div>
+              <h4>Offline HK Address Check</h4>
+              <p>Flags OCR garble, misrouted headers, or missing Hong Kong district signals without altering extracted source text.</p>
+            </div>
+          </li>
+          <li class="orbital-item">
+            <span class="orbital-code">05</span>
+            <div>
+              <h4>Optional Intranet Fallback</h4>
+              <p>Disabled by default; when configured on your intranet, re-reads only flagged pages or cells grounded against printed words.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-tinted">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Automated Error Interception</p>
+        <h3>Three hard checks catch arithmetic and layout breaks before downstream ingestion</h3>
+        <p class="purpose">When a check fires, the affected account or row drops to the low tier and routes to human review with its reason naming the check.</p>
+      </div>
+
+      <div class="pillars-grid checks">
+        <div class="pillar-card">
+          <span class="pillar-code" aria-hidden="true">01/</span>
+          <h4>Reconciliation failure</h4>
+          <p class="pillar-desc">The opening balance plus deposits minus withdrawals does not equal the printed closing balance in exact Decimal arithmetic. The account's amounts lose points and its score is cut.</p>
+          <p class="pillar-proof">opening + deposits − withdrawals == closing</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-code" aria-hidden="true">02/</span>
+          <h4>Balance discontinuity</h4>
+          <p class="pillar-desc">A printed running balance does not follow from the previous balance and the row's amount across rows or page breaks. That row's amount and balance lose points and flag exact row indices.</p>
+          <p class="pillar-proof">OUTPUT: exact continuity_breaks[] indices</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-code" aria-hidden="true">03/</span>
+          <h4>Unrecognised layout</h4>
+          <p class="pillar-desc">The statement table does not match the known layout for that bank — for example an unknown amount header causing unexplained balance moves or empty rows above 10%. Scores remain unchanged while the whole account goes to review across JSON, Excel, GUI, and B-channel.</p>
+          <p class="pillar-proof">RULE: &gt;10% anomaly -&gt; forced_review</p>
+        </div>
+      </div>
+
+      <aside class="known-limit" aria-label="Known accuracy limits">
+        <span class="status-bracket status-bracket-warn"><span class="status-dot status-dot-warn" aria-hidden="true"></span>KNOWN LIMIT</span>
+        <p>These checks do not catch every error. A misread value that keeps the arithmetic intact (such as a narrative or branch typo) can still score high. Our own held-out synthetic regression matrix continues to track such cases openly as a known limit.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · LIVE SYNTHETIC EVIDENCE -->
+<section id="demo" class="band band-light" aria-labelledby="demo-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">02 / Four Synthetic Stress Tests</p>
+      <h2 id="demo-title">Demo: four synthetic statements</h2>
+      <p class="purpose">Use these four examples to inspect what a reviewer receives for a clean text statement, a text statement with printed errors, an unrecognised layout, and a degraded scanned PDF read by OCR — including extracted holder names, addresses, and transaction scores.</p>
+    </div>
+
+    <div class="protocol-grid" aria-label="Demo provenance notes">
+      <div class="protocol-item">
+        <span class="protocol-lbl">Synthetic fixtures</span>
+        <p>All bank names, holders, and account numbers are invented, and every page carries a synthetic-sample banner.</p>
+      </div>
+      <div class="protocol-item">
+        <span class="protocol-lbl">Rules-only JSON</span>
+        <p>Every value below is copied unchanged from Sieve's deterministic JSON output, produced with no language model.</p>
+      </div>
+      <div class="protocol-item">
+        <span class="protocol-lbl">Bilingual audit trace</span>
+        <p>Reasons originate in Chinese, rendered here in English translation with each raw value preserved in page source.</p>
+      </div>
+      <div class="protocol-item">
+        <span class="protocol-lbl">Zero-indexed accounts</span>
+        <p>Accounts are numbered from 0, matching the Schema 1.4 JSON payload exactly.</p>
+      </div>
+    </div>
+
 ${demo_cards}
   </div>
 </section>
 
-<section id="security" aria-labelledby="security-title">
-  <div class="wrap narrow">
-    <h2 id="security-title">Deployment and data handling</h2>
-    <p class="purpose">Use this section to assess where statement data goes when Sieve runs in your environment.</p>
-    <ul>
-      <li>Sieve is self-hosted on a server in your network. With the default configuration it makes no outbound network calls.</li>
-      <li>Model features are optional, and none of them runs until you configure a model endpoint: a language model that re-reads the affected pages when a rule-based check fails, and an OCR model that gives a second reading of selected cells and lines on scanned pages. Once an endpoint is configured, only the page images or text each feature needs are sent to it. The endpoint can be a model server inside your own network. For production bank deployments, new layouts are not learned locally on raw statements; they arrive as signed configuration updates built from operator-approved masked outbox packages.</li>
-      <li>Configuration and layout-variant updates arrive as Ed25519-signed packages, separate from container or software releases. One operator reviews a package and a different operator imports it. Each step is written to an audit log before it takes effect; imported configuration updates are validated in shadow mode before switching and can be rolled back with one command, while signed product bundles are verified and staged for your container release workflow.</li>
-      <li>When a statement cannot be read well, the only material that can be returned to us is a masked structure package. It holds counts, a layout fingerprint and, once your reviewer approves it, the word positions with their text masked. On strict table header bands only, words matching built-in column keywords or a fixed audited banking column-header dictionary (such as "Date" or "Amount") stay readable; arbitrary free text, holder names, addresses and all body words are masked. Deterministic leak and shape checks block export if any statement value appears. The package never holds the PDF, the file name or any extracted value, and it leaves your network only when your operator exports it.</li>
-    </ul>
+<!-- 04 · AIR-GAPPED SECURITY & ZERO-PII SIGNED GOVERNANCE -->
+<section id="security" class="band-group" aria-labelledby="security-title">
+  <div class="band band-obsidian vault-band">
+    <img class="band-plate" src="img/vault-cobalt-seal.webp" width="1600" height="900" alt="" aria-hidden="true">
+    <div class="band-scrim band-scrim-vault" aria-hidden="true"></div>
+    <div class="wrap vault-inner">
+      <p class="eyebrow eyebrow-dark">Part 02 · Air-Gapped Security &amp; Signed Governance</p>
+      <div class="chapter-row">
+        <span class="chapter-num" aria-hidden="true">02</span>
+        <div>
+          <h2 id="security-title" class="chapter-title">Where does customer statement data go <span class="hl-accent">inside your bank</span>?</h2>
+          <p class="chapter-lead">Use this section to assess network isolation, B-channel independence, zero-PII layout maintenance, and four-eyes update controls.</p>
+        </div>
+      </div>
+
+      <dl class="invariant-strip" aria-label="Security governance invariants">
+        <div class="invariant-card">
+          <dt>Outbound calls by default</dt>
+          <dd class="invariant-val">0</dd>
+          <dd class="invariant-note">Rules and OCR run offline inside your VPC.</dd>
+        </div>
+        <div class="invariant-card">
+          <dt>Canary PII leak hits</dt>
+          <dd class="invariant-val">0</dd>
+          <dd class="invariant-note">L1/L2 checks block outbox export on any value match.</dd>
+        </div>
+        <div class="invariant-card">
+          <dt>Four-eyes update operators</dt>
+          <dd class="invariant-val">2</dd>
+          <dd class="invariant-note">Distinct reviewer and importer enforced on import.</dd>
+        </div>
+        <div class="invariant-card">
+          <dt>Audited rollback</dt>
+          <dd class="invariant-val">1</dd>
+          <dd class="invariant-note">Single command reverts after shadow validation.</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="band band-light">
+    <div class="wrap">
+      <div class="topology-grid">
+        <div class="topology-copy">
+          <p class="eyebrow">bank-production profile · ADR-001</p>
+          <h3>Zero outbound calls by default — optional models stay inside your intranet</h3>
+          <p class="purpose">Self-hosted inside your institutional VPC with fail-closed production guards.</p>
+          <ul class="spec-bullets">
+            <li><strong>Fail-closed <code>bank-production</code> runtime:</strong> Starting with <code>--profile bank-production --learning-mode signed-only</code> refuses unsigned local auto-learning at startup (exit 2), verifies caller identity (<code>access-jwt</code> or trusted header), isolates per-team jobs, strips original filenames to neutral <code>u&lt;id&gt;.pdf</code>, enforces RBAC and retention sweeps, and writes <code>audit.jsonl</code> before mutating state.</li>
+            <li><strong>Optional locked intranet models:</strong> Neither Vision LLM fallback nor OCR cell re-read runs until you configure an internal endpoint. <code>shared-llm-config</code> pins model version, inference fingerprint, daily quotas, and pre-flight qualification gates — forwarding only the specific flagged pages or cells required.</li>
+            <li><strong>Independent B-Channel (<code>b-1.1</code>):</strong> Pure-rule KYC fields (bank, statement date, holder names, address) never trigger or merge LLM output in <code>--b-channel</code> mode, emitting deterministic <code>consistent</code>, <code>needs_review</code>, or <code>unparsed</code> verdict envelopes to cross-check an existing Vision-LLM reader.</li>
+            <li><strong>Decoupled signed updates:</strong> Production deployments never train locally on raw customer statements; layout updates arrive strictly as offline Ed25519-signed configuration packs separate from container releases.</li>
+          </ul>
+        </div>
+        <figure class="topology-figure">
+          ${svg_airgap_topology}
+          <figcaption>Institutional VPC topology: pure-rule B-channel (<code>b-1.1</code>) cross-checks A-channel vision readers with zero outbound traffic.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-tinted">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Zero-PII Layout Maintenance · D-P0-1 Option A</p>
+        <h3>New statement layouts are fixed without a single byte of customer PII leaving your network</h3>
+        <p class="purpose">When a bank ships an unfamiliar column header, only a human-approved masked structure skeleton ever leaves the enclave.</p>
+      </div>
+
+      <div class="outbox-spread">
+        <div class="outbox-plate" role="region" aria-label="Example zero-PII masked outbox structure package">
+          <div class="outbox-head">
+            <span class="outbox-kicker">ZERO-PII OUTBOX · L2 VERIFIED</span>
+            <span class="outbox-pass">canary_leak_check: 0 hits · L2 PASS</span>
+          </div>
+          <div class="outbox-whitelist">
+            <span class="outbox-wl-lbl">WHITELIST:</span>
+            <span class="outbox-chip">Date</span>
+            <span class="outbox-chip">Transaction Details</span>
+            <span class="outbox-chip outbox-chip-focus">Debits</span>
+            <span class="outbox-chip">Deposit</span>
+            <span class="outbox-chip">Balance</span>
+          </div>
+          <div class="outbox-body">
+            <div class="outbox-meta-lines">
+              <div class="outbox-line"><span>9 xxxxxxx xxxx, xxxx xxxxxxx</span><span>xxxx: 99 xxx 9999</span></div>
+              <div class="outbox-line"><span>xxxx 99x, 9/x, xxxxx xxxx</span><span>xxx: 99 xxx - 99 xxx</span></div>
+              <div class="outbox-line"><span>xxxxxxx xx. xxxx: 999-999999-999</span><span>xxx: xxx</span></div>
+            </div>
+            <div class="outbox-table" role="table" aria-label="Masked statement table structure">
+              <div role="rowgroup">
+                <div class="outbox-tr outbox-tr-hdr" role="row">
+                  <span role="columnheader">Date</span>
+                  <span role="columnheader">Transaction Details</span>
+                  <span role="columnheader">Debits</span>
+                  <span role="columnheader">Deposit</span>
+                  <span role="columnheader">Balance</span>
+                </div>
+                <div class="outbox-tr outbox-tr-subhdr" role="row">
+                  <span role="cell">日期</span>
+                  <span role="cell">進支詳列</span>
+                  <span role="cell">—</span>
+                  <span role="cell">存入</span>
+                  <span role="cell">結餘</span>
+                </div>
+              </div>
+              <div role="rowgroup">
+                <div class="outbox-tr" role="row">
+                  <span role="cell">99 xxx</span>
+                  <span role="cell">x/x xxxxxxx xxxx</span>
+                  <span role="cell"></span>
+                  <span role="cell"></span>
+                  <span role="cell">99,999.99</span>
+                </div>
+                <div class="outbox-tr" role="row">
+                  <span role="cell">99 xxx</span>
+                  <span role="cell">xxxxxx xxxxx xxx-xx</span>
+                  <span role="cell">9,999.99</span>
+                  <span role="cell"></span>
+                  <span role="cell">99,999.99</span>
+                </div>
+                <div class="outbox-tr" role="row">
+                  <span role="cell">99 xxx</span>
+                  <span role="cell">xxxxxx xxxxxxx 999999</span>
+                  <span role="cell"></span>
+                  <span role="cell">9,999.99</span>
+                  <span role="cell">99,999.99</span>
+                </div>
+                <div class="outbox-tr" role="row">
+                  <span role="cell">99 xxx</span>
+                  <span role="cell">xxx xx xxxx xxxxx</span>
+                  <span role="cell">9,999.99</span>
+                  <span role="cell"></span>
+                  <span role="cell">99,999.99</span>
+                </div>
+                <div class="outbox-tr" role="row">
+                  <span role="cell">99 xxx</span>
+                  <span role="cell">xxx xxxxxxxxxx</span>
+                  <span role="cell">999.99</span>
+                  <span role="cell"></span>
+                  <span role="cell">99,999.99</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="outbox-foot">
+            <span><strong>Zero PII:</strong> No PDF · No Filename · No Name · No Amounts</span>
+            <span class="outbox-tag">layout_mismatch</span>
+          </div>
+        </div>
+
+        <div class="gov-column">
+          <p class="gov-subject">Verified on synthetic Harbourline Demo Bank unseen 'Debits' header</p>
+          <ol class="gov-steps">
+            <li class="gov-step">
+              <span class="gov-label">01 · Masked Outbox</span>
+              <p>On strict table-header bands only, words matching built-in column keywords or a fixed audited banking column-header dictionary remain readable. Arbitrary free text, holder names, addresses, and all body words mask to <code>x</code> / <code>9</code>. Deterministic L1/L2 leak and shape checks block export if any statement value appears; your approver inspects <em>"Only this leaves the bank"</em> before release.</p>
+            </li>
+            <li class="gov-step">
+              <span class="gov-label">02 · Ed25519 Sign</span>
+              <p>Sieve induces the layout patch solely from the masked structure skeleton and signs the configuration pack with an offline Ed25519 key — independent of container or software releases.</p>
+            </li>
+            <li class="gov-step">
+              <span class="gov-label">03 · Four-Eyes</span>
+              <p>One operator reviews the signed package and a distinct operator imports it (same-operator import is hard-rejected). Load-time SHA-256 verification refuses any unsigned or altered byte, logging every step before mutation.</p>
+            </li>
+            <li class="gov-step">
+              <span class="gov-label">04 · Rollback</span>
+              <p>Imported configuration variants validate in shadow mode before live switch and revert cleanly with a single audited rollback command, while signed product bundles stage for your container release workflow.</p>
+            </li>
+          </ol>
+          <div class="gov-outcome">
+            <span class="gov-outcome-val">0 Hits</span>
+            <span class="gov-outcome-lbl">Deterministic canary PII leak check · Package never holds the PDF, original filename, or any extracted value.</span>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="integration" aria-labelledby="integration-title">
-  <div class="wrap narrow">
-    <h2 id="integration-title">Integration</h2>
-    <p class="purpose">Use this section to plan how extracted data reaches your own systems.</p>
-    <ul>
-      <li>Each statement produces one JSON file and one Excel workbook. Both carry the same values, scores and reasons. The workbook fills medium-tier cells yellow and low-tier cells red, and puts the reasons in cell comments.</li>
-      <li>The web interface runs on an HTTP API: your systems can upload a statement, start a job, and download the extracted JSON or Excel workbook directly.</li>
-      <li>The JSON Schema of the output is available on request, so you can validate results before loading them.</li>
-    </ul>
+<!-- 05 · INTEGRATION, DIFFERENTIATION & ADOPTION PATH -->
+<section id="integration" class="band-group" aria-labelledby="integration-title">
+  <div class="band band-light">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">03 / Institutional Differentiation</p>
+        <h2 id="integration-title">Built for banking audit — not generic cloud document scanning</h2>
+        <p class="purpose">Use this section to compare governance boundaries and plan how verified JSON and Excel outputs enter your own systems.</p>
+      </div>
+
+      <div class="matrix-split">
+        <div class="diagram-frame">
+          ${svg_differentiation_matrix}
+        </div>
+        <div class="matrix-notes">
+          <div class="matrix-note">
+            <p class="matrix-stat">vs Hosted Cloud OCR</p>
+            <p>Eliminates external sandbox uploads, manual balance patching, and manual row re-boxing when statement tables shift.</p>
+          </div>
+          <div class="matrix-note">
+            <p class="matrix-stat">vs Generic Vision LLMs</p>
+            <p>Guarantees byte-exact audit replay, exact Decimal reconciliation, and deterministic layout-mismatch forced stops.</p>
+          </div>
+          <div class="matrix-note">
+            <p class="matrix-stat">vs Ad-Hoc Internal Scripts</p>
+            <p>Replaces brittle hand-maintained parsers with explainable 0–100 scoring, zero-PII masked outbox diagnostics, and four-eyes signed updates.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-tinted">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Integration &amp; Governance Specification</p>
+        <h3>Drop-in Schema 1.4 JSON, B-Channel b-1.1, and audit Excel delivery</h3>
+        <p class="purpose">Every statement produces one JSON payload and one Excel workbook carrying identical values, scores, and reasons — available raw or reviewer-corrected.</p>
+      </div>
+
+      <div class="spec-table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th scope="col">Capability</th>
+              <th scope="col">Ad-Hoc Internal Scripts</th>
+              <th scope="col">Hosted Cloud OCR</th>
+              <th scope="col" class="col-sieve">Sieve Technology</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">API &amp; Output Schemas</th>
+              <td><span class="mobile-col-lbl">Ad-Hoc Internal Scripts: </span>Custom internal schema and UI to build</td>
+              <td><span class="mobile-col-lbl">Hosted Cloud OCR: </span>Vendor portal; external egress</td>
+              <td class="col-sieve"><span class="mobile-col-lbl">Sieve Technology: </span>Self-hosted HTTP API (<code>?corrected=true|false</code>, <code>no-store</code>) emitting Schema <code>1.4</code> JSON, B-channel <code>b-1.1</code>, and Excel</td>
+            </tr>
+            <tr>
+              <th scope="row">Reviewer Audit Workbook</th>
+              <td><span class="mobile-col-lbl">Ad-Hoc Internal Scripts: </span>Plain CSV or unstyled sheets</td>
+              <td><span class="mobile-col-lbl">Hosted Cloud OCR: </span>Confidence opaque; manual fixes untracked</td>
+              <td class="col-sieve"><span class="mobile-col-lbl">Sieve Technology: </span>Yellow medium / red low cell fills, per-cell deduction comments, <code>[Manual]</code> reviewer edits, and read-only KYC address signals</td>
+            </tr>
+            <tr>
+              <th scope="row">Audit Replayability</th>
+              <td><span class="mobile-col-lbl">Ad-Hoc Internal Scripts: </span>Fragile across ad-hoc hotfixes</td>
+              <td><span class="mobile-col-lbl">Hosted Cloud OCR: </span>Silent upstream model drift</td>
+              <td class="col-sieve"><span class="mobile-col-lbl">Sieve Technology: </span>Byte-exact deterministic replay under fixed rules, signed config pack, and software version</td>
+            </tr>
+            <tr>
+              <th scope="row">Data Sovereignty</th>
+              <td><span class="mobile-col-lbl">Ad-Hoc Internal Scripts: </span>Internal host, custom auth</td>
+              <td><span class="mobile-col-lbl">Hosted Cloud OCR: </span>PDFs uploaded outside bank VPC</td>
+              <td class="col-sieve"><span class="mobile-col-lbl">Sieve Technology: </span>Zero outbound calls by default; optional intranet models pinned by <code>shared-llm-config</code>; RBAC &amp; retention sweep</td>
+            </tr>
+            <tr>
+              <th scope="row">Layout Maintenance</th>
+              <td><span class="mobile-col-lbl">Ad-Hoc Internal Scripts: </span>Full code deploy on every template change</td>
+              <td><span class="mobile-col-lbl">Hosted Cloud OCR: </span>Manual re-boxing or raw PDF support tickets</td>
+              <td class="col-sieve"><span class="mobile-col-lbl">Sieve Technology: </span>Zero-PII masked outbox + offline Ed25519-signed config packs, four-eyes import, shadow check, and 1-command rollback</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">JSON Schemas (<code>1.4</code> and <code>b-1.1</code>) are available on request so your engineering team can validate payloads before ingestion. Dual-locale structured reason catalog (<code>en</code> + <code>zh-HK</code>, <code>ADR-002</code>) is specified on the upcoming localization track.</p>
+    </div>
+  </div>
+
+  <div class="band band-light">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">04 / Low-Risk Adoption Path</p>
+        <h3>Validate Sieve on your own statements before committing to production</h3>
+        <p class="purpose">Each gate produces objective technical evidence for KYC, compliance, audit, and IT security sign-off.</p>
+      </div>
+
+      <ol class="gates-track">
+        <li class="gate-node">
+          <span class="gate-dot" aria-hidden="true"></span>
+          <p class="gate-phase">Gate 01 · Walkthrough</p>
+          <h4>Live Synthetic Review</h4>
+          <p>Inspect all four synthetic proofs live: clean text reconciliation, row-level break detection, unseen-layout forced stop, and degraded OCR scan.</p>
+        </li>
+        <li class="gate-node">
+          <span class="gate-dot" aria-hidden="true"></span>
+          <p class="gate-phase">Gate 02 · Enclave PoC</p>
+          <h4>Isolated Sandbox Test</h4>
+          <p>Deploy the self-hosted container inside your test enclave with zero outbound egress; run rules-only on your own statements and verify JSON and Excel.</p>
+        </li>
+        <li class="gate-node">
+          <span class="gate-dot" aria-hidden="true"></span>
+          <p class="gate-phase">Gate 03 · UAT &amp; Audit</p>
+          <h4>Security &amp; Four-Eyes Check</h4>
+          <p>Verify zero-outbound network policy, B-channel <code>b-1.1</code> cross-validation, masked outbox L1/L2 leak blocks, and two-person signed-update rollback.</p>
+        </li>
+        <li class="gate-node gate-node-highlight">
+          <span class="gate-dot" aria-hidden="true"></span>
+          <p class="gate-phase">Gate 04 · Go-Live</p>
+          <h4>Production Signed-Only</h4>
+          <p>Activate <code>bank-production</code> with <code>signed-only</code> governance, write-before-mutate audit logs, and decoupled signed layout maintenance.</p>
+        </li>
+      </ol>
+    </div>
   </div>
 </section>
 
-<section id="founder" aria-labelledby="founder-title">
-  <div class="wrap narrow">
-    <h2 id="founder-title">About the founders</h2>
-    <p class="purpose">Use this section to know who you would be working with.</p>
+<!-- 06 · FOUNDERS -->
+<section id="founder" class="band band-tinted" aria-labelledby="founder-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">05 / Leadership</p>
+      <h2 id="founder-title">About the founders</h2>
+      <p class="purpose">Use this section to know who you would be working with.</p>
+    </div>
 ${founder_block}
   </div>
 </section>
 
-<section id="contact" aria-labelledby="contact-title">
-  <div class="wrap narrow">
-    <h2 id="contact-title">Contact</h2>
-    <p class="purpose">Use these links to arrange a walkthrough in your environment or to request the output JSON Schema.</p>
+<!-- 07 · OBSIDIAN CLOSING CTA -->
+<section id="contact" class="band band-obsidian closing-band" aria-labelledby="contact-title">
+  <div class="wrap closing-inner">
+    <div class="closing-logo">
+      <img class="logo-screen" src="brand/sieve-lockup-reverse.svg" alt="Sieve Technology" width="190" height="25">
+      <img class="logo-print" src="brand/sieve-lockup-color.svg" alt="" aria-hidden="true" width="190" height="25">
+    </div>
+    <p class="eyebrow eyebrow-dark">Next Steps</p>
+    <h2 id="contact-title" class="closing-title">Verify Sieve on your own statements — <span class="hl-accent">zero outbound data</span> required.</h2>
+    <p class="closing-sub">Use these links to arrange a walkthrough in your environment, request the output JSON Schemas, or scope an isolated enclave evaluation.</p>
+
+    <div class="closing-steps">
+      <div class="closing-step">
+        <span class="closing-step-num">01</span>
+        <h3>30-Minute Walkthrough</h3>
+        <p>Live technical walkthrough of error stops, masked outbox export, and Ed25519 four-eyes updates.</p>
+      </div>
+      <div class="closing-step">
+        <span class="closing-step-num">02</span>
+        <h3>Inspect Output Schemas</h3>
+        <p>Review Schema 1.4 JSON, B-channel b-1.1 verdict envelopes, and <code>shared-llm-config</code> contracts.</p>
+      </div>
+      <div class="closing-step">
+        <span class="closing-step-num">03</span>
+        <h3>Scope Enclave PoC</h3>
+        <p>Evaluate offline on your own Hong Kong statements inside an isolated test VPC.</p>
+      </div>
+    </div>
+
 ${contact_block}
   </div>
 </section>
+
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
+  <div class="wrap footer-row">
     <p>Sieve Technology. All statements on this page are synthetic.</p>
+    <p class="footer-meta">ZERO-JS · SELF-HOSTED · AUDIT-GRADE</p>
   </div>
 </footer>
 </body>
